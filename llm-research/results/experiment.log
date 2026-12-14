@@ -1,0 +1,194 @@
+41 experiment runs queued
+  spec targets (design of record): (50000, 150000, 500000, 1500000, 4000000)
+  experiment targets (this run):   (50000, 500000, 4000000)  (dropped (150000, 1500000) -- wall-clock decision, not scientific, see build_grid docstring)
+  arms: ('baseline', 'ablation', 'full')
+  seeds: reference target 500000 uses (0, 1, 2); other targets use seed 0 only
+  run_kind breakdown: {'measurement': 20, 'control': 15, 'positive_control': 3, 'positive_control_baseline': 3}
+  projected wall-clock (measured-cost table): 1083.4 min = 18.06 hours
+[1/41] arm=baseline seed=0 target=500000 control=False train_class_subset=0 d=144 kind=measurement type=param
+    bits seen=0.2881 held=0.2161 gap=-0.0720  (18.0 min)
+[2/41] arm=ablation seed=0 target=500000 control=False train_class_subset=0 d=116 kind=measurement type=param
+    bits seen=0.2821 held=0.2080 gap=-0.0742  (15.6 min)
+[3/41] arm=full seed=0 target=500000 control=False train_class_subset=0 d=100 kind=measurement type=param
+    bits seen=0.3974 held=0.3208 gap=-0.0766  (15.2 min)
+[4/41] arm=baseline seed=0 target=500000 control=True train_class_subset=0 d=144 kind=control type=param
+    bits seen=0.2926 held=0.2083 gap=-0.0843  (19.6 min)
+[5/41] arm=ablation seed=0 target=500000 control=True train_class_subset=0 d=116 kind=control type=param
+    bits seen=0.3177 held=0.2053 gap=-0.1124  (16.4 min)
+[6/41] arm=full seed=0 target=500000 control=True train_class_subset=0 d=100 kind=control type=param
+    bits seen=0.3955 held=0.2959 gap=-0.0995  (15.6 min)
+[7/41] arm=baseline seed=1 target=500000 control=False train_class_subset=0 d=144 kind=measurement type=param
+    bits seen=0.3154 held=0.2528 gap=-0.0625  (18.0 min)
+[8/41] arm=ablation seed=1 target=500000 control=False train_class_subset=0 d=116 kind=measurement type=param
+    bits seen=0.5394 held=0.4747 gap=-0.0647  (15.5 min)
+[9/41] arm=full seed=1 target=500000 control=False train_class_subset=0 d=100 kind=measurement type=param
+    bits seen=0.4239 held=0.3501 gap=-0.0737  (15.6 min)
+[10/41] arm=baseline seed=1 target=500000 control=True train_class_subset=0 d=144 kind=control type=param
+    bits seen=0.2815 held=0.1940 gap=-0.0874  (21.6 min) *** SLOW ROW ***
+[11/41] arm=ablation seed=1 target=500000 control=True train_class_subset=0 d=116 kind=control type=param
+    bits seen=0.5179 held=0.4171 gap=-0.1008  (32.5 min) *** SLOW ROW ***
+[12/41] arm=full seed=1 target=500000 control=True train_class_subset=0 d=100 kind=control type=param
+    bits seen=0.3981 held=0.3099 gap=-0.0882  (18.2 min)
+[13/41] arm=baseline seed=2 target=500000 control=False train_class_subset=0 d=144 kind=measurement type=param
+    bits seen=0.2476 held=0.2018 gap=-0.0459  (18.0 min)
+[14/41] arm=ablation seed=2 target=500000 control=False train_class_subset=0 d=116 kind=measurement type=param
+    bits seen=0.2838 held=0.2216 gap=-0.0621  (15.5 min)
+[15/41] arm=full seed=2 target=500000 control=False train_class_subset=0 d=100 kind=measurement type=param
+    bits seen=0.3798 held=0.3233 gap=-0.0565  (18.1 min)
+[16/41] arm=baseline seed=2 target=500000 control=True train_class_subset=0 d=144 kind=control type=param
+    bits seen=0.1649 held=0.1024 gap=-0.0625  (19.7 min)
+[17/41] arm=ablation seed=2 target=500000 control=True train_class_subset=0 d=116 kind=control type=param
+    bits seen=0.2602 held=0.1808 gap=-0.0794  (18.5 min)
+[18/41] arm=full seed=2 target=500000 control=True train_class_subset=0 d=100 kind=control type=param
+    bits seen=0.3835 held=0.3085 gap=-0.0750  (19.2 min)
+[19/41] arm=baseline seed=0 target=500000 control=False train_class_subset=5 d=144 kind=positive_control type=param
+    bits seen=0.0067 held=1.0372 gap=+1.0305  (19.3 min)
+[20/41] arm=ablation seed=0 target=500000 control=False train_class_subset=5 d=116 kind=positive_control type=param
+    bits seen=0.0183 held=1.7750 gap=+1.7567  (15.6 min)
+[21/41] arm=full seed=0 target=500000 control=False train_class_subset=5 d=100 kind=positive_control type=param
+    bits seen=0.0645 held=1.6106 gap=+1.5461  (15.0 min)
+[22/41] arm=baseline seed=0 target=500000 control=True train_class_subset=5 d=144 kind=positive_control_baseline type=param
+    bits seen=0.0762 held=0.2083 gap=+0.1321  (17.3 min)
+[23/41] arm=ablation seed=0 target=500000 control=True train_class_subset=5 d=116 kind=positive_control_baseline type=param
+    bits seen=0.0498 held=0.2053 gap=+0.1554  (15.5 min)
+[24/41] arm=full seed=0 target=500000 control=True train_class_subset=5 d=100 kind=positive_control_baseline type=param
+    bits seen=0.1367 held=0.2959 gap=+0.1592  (15.3 min)
+[25/41] arm=baseline seed=0 target=50000 control=False train_class_subset=0 d=44 kind=measurement type=param
+    bits seen=0.5593 held=0.5032 gap=-0.0561  (8.0 min)
+[26/41] arm=ablation seed=0 target=50000 control=False train_class_subset=0 d=36 kind=measurement type=param
+    bits seen=0.7496 held=0.7336 gap=-0.0160  (8.8 min)
+[27/41] arm=full seed=0 target=50000 control=False train_class_subset=0 d=32 kind=measurement type=param
+    bits seen=0.7949 held=0.7779 gap=-0.0170  (14.6 min)
+[28/41] arm=baseline seed=0 target=50000 control=True train_class_subset=0 d=44 kind=control type=param
+    bits seen=0.5529 held=0.4882 gap=-0.0647  (8.0 min)
+[29/41] arm=ablation seed=0 target=50000 control=True train_class_subset=0 d=36 kind=control type=param
+    bits seen=0.7561 held=0.7402 gap=-0.0159  (8.8 min)
+[30/41] arm=full seed=0 target=50000 control=True train_class_subset=0 d=32 kind=control type=param
+    bits seen=0.8018 held=0.7831 gap=-0.0187  (14.6 min)
+[31/41] arm=baseline seed=0 target=4000000 control=False train_class_subset=0 d=408 kind=measurement type=param
+    bits seen=0.0038 held=0.0052 gap=+0.0013  (72.9 min) *** SLOW ROW ***
+[32/41] arm=ablation seed=0 target=4000000 control=False train_class_subset=0 d=332 kind=measurement type=param
+    bits seen=0.2536 held=0.2259 gap=-0.0278  (62.5 min) *** SLOW ROW ***
+[33/41] arm=full seed=0 target=4000000 control=False train_class_subset=0 d=288 kind=measurement type=param
+    bits seen=0.2222 held=0.1799 gap=-0.0423  (57.3 min) *** SLOW ROW ***
+[34/41] arm=baseline seed=0 target=4000000 control=True train_class_subset=0 d=408 kind=control type=param
+    bits seen=0.0199 held=0.0101 gap=-0.0098  (83.0 min) *** SLOW ROW ***
+[35/41] arm=ablation seed=0 target=4000000 control=True train_class_subset=0 d=332 kind=control type=param
+    bits seen=0.2800 held=0.1883 gap=-0.0917  (73.0 min) *** SLOW ROW ***
+[36/41] arm=full seed=0 target=4000000 control=True train_class_subset=0 d=288 kind=control type=param
+    bits seen=0.3237 held=0.2302 gap=-0.0934  (56.9 min) *** SLOW ROW ***
+[37/41] arm=full seed=0 target=500000 control=False train_class_subset=0 d=100 kind=measurement type=depth
+    bits seen=0.3194 held=0.2480 gap=-0.0713  (18.9 min)
+[38/41] arm=full seed=0 target=500000 control=False train_class_subset=0 d=100 kind=measurement type=depth
+    bits seen=0.3485 held=0.2620 gap=-0.0865  (16.2 min)
+[39/41] arm=full seed=0 target=500000 control=False train_class_subset=0 d=100 kind=measurement type=depth
+    bits seen=0.3974 held=0.3208 gap=-0.0766  (15.8 min)
+[40/41] arm=full seed=0 target=500000 control=False train_class_subset=0 d=100 kind=measurement type=depth
+    bits seen=0.5402 held=0.5231 gap=-0.0171  (19.4 min)
+[41/41] arm=full seed=0 target=500000 control=False train_class_subset=0 d=100 kind=measurement type=depth
+    bits seen=0.7916 held=0.7830 gap=-0.0086  (26.0 min) *** SLOW ROW ***
+
+=== arm=baseline ===
+  -- target=50000 --
+    [C1] d_model=44 params=49852  bits_heldout: mean=0.5032 sd=0.0000 (n=1)  bits_seen: mean=0.5593 sd=0.0000 (n=1)
+    [C2] seed=0: gap=-0.0561  control_gap=-0.0647  paired_diff=+0.0086
+    [C2] paired_diff: mean=+0.0086  sd=0.0000  (n=1)
+    [C2] resolvable: cannot assess with fewer than 2 paired seeds (only a point estimate at this target).
+  -- target=500000 --
+    [C1] d_model=144 params=508752  bits_heldout: mean=0.2236 sd=0.0263 (n=3)  bits_seen: mean=0.2837 sd=0.0341 (n=3)
+    [C2] seed=0: gap=-0.0720  control_gap=-0.0843  paired_diff=+0.0123
+    [C2] seed=1: gap=-0.0625  control_gap=-0.0874  paired_diff=+0.0249
+    [C2] seed=2: gap=-0.0459  control_gap=-0.0625  paired_diff=+0.0167
+    [C2] paired_diff: mean=+0.0180  sd=0.0064  (n=3)
+    [C2] paired_diff interval (t(2,0.975)=4.3027, se=sd*sqrt(1/n)): [+0.0021, +0.0338]
+    [C2] resolvable (interval excludes 0): True
+  -- target=4000000 --
+    [C1] d_model=408 params=4026552  bits_heldout: mean=0.0052 sd=0.0000 (n=1)  bits_seen: mean=0.0038 sd=0.0000 (n=1)
+    [C2] seed=0: gap=+0.0013  control_gap=-0.0098  paired_diff=+0.0111
+    [C2] paired_diff: mean=+0.0111  sd=0.0000  (n=1)
+    [C2] resolvable: cannot assess with fewer than 2 paired seeds (only a point estimate at this target).
+  positive control corrected gap = +0.8984 (train_class_subset=5, corrected against its own matched control=True baseline at the SAME train_class_subset, per F1 -- not the ordinary all-pool control)
+  positive control DETECTED the known-positive gap (corrected gap > 0).
+  [C2 CONTRAST full vs baseline] target=50000:
+    seed=0: contrast=-0.0069
+    mean=-0.0069  sd=0.0000  (n=1)
+    n<2: point estimate only, no interval possible at this target.
+  [C2 CONTRAST full vs baseline] target=500000:
+    seed=0: contrast=+0.0786
+    seed=1: contrast=-0.0104
+    seed=2: contrast=+0.0018
+    mean=+0.0233  sd=0.0483  (n=3)
+    contrast interval (t(2,0.975)=4.3027): [-0.0966, +0.1432]
+    C2 resolved (full's gap smaller, interval excludes 0 on the negative side): False
+  [C2 CONTRAST full vs baseline] target=4000000:
+    seed=0: contrast=+0.0401
+    mean=+0.0401  sd=0.0000  (n=1)
+    n<2: point estimate only, no interval possible at this target.
+  wall_seconds: mean=1617.0s  max=4979.4s (83.0 min/row)  *** 3 row(s) over 21 min/row ***
+
+=== arm=ablation ===
+  -- target=50000 --
+    [C1] d_model=36 params=50004  bits_heldout: mean=0.7336 sd=0.0000 (n=1)  bits_seen: mean=0.7496 sd=0.0000 (n=1)
+    [C2] seed=0: gap=-0.0160  control_gap=-0.0159  paired_diff=-0.0001
+    [C2] paired_diff: mean=-0.0001  sd=0.0000  (n=1)
+    [C2] resolvable: cannot assess with fewer than 2 paired seeds (only a point estimate at this target).
+  -- target=500000 --
+    [C1] d_model=116 params=495204  bits_heldout: mean=0.3014 sd=0.1502 (n=3)  bits_seen: mean=0.3684 sd=0.1481 (n=3)
+    [C2] seed=0: gap=-0.0742  control_gap=-0.1124  paired_diff=+0.0383
+    [C2] seed=1: gap=-0.0647  control_gap=-0.1008  paired_diff=+0.0361
+    [C2] seed=2: gap=-0.0621  control_gap=-0.0794  paired_diff=+0.0172
+    [C2] paired_diff: mean=+0.0305  sd=0.0116  (n=3)
+    [C2] paired_diff interval (t(2,0.975)=4.3027, se=sd*sqrt(1/n)): [+0.0018, +0.0593]
+    [C2] resolvable (interval excludes 0): True
+  -- target=4000000 --
+    [C1] d_model=332 params=3998940  bits_heldout: mean=0.2259 sd=0.0000 (n=1)  bits_seen: mean=0.2536 sd=0.0000 (n=1)
+    [C2] seed=0: gap=-0.0278  control_gap=-0.0917  paired_diff=+0.0639
+    [C2] paired_diff: mean=+0.0639  sd=0.0000  (n=1)
+    [C2] resolvable: cannot assess with fewer than 2 paired seeds (only a point estimate at this target).
+  positive control corrected gap = +1.6013 (train_class_subset=5, corrected against its own matched control=True baseline at the SAME train_class_subset, per F1 -- not the ordinary all-pool control)
+  positive control DETECTED the known-positive gap (corrected gap > 0).
+  [C2 CONTRAST full vs ablation] target=50000:
+    seed=0: contrast=+0.0018
+    mean=+0.0018  sd=0.0000  (n=1)
+    n<2: point estimate only, no interval possible at this target.
+  [C2 CONTRAST full vs ablation] target=500000:
+    seed=0: contrast=+0.0527
+    seed=1: contrast=-0.0216
+    seed=2: contrast=+0.0013
+    mean=+0.0108  sd=0.0380  (n=3)
+    contrast interval (t(2,0.975)=4.3027): [-0.0837, +0.1053]
+    C2 resolved (full's gap smaller, interval excludes 0 on the negative side): False
+  [C2 CONTRAST full vs ablation] target=4000000:
+    seed=0: contrast=-0.0127
+    mean=-0.0127  sd=0.0000  (n=1)
+    n<2: point estimate only, no interval possible at this target.
+  wall_seconds: mean=1490.8s  max=4381.3s (73.0 min/row)  *** 3 row(s) over 21 min/row ***
+
+=== arm=full ===
+  -- target=50000 --
+    [C1] d_model=32 params=54184  bits_heldout: mean=0.7779 sd=0.0000 (n=1)  bits_seen: mean=0.7949 sd=0.0000 (n=1)
+    [C2] seed=0: gap=-0.0170  control_gap=-0.0187  paired_diff=+0.0017
+    [C2] paired_diff: mean=+0.0017  sd=0.0000  (n=1)
+    [C2] resolvable: cannot assess with fewer than 2 paired seeds (only a point estimate at this target).
+  -- target=500000 --
+    [C1] d_model=100 params=495708  bits_heldout: mean=0.4855 sd=0.2580 (n=3)  bits_seen: mean=0.5317 sd=0.2261 (n=3)
+    [C2] seed=0: gap=-0.0086  control_gap=-0.0995  paired_diff=+0.0910
+    [C2] seed=1: gap=-0.0737  control_gap=-0.0882  paired_diff=+0.0145
+    [C2] seed=2: gap=-0.0565  control_gap=-0.0750  paired_diff=+0.0185
+    [C2] paired_diff: mean=+0.0413  sd=0.0430  (n=3)
+    [C2] paired_diff interval (t(2,0.975)=4.3027, se=sd*sqrt(1/n)): [-0.0656, +0.1482]
+    [C2] resolvable (interval excludes 0): False
+  -- target=4000000 --
+    [C1] d_model=288 params=4026536  bits_heldout: mean=0.1799 sd=0.0000 (n=1)  bits_seen: mean=0.2222 sd=0.0000 (n=1)
+    [C2] seed=0: gap=-0.0423  control_gap=-0.0934  paired_diff=+0.0512
+    [C2] paired_diff: mean=+0.0512  sd=0.0000  (n=1)
+    [C2] resolvable: cannot assess with fewer than 2 paired seeds (only a point estimate at this target).
+  positive control corrected gap = +1.3869 (train_class_subset=5, corrected against its own matched control=True baseline at the SAME train_class_subset, per F1 -- not the ordinary all-pool control)
+  positive control DETECTED the known-positive gap (corrected gap > 0).
+  seed=0: code_n_used=17  code_entropy_bits=3.1691  code_entropy_ceiling_bits_heldout=5.8580
+    code_health_trace=[{'step': 0, 'code_n_used': 2, 'code_entropy_bits': 0.3372900666170139, 'n_samples': 32}, {'step': 500, 'code_n_used': 11, 'code_entropy_bits': 2.9112352150471144, 'n_samples': 128}, {'step': 1000, 'code_n_used': 10, 'code_entropy_bits': 2.6993169382329536, 'n_samples': 128}, {'step': 1500, 'code_n_used': 13, 'code_entropy_bits': 2.9672543793817767, 'n_samples': 128}, {'step': 2000, 'code_n_used': 17, 'code_entropy_bits': 3.3459736789121584, 'n_samples': 128}, {'step': 2500, 'code_n_used': 13, 'code_entropy_bits': 2.6685724114741447, 'n_samples': 128}, {'step': 3000, 'code_n_used': 15, 'code_entropy_bits': 3.32350473695647, 'n_samples': 128}, {'step': 3500, 'code_n_used': 8, 'code_entropy_bits': 2.5625275169160457, 'n_samples': 128}, {'step': 3999, 'code_n_used': 15, 'code_entropy_bits': 2.9766142427657223, 'n_samples': 128}]
+  seed=1: code_n_used=20  code_entropy_bits=3.3071  code_entropy_ceiling_bits_heldout=5.8580
+    code_health_trace=[{'step': 0, 'code_n_used': 6, 'code_entropy_bits': 1.9822367178034823, 'n_samples': 32}, {'step': 500, 'code_n_used': 17, 'code_entropy_bits': 3.1063307888155274, 'n_samples': 128}, {'step': 1000, 'code_n_used': 13, 'code_entropy_bits': 3.0607633352314934, 'n_samples': 128}, {'step': 1500, 'code_n_used': 12, 'code_entropy_bits': 3.217817280783531, 'n_samples': 128}, {'step': 2000, 'code_n_used': 13, 'code_entropy_bits': 2.8823162380690865, 'n_samples': 128}, {'step': 2500, 'code_n_used': 12, 'code_entropy_bits': 2.939129724307585, 'n_samples': 128}, {'step': 3000, 'code_n_used': 13, 'code_entropy_bits': 2.9890816351369707, 'n_samples': 128}, {'step': 3500, 'code_n_used': 14, 'code_entropy_bits': 2.4409399914453433, 'n_samples': 128}, {'step': 3999, 'code_n_used': 16, 'code_entropy_bits': 3.4834979070292373, 'n_samples': 128}]
+  seed=2: code_n_used=10  code_entropy_bits=2.0715  code_entropy_ceiling_bits_heldout=5.8580
+    code_health_trace=[{'step': 0, 'code_n_used': 4, 'code_entropy_bits': 1.4346860514952975, 'n_samples': 32}, {'step': 500, 'code_n_used': 8, 'code_entropy_bits': 1.8129253022928455, 'n_samples': 128}, {'step': 1000, 'code_n_used': 11, 'code_entropy_bits': 2.573438470917832, 'n_samples': 128}, {'step': 1500, 'code_n_used': 9, 'code_entropy_bits': 2.2903962922901746, 'n_samples': 128}, {'step': 2000, 'code_n_used': 6, 'code_entropy_bits': 2.2744870882239123, 'n_samples': 128}, {'step': 2500, 'code_n_used': 9, 'code_entropy_bits': 1.941781926333329, 'n_samples': 128}, {'step': 3000, 'code_n_used': 7, 'code_entropy_bits': 2.4649999007840417, 'n_samples': 128}, {'step': 3500, 'code_n_used': 8, 'code_entropy_bits': 1.898367582910946, 'n_samples': 128}, {'step': 3999, 'code_n_used': 9, 'code_entropy_bits': 2.2438482868510325, 'n_samples': 128}]
+  wall_seconds: mean=1313.1s  max=3438.6s (57.3 min/row)  *** 3 row(s) over 21 min/row ***
