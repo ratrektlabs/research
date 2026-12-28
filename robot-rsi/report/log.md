@@ -257,3 +257,37 @@ What it means:
 - Continued answers: 35 (edit) and 70 (edit_lib) of 360 and 320; only 2 and 6 generations stayed without robots. The library arm tested 1,393 new robots, the others 1,423-1,440.
 - Skating check (best robot per task for edit, random_lib, edit_lib): all step. Best-gripping foot slides at 1-4 mm/s, on the very smooth floor at 4-38 mm/s, while bodies move at 45-131 mm/s. With joints held still none travels more than 10.5 mm.
 - Library arms had up to 148 extra robots of practice. We did not test spending those robots directly on the new task. The rule "save the best robot, test it first" is ours.
+
+### E11. Outer loop 4: does training on its own best trials make the model better? (protocol written before any run on the new tasks)
+- Approved by the project owner after E10.
+- Question: E8 to E10 left the weights alone, and luck kept up. If the model is trained on the changes of its own that worked, does it choose better on tasks it has never seen, and does it then beat luck that has the same memory?
+- Harness: as `edit` in E9 and E10 (change 1-4 genes of the best robot), but one answer is one change, without written reasoning. So every trial has its own score to learn from. 8 answers are sampled per generation at temperature 0.7; the first 4 different, untested robots are used. At most 37 robots per run in every arm. The answer is forced to start with `{"` in every model arm.
+- Training data: only robots proposed by the local model itself, from E9 (`edit`) and E10 (`edit_practice`, `edit`, `edit_lib`): 5,278 trials. No Claude output, no random-search output. A win raises log2(score + 10) by at least 0.1: 527 trials (10.0%).
+- Round 1: LoRA on the wins -> `gen1`. Round 2: `gen1` practises on the 12 old tasks (4 seeds each), its own new trials join the pool, and a fresh LoRA is trained on all wins -> `gen2`.
+- Test: 4 new tasks (`lab/tasks4.py`), never used before, 10 seeds, no saved robots in any arm. The E8 to E10 tasks t, v and w count as practice now.
+- Arms: `random` (dice); `replay` (luck with the same memory: applies a random winning change from the pool `gen2` was trained on); `base` (untrained model, same harness); `control` (same training, same number of examples, but trials drawn without looking at the score); `gen1`; `gen2`.
+- Two primary comparisons, measure and 90% bootstrap interval as in E10, read separately:
+  - A, self-improvement: `gen2` minus `base` above zero.
+  - B, beats luck: `gen2` minus `replay` above zero.
+- Secondary, reported whatever they show: gen2 against random, gen1 and control; gen1 against base; base against random; replay against random; share of robots that beat the best so far.
+- LoRA settings, fixed now: rank 16, scale 10, dropout 0.05, last 16 layers, AdamW, peak learning rate 5e-5 with warm-up and cosine decay, batch 4, 2 epochs. 10% of the runs are held out to watch the loss; the last step is used, no picking of checkpoints.
+- The stock mlx-lm trainer ran out of memory: this architecture keeps a large state per token while training. `fit` in `lab/train_exp.py` reads the prompt without gradients and sends gradients through its last 96 tokens and the answer only (truncated backpropagation).
+- Known limits: each adapter is trained once, so the interval covers test seeds, not training luck. The harness, the win rule and the training recipe are ours. One model, simulation only.
+- Same scorer (fingerprint 6e6c8aee8e20afb4). Commands: `sh lab/run_train.sh` (PYTHONPATH=lab:.). Analysis: `python3 lab/analyse_train.py runs/training/test`.
+- 2026-12-28: data of E8 to E10 published at https://huggingface.co/datasets/ratrektlabs/robot-rsi-trials (19,542 robots, 540 runs, 2,450 model answers). The early Claude reference run is not in it.
+
+#### E11 results (2026-12-28, finished about 21:06)
+- Raw data `report/data/2026-12-28-training/`, analysis `report/data/2026-12-28-training-analysis/analysis.txt` (same output from the frozen copy). Adapter weights are not in the data folder; hashes are in `adapters/SHA256SUMS`.
+- Training: gen1 on 527 wins; practice gave 1,698 trials, 16.5% wins; gen2 on 808 wins of 6,976 trials. Held-out loss of gen2: 1.115 to 0.540.
+- Typical score (random mean = 1.00x): base 0.30x, random 0.78x, control 1.00x, gen1 1.83x, replay 2.46x, gen2 2.56x.
+- A, self-improvement: PASSED. gen2 minus base +3.11 (+2.54 to +3.60, x8.65), 10 of 10 seeds up, sign-flip p 0.002.
+- B, beats luck with the same memory: NOT PASSED. gen2 minus replay +0.06 (-0.35 to +0.47, x1.04), 4 of 10 seeds up, p 0.84.
+- Secondary: gen2 minus random +1.72 (+1.40 to +2.03); minus control +1.35 (+0.88 to +1.81); minus gen1 +0.49 (-0.03 to +1.00, not clear); gen1 minus base +2.62 (+2.15 to +3.10); base minus random -1.40 (-1.77 to -1.00); replay minus random +1.66 (+1.25 to +2.08).
+- Share of robots that beat the best so far: base 9.7%, random 16.2%, control 21.6%, replay 23.8%, gen1 31.2%, gen2 32.9%. Falls in all 5 builds: base 51%, replay 22%, gen2 11%.
+- Surprise 1: the untrained model is far worse than luck in the short-answer harness. It changes 4 genes in most answers (2,185 of 2,880) and 18% of its answers are unusable (gen2: 1.1%, mostly 1 or 2 genes). So part of the 8.65x is learning small, valid steps, not robot knowledge. The control points the same way: training on trials picked blind to the score already reaches 1.00x.
+- Surprise 2: gen2 beats its best more often per robot than replay (32.9% against 23.8%), yet ends level. Not explained; smaller gains per hit is one guess, not tested.
+- Skating check on the best robot of every task and arm (`skate_check_*.json`): the best-gripping foot slides 1 to 4 mm/s, never airborne, limp versions move about 8 mm or less. No exploit found.
+- Model https://huggingface.co/ratrektlabs/robot-rsi-qwen3.5-4b-lora and data (experiment 4 added) published with the owner's OK.
+- Exploratory, not planned: gen2 is ahead of replay early on: x1.65 after generation 3, x1.69 after 4, x1.58 after 5 (1.08 to 2.25, 8 of 10 seeds), then the gap closes to x1.04 at 10. A hint only; nine generations were looked at. Script: `lab/early_lead.py`.
+- Correction: the main ratio is x8.648, so it rounds to 8.6, not 8.7.
+- Descriptive, not planned: leg timing (`ph_fr`, `ph_rl`, `ph_rr`) brought 80% of the points gen2 gained, against 18% for base, 30% random, 63% control, 71% gen1, 64% replay. In 29 of 40 gen2 runs the best robot has legs out of time by 30 degrees or more (base 9 of 40). The start robots swing all legs together. When a robot changed several things at once, the gain is split equally. Script: `lab/leg_timing.py`.

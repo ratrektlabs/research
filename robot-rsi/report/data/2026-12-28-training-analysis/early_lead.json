@@ -1,0 +1,65 @@
+[
+ {
+  "generation": 2,
+  "ratio": 1.46,
+  "low90": 0.94,
+  "high90": 2.17,
+  "seeds_up": 8
+ },
+ {
+  "generation": 3,
+  "ratio": 1.65,
+  "low90": 1.06,
+  "high90": 2.49,
+  "seeds_up": 7
+ },
+ {
+  "generation": 4,
+  "ratio": 1.69,
+  "low90": 1.15,
+  "high90": 2.39,
+  "seeds_up": 8
+ },
+ {
+  "generation": 5,
+  "ratio": 1.58,
+  "low90": 1.08,
+  "high90": 2.25,
+  "seeds_up": 8
+ },
+ {
+  "generation": 6,
+  "ratio": 1.29,
+  "low90": 0.96,
+  "high90": 1.73,
+  "seeds_up": 6
+ },
+ {
+  "generation": 7,
+  "ratio": 1.16,
+  "low90": 0.88,
+  "high90": 1.53,
+  "seeds_up": 5
+ },
+ {
+  "generation": 8,
+  "ratio": 1.08,
+  "low90": 0.82,
+  "high90": 1.44,
+  "seeds_up": 4
+ },
+ {
+  "generation": 9,
+  "ratio": 1.07,
+  "low90": 0.82,
+  "high90": 1.42,
+  "seeds_up": 4
+ },
+ {
+  "generation": 10,
+  "ratio": 1.04,
+  "low90": 0.78,
+  "high90": 1.39,
+  "seeds_up": 4
+ }
+]

@@ -1,0 +1,22 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 1923.11it/s]
+   48 answers, longest prompt 745, 73s
+gen1 gen 2 runs 48 robots 192 mean best 58.1 12:38
+   48 answers, longest prompt 972, 90s
+gen1 gen 3 runs 48 robots 191 mean best 95.1 12:45
+   48 answers, longest prompt 1185, 103s
+gen1 gen 4 runs 48 robots 191 mean best 119.6 12:51
+   48 answers, longest prompt 1404, 121s
+gen1 gen 5 runs 48 robots 191 mean best 141.4 12:58
+   48 answers, longest prompt 1643, 136s
+gen1 gen 6 runs 48 robots 189 mean best 150.2 13:05
+   48 answers, longest prompt 1936, 154s
+gen1 gen 7 runs 48 robots 187 mean best 160.4 13:13
+   48 answers, longest prompt 2136, 171s
+gen1 gen 8 runs 48 robots 184 mean best 167.1 13:20
+   48 answers, longest prompt 2375, 184s
+gen1 gen 9 runs 48 robots 190 mean best 174.0 13:28
+   48 answers, longest prompt 2615, 201s
+gen1 gen 10 runs 48 robots 183 mean best 179.1 13:36
+round 2: 1698 trials, wins 16.5%
+pool 2: 6976 own trials, 808 wins (11.6%)
+DONE practise gen1

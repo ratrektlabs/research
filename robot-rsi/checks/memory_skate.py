@@ -2,7 +2,7 @@
 For the best robots of each test task: how fast the best-gripping planted foot slides, time airborne, whether the limp robot
 (all swings set to zero) also travels, and whether the recorded distance matches the scored one."""
 import base64, json, math, os, pathlib, statistics as st, struct, subprocess, sys
-R = pathlib.Path(__file__).resolve().parent.parent; sys.path[:0] = [str(R / "lab"), str(R)]; import scorer as S, tasks2, tasks3
+R = pathlib.Path(__file__).resolve().parent.parent; sys.path[:0] = [str(R / "lab"), str(R)]; import scorer as S, tasks2, tasks3, tasks4
 D = [json.loads(f.read_text()) for f in pathlib.Path(sys.argv[1]).glob("*.json")]
 def rot(q, v):
     x, y, z, w = q; n = (x*x+y*y+z*z+w*w)**.5; x, y, z, w = x/n, y/n, z/n, w/n

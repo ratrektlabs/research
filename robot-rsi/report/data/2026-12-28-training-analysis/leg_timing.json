@@ -1,0 +1,98 @@
+{
+ "base": {
+  "runs": 40,
+  "final_robot_legs_out_of_time": 9,
+  "of_which_back_pair_together": 0,
+  "median_score_if_out_of_time": 42.9,
+  "median_score_if_together": 11.4,
+  "share_of_points_by_change": {
+   "knee_phase": 0.19,
+   "leg timing": 0.18,
+   "knee_amp": 0.15,
+   "hip_amp": 0.1,
+   "thigh": 0.09
+  },
+  "first_timing_changes": 150,
+  "first_timing_changes_that_helped": 11
+ },
+ "random": {
+  "runs": 40,
+  "final_robot_legs_out_of_time": 24,
+  "of_which_back_pair_together": 2,
+  "median_score_if_out_of_time": 95.3,
+  "median_score_if_together": 19.3,
+  "share_of_points_by_change": {
+   "leg timing": 0.3,
+   "freq": 0.15,
+   "knee_phase": 0.08,
+   "thigh": 0.08,
+   "hip_bias": 0.07
+  },
+  "first_timing_changes": 327,
+  "first_timing_changes_that_helped": 46
+ },
+ "control": {
+  "runs": 40,
+  "final_robot_legs_out_of_time": 21,
+  "of_which_back_pair_together": 16,
+  "median_score_if_out_of_time": 151.1,
+  "median_score_if_together": 27.1,
+  "share_of_points_by_change": {
+   "leg timing": 0.63,
+   "hip_bias": 0.12,
+   "knee_amp": 0.07,
+   "freq": 0.06,
+   "body_w": 0.06
+  },
+  "first_timing_changes": 99,
+  "first_timing_changes_that_helped": 38
+ },
+ "gen1": {
+  "runs": 40,
+  "final_robot_legs_out_of_time": 28,
+  "of_which_back_pair_together": 22,
+  "median_score_if_out_of_time": 249.6,
+  "median_score_if_together": 52.3,
+  "share_of_points_by_change": {
+   "leg timing": 0.71,
+   "leg_x": 0.06,
+   "leg_t": 0.06,
+   "hip_bias": 0.05,
+   "body_w": 0.04
+  },
+  "first_timing_changes": 148,
+  "first_timing_changes_that_helped": 68
+ },
+ "gen2": {
+  "runs": 40,
+  "final_robot_legs_out_of_time": 29,
+  "of_which_back_pair_together": 26,
+  "median_score_if_out_of_time": 332.1,
+  "median_score_if_together": 85.1,
+  "share_of_points_by_change": {
+   "leg timing": 0.8,
+   "leg_t": 0.08,
+   "freq": 0.05,
+   "leg_x": 0.03,
+   "body_w": 0.02
+  },
+  "first_timing_changes": 229,
+  "first_timing_changes_that_helped": 124
+ },
+ "replay": {
+  "runs": 40,
+  "final_robot_legs_out_of_time": 32,
+  "of_which_back_pair_together": 24,
+  "median_score_if_out_of_time": 316.0,
+  "median_score_if_together": 50.8,
+  "share_of_points_by_change": {
+   "leg timing": 0.64,
+   "leg_x": 0.08,
+   "freq": 0.06,
+   "leg_t": 0.05,
+   "body_w": 0.04
+  },
+  "first_timing_changes": 166,
+  "first_timing_changes_that_helped": 66
+ }
+}

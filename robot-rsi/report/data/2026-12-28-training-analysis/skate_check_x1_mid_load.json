@@ -1,0 +1,110 @@
+[
+ {
+  "task": "x1_mid_load",
+  "arm": "random",
+  "seed": 7,
+  "score": 247.2,
+  "scored_mm": 261.6,
+  "recorded_mm": 261.6,
+  "body_mm_s": 44,
+  "best_grip_slide_mm_s": 3,
+  "airborne": 0.0,
+  "mm_per_cycle": 32,
+  "foot_sweep_mm": 33,
+  "limp_mm": 3.1,
+  "lowest_foot_z": [
+   -2.0,
+   -1.8
+  ]
+ },
+ {
+  "task": "x1_mid_load",
+  "arm": "replay",
+  "seed": 1,
+  "score": 453.7,
+  "scored_mm": 453.2,
+  "recorded_mm": 453.2,
+  "body_mm_s": 76,
+  "best_grip_slide_mm_s": 4,
+  "airborne": 0.0,
+  "mm_per_cycle": 63,
+  "foot_sweep_mm": 48,
+  "limp_mm": 0,
+  "lowest_foot_z": [
+   -1.2,
+   -1.7
+  ]
+ },
+ {
+  "task": "x1_mid_load",
+  "arm": "base",
+  "seed": 9,
+  "score": 67.7,
+  "scored_mm": 114.3,
+  "recorded_mm": 114.3,
+  "body_mm_s": 19,
+  "best_grip_slide_mm_s": 2,
+  "airborne": 0.0,
+  "mm_per_cycle": 17,
+  "foot_sweep_mm": 45,
+  "limp_mm": 0,
+  "lowest_foot_z": [
+   -1.6,
+   -1.5
+  ]
+ },
+ {
+  "task": "x1_mid_load",
+  "arm": "control",
+  "seed": 6,
+  "score": 317.4,
+  "scored_mm": 318.5,
+  "recorded_mm": 318.5,
+  "body_mm_s": 53,
+  "best_grip_slide_mm_s": 3,
+  "airborne": 0.0,
+  "mm_per_cycle": 48,
+  "foot_sweep_mm": 36,
+  "limp_mm": 3.7,
+  "lowest_foot_z": [
+   -1.2,
+   -1.8
+  ]
+ },
+ {
+  "task": "x1_mid_load",
+  "arm": "gen1",
+  "seed": 3,
+  "score": 397.7,
+  "scored_mm": 401,
+  "recorded_mm": 401,
+  "body_mm_s": 67,
+  "best_grip_slide_mm_s": 2,
+  "airborne": 0.0,
+  "mm_per_cycle": 51,
+  "foot_sweep_mm": 36,
+  "limp_mm": 0,
+  "lowest_foot_z": [
+   -1.2,
+   -1.0
+  ]
+ },
+ {
+  "task": "x1_mid_load",
+  "arm": "gen2",
+  "seed": 7,
+  "score": 384.8,
+  "scored_mm": 385.8,
+  "recorded_mm": 385.8,
+  "body_mm_s": 64,
+  "best_grip_slide_mm_s": 2,
+  "airborne": 0.0,
+  "mm_per_cycle": 56,
+  "foot_sweep_mm": 39,
+  "limp_mm": 0,
+  "lowest_foot_z": [
+   -1.0,
+   -1.3
+  ]
+ }
+]

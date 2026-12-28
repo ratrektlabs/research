@@ -1,0 +1,20 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 1883.56it/s]
+   40 answers, longest prompt 751, 87s
+base gen 2 runs 40 robots 160 mean best 9.5 18:07
+   40 answers, longest prompt 1059, 112s
+base gen 3 runs 40 robots 137 mean best 15.9 18:11
+   40 answers, longest prompt 1387, 127s
+base gen 4 runs 40 robots 141 mean best 19.6 18:16
+   40 answers, longest prompt 1729, 138s
+base gen 5 runs 40 robots 141 mean best 21.3 18:21
+   40 answers, longest prompt 2085, 156s
+base gen 6 runs 40 robots 136 mean best 22.4 18:26
+   40 answers, longest prompt 2444, 167s
+base gen 7 runs 40 robots 143 mean best 23.2 18:32
+   40 answers, longest prompt 2808, 190s
+base gen 8 runs 40 robots 140 mean best 24.2 18:37
+   40 answers, longest prompt 3114, 204s
+base gen 9 runs 40 robots 138 mean best 24.2 18:43
+   40 answers, longest prompt 3450, 223s
+base gen 10 runs 40 robots 137 mean best 25.3 18:49
+DONE test base

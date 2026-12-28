@@ -1,0 +1,10 @@
+replay gen 2 runs 40 robots 160 mean best 89.6 13:42
+replay gen 3 runs 40 robots 160 mean best 121.2 13:48
+replay gen 4 runs 40 robots 160 mean best 144.0 13:53
+replay gen 5 runs 40 robots 160 mean best 165.0 13:59
+replay gen 6 runs 40 robots 160 mean best 189.2 14:04
+replay gen 7 runs 40 robots 160 mean best 204.2 14:09
+replay gen 8 runs 40 robots 160 mean best 217.9 14:14
+replay gen 9 runs 40 robots 160 mean best 223.2 14:19
+replay gen 10 runs 40 robots 160 mean best 236.0 14:23
+DONE test replay
