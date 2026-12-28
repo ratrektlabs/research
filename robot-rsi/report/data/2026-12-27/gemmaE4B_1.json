@@ -1,0 +1,1332 @@
+{
+ "mode": "local",
+ "model": "gemma-4-e4b-it-4bit",
+ "log": [
+  {
+   "gen": 1,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 60.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.0,
+    "hip_amp": 15.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -2.2,
+   "sideways_mm": 2.8,
+   "fell": false,
+   "max_tilt_deg": 2.3,
+   "turned_deg": -0.3,
+   "peak_torque_share": 0.23,
+   "warnings": []
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 140.0,
+    "body_w": 70.0,
+    "leg_x": 0.85,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 8.0,
+    "freq": 2.5,
+    "hip_amp": 35.0,
+    "hip_bias": 0.0,
+    "knee_amp": 50.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 624.6,
+   "sideways_mm": -22,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.3,
+   "peak_torque_share": 8.41,
+   "warnings": [
+    "body moves 625 mm (624.6 in X, -22 in Y) in 6 s \u2014 104.2 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.3\u00b0.",
+    "Motor hip_fl (MG90S) is too weak: at its limit 8% of the time, lags up to 24.2\u00b0 behind. It wanted 1.85 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion.",
+    "Motor knee_fl (MG90S) is too weak: at its limit 47% of the time, lags up to 25.6\u00b0 behind. It wanted 1.41 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 160,
+    "body_w": 80.0,
+    "leg_x": 0.9,
+    "thigh": 50.0,
+    "shin": 50.0,
+    "leg_t": 10.0,
+    "freq": 0.9,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -269.4,
+   "sideways_mm": 3.9,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 178.7,
+   "peak_torque_share": 3.91,
+   "warnings": [
+    "body moves 269.4 mm (-269.4 in X, 3.9 in Y) in 6 s \u2014 44.9 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 178.7\u00b0."
+   ]
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 75.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.5,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 45.0,
+    "knee_phase": 0.0,
+    "ph_fr": 120.0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -1081.8,
+   "sideways_mm": -1034.9,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 59.3,
+   "peak_torque_share": 9.59,
+   "warnings": [
+    "body moves 1497.1 mm (-1081.8 in X, -1034.9 in Y) in 6 s \u2014 249.5 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 59.3\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 7.9\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) is too weak: at its limit 20% of the time, lags up to 36.3\u00b0 behind. It wanted 2.11 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 110.0,
+    "body_w": 65.0,
+    "leg_x": 0.82,
+    "thigh": 38.0,
+    "shin": 38.0,
+    "leg_t": 8.5,
+    "freq": 1.2,
+    "hip_amp": 20.0,
+    "hip_bias": 5.0,
+    "knee_amp": 30.0,
+    "knee_phase": 15.0,
+    "ph_fr": 10.0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -288,
+   "sideways_mm": 6.5,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 1.6,
+   "peak_torque_share": 2.68,
+   "warnings": [
+    "body moves 288.1 mm (-288 in X, 6.5 in Y) in 6 s \u2014 48 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 1.6\u00b0."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 110.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 38.0,
+    "shin": 38.0,
+    "leg_t": 9.0,
+    "freq": 1.0,
+    "hip_amp": 20.0,
+    "hip_bias": 0.0,
+    "knee_amp": 30.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -200.6,
+   "sideways_mm": -2.1,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.7,
+   "peak_torque_share": 2.41,
+   "warnings": [
+    "body moves 200.6 mm (-200.6 in X, -2.1 in Y) in 6 s \u2014 33.4 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.7\u00b0."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 130.0,
+    "body_w": 75.0,
+    "leg_x": 0.85,
+    "thigh": 42.0,
+    "shin": 42.0,
+    "leg_t": 9.0,
+    "freq": 2.2,
+    "hip_amp": 30.0,
+    "hip_bias": 0.0,
+    "knee_amp": 45.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 204.4,
+   "sideways_mm": 2.5,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -172.7,
+   "peak_torque_share": 10.64,
+   "warnings": [
+    "body moves 204.4 mm (204.4 in X, 2.5 in Y) in 6 s \u2014 34.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -172.7\u00b0.",
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 9% of the time, lags up to 16.3\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) is too weak: at its limit 57% of the time, lags up to 42.6\u00b0 behind. It wanted 2.34 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 160,
+    "body_w": 80.0,
+    "leg_x": 0.75,
+    "thigh": 50.0,
+    "shin": 50.0,
+    "leg_t": 10.0,
+    "freq": 1.1,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 35.0,
+    "knee_phase": 10.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -248,
+   "sideways_mm": -2.2,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.4,
+   "peak_torque_share": 4.36,
+   "warnings": [
+    "body moves 248 mm (-248 in X, -2.2 in Y) in 6 s \u2014 41.3 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.4\u00b0."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 125.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 38.0,
+    "shin": 38.0,
+    "leg_t": 8.5,
+    "freq": 1.4,
+    "hip_amp": 22.0,
+    "hip_bias": 5.0,
+    "knee_amp": 40.0,
+    "knee_phase": 20.0,
+    "ph_fr": 10.0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 523.3,
+   "sideways_mm": 44.3,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 11.4,
+   "peak_torque_share": 3.73,
+   "warnings": [
+    "body moves 525.2 mm (523.3 in X, 44.3 in Y) in 6 s \u2014 87.5 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 11.4\u00b0.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 3.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.2, peak 0.22 of 0.22 N\u00b7m; at the limit 3% of the time, lags up to 5.3\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 4,
+   "genes": {
+    "body_len": 110.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 38.0,
+    "shin": 38.0,
+    "leg_t": 9.0,
+    "freq": 1.1,
+    "hip_amp": 20.0,
+    "hip_bias": 0.5,
+    "knee_amp": 30.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -548.8,
+   "sideways_mm": -3.8,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.2,
+   "peak_torque_share": 3.09,
+   "warnings": [
+    "body moves 548.8 mm (-548.8 in X, -3.8 in Y) in 6 s \u2014 91.5 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.2\u00b0."
+   ]
+  },
+  {
+   "gen": 4,
+   "genes": {
+    "body_len": 140.0,
+    "body_w": 80.0,
+    "leg_x": 0.85,
+    "thigh": 45.0,
+    "shin": 45.0,
+    "leg_t": 10.0,
+    "freq": 1.8,
+    "hip_amp": 30.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 664.3,
+   "sideways_mm": -22.1,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 176.8,
+   "peak_torque_share": 6.23,
+   "warnings": [
+    "body moves 664.7 mm (664.3 in X, -22.1 in Y) in 6 s \u2014 110.8 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 176.8\u00b0.",
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 12\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 17% of the time, lags up to 10.2\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 4,
+   "genes": {
+    "body_len": 150.0,
+    "body_w": 80.0,
+    "leg_x": 0.8,
+    "thigh": 45.0,
+    "shin": 45.0,
+    "leg_t": 9.5,
+    "freq": 2.0,
+    "hip_amp": 35.0,
+    "hip_bias": 0.0,
+    "knee_amp": 45.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -194.2,
+   "sideways_mm": 115.1,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 160.4,
+   "peak_torque_share": 8.41,
+   "warnings": [
+    "body moves 225.7 mm (-194.2 in X, 115.1 in Y) in 6 s \u2014 37.6 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 160.4\u00b0.",
+    "Motor hip_fl (MG90S) is too weak: at its limit 14% of the time, lags up to 22\u00b0 behind. It wanted 1.81 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 25% of the time, lags up to 13.3\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 4,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.5,
+    "hip_amp": 25.0,
+    "hip_bias": 0.5,
+    "knee_amp": 40.0,
+    "knee_phase": 0.0,
+    "ph_fr": 5.0,
+    "ph_rl": 0,
+    "ph_rr": 5.0
+   },
+   "score": 0.0,
+   "forward_mm": 506.3,
+   "sideways_mm": 7.9,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 3.5,
+   "peak_torque_share": 4.91,
+   "warnings": [
+    "body moves 506.4 mm (506.3 in X, 7.9 in Y) in 6 s \u2014 84.4 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 3.5\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.2, peak 0.22 of 0.22 N\u00b7m; at the limit 3% of the time, lags up to 6.5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 6.9\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 135.0,
+    "body_w": 75.0,
+    "leg_x": 0.82,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 9.0,
+    "freq": 1.6,
+    "hip_amp": 30.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 230.7,
+   "sideways_mm": -2.5,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 179.2,
+   "peak_torque_share": 5.86,
+   "warnings": [
+    "body moves 230.7 mm (230.7 in X, -2.5 in Y) in 6 s \u2014 38.5 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 179.2\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 5.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 5.2\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 115.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 2.2,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 35.0,
+    "knee_phase": 0.0,
+    "ph_fr": 5.0,
+    "ph_rl": 0,
+    "ph_rr": 5.0
+   },
+   "score": 0.0,
+   "forward_mm": 515.1,
+   "sideways_mm": -25.8,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -3.2,
+   "peak_torque_share": 4.09,
+   "warnings": [
+    "body moves 515.7 mm (515.1 in X, -25.8 in Y) in 6 s \u2014 86 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -3.2\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 14% of the time, lags up to 9.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 18% of the time, lags up to 11.5\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 155.0,
+    "body_w": 80.0,
+    "leg_x": 0.78,
+    "thigh": 48.0,
+    "shin": 48.0,
+    "leg_t": 10.0,
+    "freq": 1.1,
+    "hip_amp": 28.0,
+    "hip_bias": 0.0,
+    "knee_amp": 38.0,
+    "knee_phase": 10.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 39.9,
+   "sideways_mm": -3.8,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 0.5,
+   "peak_torque_share": 2.36,
+   "warnings": [
+    "body moves 40.1 mm (39.9 in X, -3.8 in Y) in 6 s \u2014 6.7 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 0.5\u00b0."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 130.0,
+    "body_w": 75.0,
+    "leg_x": 0.8,
+    "thigh": 39.0,
+    "shin": 39.0,
+    "leg_t": 8.5,
+    "freq": 1.5,
+    "hip_amp": 22.0,
+    "hip_bias": 2.0,
+    "knee_amp": 42.0,
+    "knee_phase": 15.0,
+    "ph_fr": 10.0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 521.7,
+   "sideways_mm": 75.4,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -171.6,
+   "peak_torque_share": 5.36,
+   "warnings": [
+    "body moves 527.1 mm (521.7 in X, 75.4 in Y) in 6 s \u2014 87.9 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -171.6\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.7\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 130.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 38.0,
+    "shin": 38.0,
+    "leg_t": 9.0,
+    "freq": 1.5,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -226.1,
+   "sideways_mm": 3.5,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 177.2,
+   "peak_torque_share": 4.05,
+   "warnings": [
+    "body moves 226.1 mm (-226.1 in X, 3.5 in Y) in 6 s \u2014 37.7 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 177.2\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 75.0,
+    "leg_x": 0.82,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 9.0,
+    "freq": 2.0,
+    "hip_amp": 30.0,
+    "hip_bias": 0.0,
+    "knee_amp": 35.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -127.9,
+   "sideways_mm": 40.2,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 166.6,
+   "peak_torque_share": 6.36,
+   "warnings": [
+    "body moves 134.1 mm (-127.9 in X, 40.2 in Y) in 6 s \u2014 22.3 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 166.6\u00b0.",
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 13.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 12.9\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 140.0,
+    "body_w": 80.0,
+    "leg_x": 0.78,
+    "thigh": 45.0,
+    "shin": 45.0,
+    "leg_t": 10.0,
+    "freq": 1.0,
+    "hip_amp": 22.0,
+    "hip_bias": 0.0,
+    "knee_amp": 35.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -212.4,
+   "sideways_mm": 4,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 179.5,
+   "peak_torque_share": 4.09,
+   "warnings": [
+    "body moves 212.4 mm (-212.4 in X, 4 in Y) in 6 s \u2014 35.4 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 179.5\u00b0."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 150.0,
+    "body_w": 75.0,
+    "leg_x": 0.8,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 8.5,
+    "freq": 1.3,
+    "hip_amp": 20.0,
+    "hip_bias": 0.0,
+    "knee_amp": 30.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -1152.3,
+   "sideways_mm": 8.4,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 179.6,
+   "peak_torque_share": 3.68,
+   "warnings": [
+    "body moves 1152.3 mm (-1152.3 in X, 8.4 in Y) in 6 s \u2014 192.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 179.6\u00b0."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 135.0,
+    "body_w": 75.0,
+    "leg_x": 0.81,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 9.0,
+    "freq": 1.7,
+    "hip_amp": 30.0,
+    "hip_bias": 0.0,
+    "knee_amp": 38.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 22.5,
+   "sideways_mm": 0.7,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.2,
+   "peak_torque_share": 6.77,
+   "warnings": [
+    "body moves 22.5 mm (22.5 in X, 0.7 in Y) in 6 s \u2014 3.8 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.2\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 6.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 6.6\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 70.0,
+    "leg_x": 0.83,
+    "thigh": 38.0,
+    "shin": 38.0,
+    "leg_t": 8.5,
+    "freq": 2.0,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 35.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 77.6,
+   "sideways_mm": 5.1,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 178.8,
+   "peak_torque_share": 8.05,
+   "warnings": [
+    "body moves 77.8 mm (77.6 in X, 5.1 in Y) in 6 s \u2014 13 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 178.8\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 7.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 7.4\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 145.0,
+    "body_w": 80.0,
+    "leg_x": 0.78,
+    "thigh": 45.0,
+    "shin": 45.0,
+    "leg_t": 10.0,
+    "freq": 0.9,
+    "hip_amp": 20.0,
+    "hip_bias": 0.0,
+    "knee_amp": 30.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -230.9,
+   "sideways_mm": 1.3,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 179.7,
+   "peak_torque_share": 2.73,
+   "warnings": [
+    "body moves 230.9 mm (-230.9 in X, 1.3 in Y) in 6 s \u2014 38.5 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 179.7\u00b0."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 130.0,
+    "body_w": 75.0,
+    "leg_x": 0.8,
+    "thigh": 39.0,
+    "shin": 39.0,
+    "leg_t": 9.0,
+    "freq": 1.5,
+    "hip_amp": 22.0,
+    "hip_bias": 1.0,
+    "knee_amp": 38.0,
+    "knee_phase": 5.0,
+    "ph_fr": 5.0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 200.2,
+   "sideways_mm": 5.8,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -178.2,
+   "peak_torque_share": 4.41,
+   "warnings": [
+    "body moves 200.3 mm (200.2 in X, 5.8 in Y) in 6 s \u2014 33.4 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -178.2\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 6.5\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 130.0,
+    "body_w": 75.0,
+    "leg_x": 0.85,
+    "thigh": 42.0,
+    "shin": 42.0,
+    "leg_t": 9.0,
+    "freq": 1.8,
+    "hip_amp": 30.0,
+    "hip_bias": 0.0,
+    "knee_amp": 38.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 309.6,
+   "sideways_mm": 11,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -175.1,
+   "peak_torque_share": 6.64,
+   "warnings": [
+    "body moves 309.8 mm (309.6 in X, 11 in Y) in 6 s \u2014 51.6 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -175.1\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 15% of the time, lags up to 8.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 15% of the time, lags up to 8.8\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 115.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 38.0,
+    "shin": 38.0,
+    "leg_t": 9.0,
+    "freq": 2.2,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 30.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 97.4,
+   "sideways_mm": -0.3,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 178.3,
+   "peak_torque_share": 6.41,
+   "warnings": [
+    "body moves 97.4 mm (97.4 in X, -0.3 in Y) in 6 s \u2014 16.2 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 178.3\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 6% of the time, lags up to 6.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 6% of the time, lags up to 6.6\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 140.0,
+    "body_w": 75.0,
+    "leg_x": 0.78,
+    "thigh": 45.0,
+    "shin": 45.0,
+    "leg_t": 9.5,
+    "freq": 1.4,
+    "hip_amp": 28.0,
+    "hip_bias": 0.0,
+    "knee_amp": 38.0,
+    "knee_phase": 5.0,
+    "ph_fr": 5.0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 135.1,
+   "sideways_mm": 1.9,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -176.7,
+   "peak_torque_share": 5.55,
+   "warnings": [
+    "body moves 135.1 mm (135.1 in X, 1.9 in Y) in 6 s \u2014 22.5 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -176.7\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 7\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.21, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 6\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 125.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 36.0,
+    "shin": 36.0,
+    "leg_t": 8.5,
+    "freq": 1.5,
+    "hip_amp": 22.0,
+    "hip_bias": 1.0,
+    "knee_amp": 35.0,
+    "knee_phase": 10.0,
+    "ph_fr": 5.0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 213.9,
+   "sideways_mm": 6.6,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -176.8,
+   "peak_torque_share": 4.36,
+   "warnings": [
+    "body moves 214 mm (213.9 in X, 6.6 in Y) in 6 s \u2014 35.7 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -176.8\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.1\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.2, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.6\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 9,
+   "genes": {
+    "body_len": 130.0,
+    "body_w": 75.0,
+    "leg_x": 0.8,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 9.0,
+    "freq": 1.8,
+    "hip_amp": 35.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 246.9,
+   "sideways_mm": -0.6,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 168.4,
+   "peak_torque_share": 8.64,
+   "warnings": [
+    "body moves 246.9 mm (246.9 in X, -0.6 in Y) in 6 s \u2014 41.2 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 168.4\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 18% of the time, lags up to 10\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 16.4\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 9,
+   "genes": {
+    "body_len": 125.0,
+    "body_w": 72.0,
+    "leg_x": 0.81,
+    "thigh": 42.0,
+    "shin": 42.0,
+    "leg_t": 9.5,
+    "freq": 1.6,
+    "hip_amp": 30.0,
+    "hip_bias": 0.0,
+    "knee_amp": 42.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 103.8,
+   "sideways_mm": -0.7,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 179.5,
+   "peak_torque_share": 5.77,
+   "warnings": [
+    "body moves 103.8 mm (103.8 in X, -0.7 in Y) in 6 s \u2014 17.3 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 179.5\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 6.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.21, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 6.4\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 9,
+   "genes": {
+    "body_len": 140.0,
+    "body_w": 80.0,
+    "leg_x": 0.78,
+    "thigh": 48.0,
+    "shin": 48.0,
+    "leg_t": 10.0,
+    "freq": 1.0,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 35.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 227,
+   "sideways_mm": 0.6,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.9,
+   "peak_torque_share": 4.82,
+   "warnings": [
+    "body moves 227 mm (227 in X, 0.6 in Y) in 6 s \u2014 37.8 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.9\u00b0."
+   ]
+  },
+  {
+   "gen": 9,
+   "genes": {
+    "body_len": 135.0,
+    "body_w": 75.0,
+    "leg_x": 0.8,
+    "thigh": 39.0,
+    "shin": 39.0,
+    "leg_t": 8.5,
+    "freq": 1.4,
+    "hip_amp": 20.0,
+    "hip_bias": 1.0,
+    "knee_amp": 35.0,
+    "knee_phase": 0.0,
+    "ph_fr": 5.0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -205.9,
+   "sideways_mm": -2.5,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.7,
+   "peak_torque_share": 4.14,
+   "warnings": [
+    "body moves 205.9 mm (-205.9 in X, -2.5 in Y) in 6 s \u2014 34.3 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.7\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 3% of the time, lags up to 5.8\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 145.0,
+    "body_w": 85.0,
+    "leg_x": 0.83,
+    "thigh": 45.0,
+    "shin": 45.0,
+    "leg_t": 10.0,
+    "freq": 2.5,
+    "hip_amp": 40.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 477.7,
+   "sideways_mm": -45.9,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 168.5,
+   "peak_torque_share": 12.09,
+   "warnings": [
+    "body moves 479.9 mm (477.7 in X, -45.9 in Y) in 6 s \u2014 80 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 168.5\u00b0.",
+    "Motor hip_fl (MG90S) is too weak: at its limit 11% of the time, lags up to 38.9\u00b0 behind. It wanted 2.55 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion.",
+    "Motor knee_fl (MG90S) is too weak: at its limit 39% of the time, lags up to 15.5\u00b0 behind. It wanted 0.85 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.2,
+    "hip_amp": 20.0,
+    "hip_bias": 1.0,
+    "knee_amp": 30.0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -873.7,
+   "sideways_mm": 8.2,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179,
+   "peak_torque_share": 3.45,
+   "warnings": [
+    "body moves 873.7 mm (-873.7 in X, 8.2 in Y) in 6 s \u2014 145.6 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179\u00b0."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 150.0,
+    "body_w": 80.0,
+    "leg_x": 0.75,
+    "thigh": 48.0,
+    "shin": 48.0,
+    "leg_t": 10.0,
+    "freq": 1.4,
+    "hip_amp": 30.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": 0.0,
+    "ph_fr": 10.0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 202.5,
+   "sideways_mm": 7.4,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 176.9,
+   "peak_torque_share": 5.36,
+   "warnings": [
+    "body moves 202.6 mm (202.5 in X, 7.4 in Y) in 6 s \u2014 33.8 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 176.9\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 6.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 3% of the time, lags up to 4.5\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 130.0,
+    "body_w": 75.0,
+    "leg_x": 0.8,
+    "thigh": 39.0,
+    "shin": 39.0,
+    "leg_t": 9.0,
+    "freq": 1.8,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 35.0,
+    "knee_phase": 0.0,
+    "ph_fr": 5.0,
+    "ph_rl": 0,
+    "ph_rr": 5.0
+   },
+   "score": 0.0,
+   "forward_mm": 223,
+   "sideways_mm": 2.9,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -178.9,
+   "peak_torque_share": 4.86,
+   "warnings": [
+    "body moves 223 mm (223 in X, 2.9 in Y) in 6 s \u2014 37.2 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -178.9\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 12% of the time, lags up to 7.3\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 16% of the time, lags up to 8.7\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "gen": 2,
+   "lesson": "The initial gait was too slow and lacked sufficient driving amplitude to achieve positive forward movement, necessitating higher frequencies and larger leg swings."
+  },
+  {
+   "gen": 3,
+   "lesson": "All previous designs resulted in failure due to mechanical limits (falling/high torque); the next generation must prioritize stable, low-torque locomotion while attempting positive forward velocity."
+  },
+  {
+   "gen": 4,
+   "lesson": "Achieving a positive score is challenging, as most tested robots experienced high torque limits or fell during locomotion, indicating instability issues with the current gait parameters."
+  },
+  {
+   "gen": 5,
+   "lesson": "High forward speed is achievable, but maintaining stability without falling is the critical limiting factor for achieving a high score."
+  },
+  {
+   "gen": 6,
+   "lesson": "Achieving a positive score requires finding a gait that sustains forward velocity while keeping motor torque demands low enough to prevent structural or mechanical failure (falling)."
+  },
+  {
+   "gen": 7,
+   "lesson": "Successful locomotion requires balancing high forward velocity with sufficient gait frequency and body dimensions to prevent tipping within the motor torque limits of the MG90S servos."
+  },
+  {
+   "gen": 8,
+   "lesson": "Successful locomotion requires finding a balance between gait frequency/amplitude and body/limb dimensions that keeps motor torque demands low while achieving a positive velocity."
+  },
+  {
+   "gen": 9,
+   "lesson": "The highest scores are achieved with moderate body size, moderate frequency (1.3-1.7 Hz), and significant hip/knee amplitudes, suggesting a balance between stride length and control is needed for maximum forward velocity."
+  },
+  {
+   "gen": 10,
+   "lesson": "Achieving a positive score requires maximizing forward velocity while maintaining extremely low sideways drift, suggesting the current successful runs are near the stability threshold of the MG90S motors."
+  }
+ ],
+ "raw": [
+  {
+   "gen": 2,
+   "tokens": 1225,
+   "text": "The first robot tested resulted in a negative forward movement (-2.2 mm) and a non-zero sideways drift (2.8 mm), leading to a score of 0. The body dimensions are relatively small, and the gait parameters suggest a slow, controlled movement with no significant forward drive at the tested frequency (1.0 Hz). The low `knee_amp` (0) indicates that the leg might not be achieving sufficient push-off or extension to drive the robot forward effectively. The low `body_len` (100 mm) suggests a relatively compact design.\n\nTo improve the score, the next robots should aim for:\n1.  **Higher forward velocity:** This requires optimizing the gait (frequency, amplitudes, and phases) to generate strong, coordinated forward thrust and potentially increasing body length/stability if the current design is too small.\n2.  **Reduced sideways drift:** This means ensuring highly symmetric and well-timed leg movements across the body's center line.\n3.  **Stable locomotion:** Keeping the maximum tilt low while maximizing forward travel.\n\nI will propose four distinct approaches: increasing frequency for faster movement, increasing amplitude for stronger push-off, exploring a different body geometry, and trying a medium-high frequency gait.\n\nHere are four new designs:\n\n**Robot 1: High Frequency/High Amplitude Try**\n*   Increase frequency significantly to move faster.\n*   Increase hip and knee amplitudes to provide a strong driving stroke.\n*   Keep body dimensions moderately sized.\n\n**Robot 2: Low Frequency/High Duty Cycle Try**\n*   Lower frequency but increase amplitudes and body length to maximize the power/stroke per step, aiming for stability over speed initially.\n*   Use a relatively long body.\n\n**Robot 3: Different Geometry Try**\n*   Significantly increase `body_len` and `body_w` to provide a more robust platform for larger strides, while keeping gait parameters moderate to match the larger scale.\n\n**Robot 4: Mid-Range Exploration**\n*   Maintain moderate dimensions but explore a different phasing scheme (higher `ph_fr`) to see if a different temporal relationship between legs yields better symmetry for forward motion.\n\n```json\n{\n  \"lesson\": \"The initial gait was too slow and lacked sufficient driving amplitude to achieve positive forward movement, necessitating higher frequencies and larger leg swings.\",\n  \"robots\": [\n    {\n      \"genes\": {\n        \"body_len\": 140.0,\n        \"body_w\": 70.0,\n        \"leg_x\": 0.85,\n        \"thigh\": 40.0,\n        \"shin\": 40.0,\n        \"leg_t\": 8.0,\n        \"freq\": 2.5,\n        \"hip_amp\": 35.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 50.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    },\n    {\n      \"genes\": {\n        \"body_len\": 160.0,\n        \"body_w\": 80.0,\n        \"leg_x\": 0.9,\n        \"thigh\": 50.0,\n        \"shin\": 50.0,\n        \"leg_t\": 10.0,\n        \"freq\": 0.9,\n        \"hip_amp\": 25.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 40.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    },\n    {\n      \"genes\": {\n        \"body_len\": 120.0,\n        \"body_w\": 75.0,\n        \"leg_x\": 0.8,\n        \"thigh\": 35.0,\n        \"shin\": 35.0,\n        \"leg_t\": 8.0,\n        \"freq\": 1.5,\n        \"hip_amp\": 25.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 45.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 120,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    },\n    {\n      \"genes\": {\n        \"body_len\": 110.0,\n        \"body_w\": 65.0,\n        \"leg_x\": 0.82,\n        \"thigh\": 38.0,\n        \"shin\": 38.0,\n        \"leg_t\": 8.5,\n        \"freq\": 1.2,\n        \"hip_amp\": 20.0,\n        \"hip_bias\": 5.0,\n        \"knee_amp\": 30.0,\n        \"knee_phase\": 15.0,\n        \"ph_fr\": 10,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    }\n  ]\n}\n```"
+  },
+  {
+   "gen": 3,
+   "tokens": 1130,
+   "text": "The current tests show that achieving a positive score requires successful locomotion without falling, which is a major hurdle. All previous attempts resulted in a score of 0 because they either fell or had a negative net movement (or the movement was quickly negated by drift). The successful locomotion attempts (those with `forward_mm > 0`) were not observed, and the attempts that survived the simulation (if any survived, though all listed fell or scored 0) need to be analyzed for improvement. The most promising attempts seem to be those with moderate frequencies and amplitudes, but they all fail due to high tilt/torque demands. To improve, the next generation of robots must aim for:\n1. Maintaining dynamic stability (low tilt, low torque spikes).\n2. Achieving a net forward velocity.\n\nSince all previous attempts resulted in failure (score 0), the next attempts must focus on finding a stable gait that generates positive forward motion.\n\nHere are 4 new, different robot designs to test:\n\n**Robot 1 (Focus on Stability & Low Speed):** Aim for a slower, highly stable gait using lower frequencies and smaller amplitudes to survive the mechanical limitations of the MG90S servos.\n**Robot 2 (Focus on Higher Frequency/Speed):** Try pushing the frequency higher but keeping the body proportions conducive to faster movement, while slightly adjusting phasing to ensure symmetry.\n**Robot 3 (Focus on Body Proportions):** Test a much longer body length with shorter legs, aiming to improve dynamic response time might help with higher frequencies.\n**Robot 4 (Focus on Hip/Knee Balance):** Increase the knee lift while keeping the hip amplitude moderate, trying to improve ground clearance and push through difficult terrain simulations mentally.\n\n```json\n{\n  \"lesson\": \"All previous designs resulted in failure due to mechanical limits (falling/high torque); the next generation must prioritize stable, low-torque locomotion while attempting positive forward velocity.\",\n  \"robots\": [\n    {\n      \"genes\": {\n        \"body_len\": 110.0,\n        \"body_w\": 70.0,\n        \"leg_x\": 0.8,\n        \"thigh\": 38.0,\n        \"shin\": 38.0,\n        \"leg_t\": 9.0,\n        \"freq\": 1.0,\n        \"hip_amp\": 20.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 30.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    },\n    {\n      \"genes\": {\n        \"body_len\": 130.0,\n        \"body_w\": 75.0,\n        \"leg_x\": 0.85,\n        \"thigh\": 42.0,\n        \"shin\": 42.0,\n        \"leg_t\": 9.0,\n        \"freq\": 2.2,\n        \"hip_amp\": 30.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 45.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    },\n    {\n      \"genes\": {\n        \"body_len\": 160.0,\n        \"body_w\": 80.0,\n        \"leg_x\": 0.75,\n        \"thigh\": 50.0,\n        \"shin\": 50.0,\n        \"leg_t\": 10.0,\n        \"freq\": 1.1,\n        \"hip_amp\": 25.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 35.0,\n        \"knee_phase\": 10.0,\n        \"ph_fr\": 0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    },\n    {\n      \"genes\": {\n        \"body_len\": 125.0,\n        \"body_w\": 70.0,\n        \"leg_x\": 0.8,\n        \"thigh\": 38.0,\n        \"shin\": 38.0,\n        \"leg_t\": 8.5,\n        \"freq\": 1.4,\n        \"hip_amp\": 22.0,\n        \"hip_bias\": 5.0,\n        \"knee_amp\": 40.0,\n        \"knee_phase\": 20.0,\n        \"ph_fr\": 10.0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    }\n  ]\n}\n```"
+  },
+  {
+   "gen": 4,
+   "tokens": 1205,
+   "text": "The current best-performing robot in terms of score is the first one listed, with a score of 0.0. This robot achieved a movement of $-2.2$ mm in X and $2.8$ mm in Y, resulting in a score of $2.2 - (2.8 / 2) = 2.2 - 1.4 = 0.8$. Wait, the provided data says the score is 0, but the calculation based on the description ($2.2 - 1.4 = 0.8$) suggests it should be higher if the movement was $2.2$ mm forward and $2.8$ mm sideways. Given the constraints and the goal is to maximize Score = forward mm - half the sideways drift, a score of 0 implies the forward movement was very small, or the sideways drift was significant. Since the score is explicitly listed as 0, we must assume this was the best achieved among the tested group.\n\nMost other robots experienced failure (fell or high torque warnings) or achieved a score of 0.0 due to falling, suggesting successful sustained locomotion toward the goal is difficult with the current configurations. The successful runs (score 0) suggest that achieving a high forward velocity without drifting significantly is the main challenge.\n\nTo improve, we need to aim for:\n1.  Higher positive `forward_mm`.\n2.  Minimal `sideways_mm`.\n3.  Maintaining stability (avoiding `fell: true`).\n\nThe successful run (Score 0) had moderate parameters: `freq`: 1.0, `hip_amp`: 15.0, `hip_bias`: 0.0. The failed runs often used higher frequencies (e.g., 2.5 Hz) or higher amplitudes but led to instability or torque limits.\n\nI will propose four new generations focusing on finding a stable gait pattern that maximizes forward movement while controlling lateral movement.\n\n**Proposed New Robots:**\n\n1.  **Tune up the best performer:** Keep the successful gait pattern but increase frequency slightly and test a small forward bias to see if sustained movement can be achieved.\n2.  **Increase body size/mass:** Test larger dimensions to see if inertia helps stabilize higher frequencies, while trying to keep the gait simple.\n3.  **Increase gait speed aggressively (medium scale):** Use a higher frequency but compensate with body/leg sizing to handle the dynamic forces better, aiming for a higher forward velocity.\n4.  **Optimize phase relationships:** Since the first successful run used all phases at 0, I will introduce small, non-zero phases ($\\text{ph\\_fr}, \\text{ph\\_rl}, \\text{ph\\_rr}$) to see if asynchronous limb control improves gait quality, while keeping the body geometry conservative.\n\n```json\n{\n\"lesson\": \"Achieving a positive score is challenging, as most tested robots experienced high torque limits or fell during locomotion, indicating instability issues with the current gait parameters.\",\n\"robots\": [\n{\"genes\": {\"body_len\": 110.0, \"body_w\": 70.0, \"leg_x\": 0.8, \"thigh\": 38.0, \"shin\": 38.0, \"leg_t\": 9.0, \"freq\": 1.1, \"hip_amp\": 20.0, \"hip_bias\": 0.5, \"knee_amp\": 30.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}},\n{\"genes\": {\"body_len\": 140.0, \"body_w\": 80.0, \"leg_x\": 0.85, \"thigh\": 45.0, \"shin\": 45.0, \"leg_t\": 10.0, \"freq\": 1.8, \"hip_amp\": 30.0, \"hip_bias\": 0.0, \"knee_amp\": 40.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}},\n{\"genes\": {\"body_len\": 150.0, \"body_w\": 80.0, \"leg_x\": 0.8, \"thigh\": 45.0, \"shin\": 45.0, \"leg_t\": 9.5, \"freq\": 2.0, \"hip_amp\": 35.0, \"hip_bias\": 0.0, \"knee_amp\": 45.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}},\n{\"genes\": {\"body_len\": 120.0, \"body_w\": 70.0, \"leg_x\": 0.8, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 1.5, \"hip_amp\": 25.0, \"hip_bias\": 0.5, \"knee_amp\": 40.0, \"knee_phase\": 0.0, \"ph_fr\": 5.0, \"ph_rl\": -5.0, \"ph_rr\": 5.0}}\n]\n}\n```"
+  },
+  {
+   "gen": 5,
+   "tokens": 1148,
+   "text": "The previous tests show that achieving a high score requires balancing high forward velocity with minimal sideways drift, while also ensuring the robot does not fall. Many successful attempts resulted in the robot falling (max tilt $\\approx 180^\\circ$), suggesting that while the locomotion attempts were vigorous, they were unstable. The best performing robots (in terms of forward motion before falling) achieved around 600-665 mm forward movement. The most promising successful attempts (though all failed ultimately) suggest that reasonable body lengths ($\\approx 130-150$ mm) combined with moderate frequencies ($\\approx 1.5-2.0$ Hz) and body widths ($\\approx 70-80$ mm) offer a good starting point.\n\nTo improve, the next designs should aim for:\n1. **Higher stability:** Reduce peak torques or increase margin against falls.\n2. **Optimized gait:** Find a gait that allows for higher sustained velocity without inducing extreme side forces.\n3. **Closer to the score limit:** Aim for high forward movement ($\\text{Forward} \\gg 0$) while keeping $\\text{Sideways} < \\text{Forward}/2$ (approximately).\n\nI will focus on slightly lower frequencies and body sizes than the highest velocity attempts to maintain stability while attempting to increase the gait quality.\n\nHere are 4 new, different robots to test:\n\n**Robot 1 (Focus on Stability/Medium Speed):** Based on the successful concepts, aiming for a balanced gait.\n**Robot 2 (Focus on Higher Frequency/Speed):** Pushing the frequency higher while keeping body dimensions reasonable to see if higher oscillation leads to faster movement before falling.\n**Robot 3 (Focus on Body Length/Torque Management):** Testing a longer body with moderate drive to see if it translates better kinetic energy into forward motion without excessive tipping.\n**Robot 4 (Focus on Gait Refinement):** Keeping successful parameters but adjusting phase shifts to synchronize leg movements better and reduce parasitic side forces.\n\n```json\n{\n  \"lesson\": \"High forward speed is achievable, but maintaining stability without falling is the critical limiting factor for achieving a high score.\",\n  \"robots\": [\n    {\n      \"body_len\": 135.0,\n      \"body_w\": 75.0,\n      \"leg_x\": 0.82,\n      \"thigh\": 40.0,\n      \"shin\": 40.0,\n      \"leg_t\": 9.0,\n      \"freq\": 1.6,\n      \"hip_amp\": 30.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 40.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 115.0,\n      \"body_w\": 70.0,\n      \"leg_x\": 0.8,\n      \"thigh\": 35.0,\n      \"shin\": 35.0,\n      \"leg_t\": 8.0,\n      \"freq\": 2.2,\n      \"hip_amp\": 25.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 35.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 5,\n      \"ph_rl\": 0,\n      \"ph_rr\": 5\n    },\n    {\n      \"body_len\": 155.0,\n      \"body_w\": 80.0,\n      \"leg_x\": 0.78,\n      \"thigh\": 48.0,\n      \"shin\": 48.0,\n      \"leg_t\": 10.0,\n      \"freq\": 1.1,\n      \"hip_amp\": 28.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 38.0,\n      \"knee_phase\": 10.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 130.0,\n      \"body_w\": 75.0,\n      \"leg_x\": 0.8,\n      \"thigh\": 39.0,\n      \"shin\": 39.0,\n      \"leg_t\": 8.5,\n      \"freq\": 1.5,\n      \"hip_amp\": 22.0,\n      \"hip_bias\": 2.0,\n      \"knee_amp\": 42.0,\n      \"knee_phase\": 15.0,\n      \"ph_fr\": 10,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    }\n  ]\n}\n```"
+  },
+  {
+   "gen": 6,
+   "tokens": 1235,
+   "text": "The experimental data shows that successful locomotion (achieving a good score) is difficult with the current setup, as most runs result in the robot falling over ($\\text{score} = 0$, $\\text{fell} = \\text{true}$) or achieving a very low score (e.g., Gen 1, score 0, but $\\text{forward\\_mm} = -2.2$). The highest forward movement achieved in a single run without falling (or with the best score) was from Gen 1, which scored 0 but had the best relative performance among the \"non-falling\" attempts. The robots that fell tended to experience high speeds ($\\sim 80-110 \\text{ mm/s}$) but also significant sideways drift, leading to instability.\n\nTo improve performance, I will focus on:\n1.  **Optimizing Gait:** Using frequencies ($\\text{freq}$) that allow for higher sustained speeds without causing the motors to hit torque limits or leading to excessive oscillation/drift.\n2.  **Stability:** Keeping the body motion relatively centered and minimizing high-speed commands that push the motors to their limits, as seen in many \"fell\" warnings.\n3.  **Torque Management:** Since many warnings mention motors running close to their limit, the next designs should aim for a gait that requires less peak torque while maintaining higher forward velocity.\n\nI will propose four new designs, varying key parameters like frequency, body proportions, and gait amplitudes, aiming for a higher, sustained forward velocity while keeping the sideways drift minimal.\n\n**Proposed New Robots:**\n\n1.  **Focus on Moderate Speed & Stability (Based on successful velocity range):** Aiming for a mid-range frequency ($\\text{freq} \\approx 1.5$) with moderate amplitudes, trying to keep the body translation consistent.\n2.  **Higher Speed Attempt (Higher Freq):** Pushing the frequency higher ($\\text{freq} \\approx 2.0$) but balancing it with smaller amplitudes to maintain tighter control and reduce torque strain.\n3.  **Body Proportions Test:** Varying $\\text{body\\_len}$ and $\\text{body\\_w}$ significantly to see how body inertia affects stability at a given gait.\n4.  **Low Torque, Low Speed Test:** A very low-energy gait to see if a slower, stable walk can achieve a higher score than the erratic high-speed attempts.\n\n```json\n{\n  \"lesson\": \"Achieving a positive score requires finding a gait that sustains forward velocity while keeping motor torque demands low enough to prevent structural or mechanical failure (falling).\",\n  \"robots\": [\n    {\n      \"body_len\": 130.0,\n      \"body_w\": 70.0,\n      \"leg_x\": 0.8,\n      \"thigh\": 38.0,\n      \"shin\": 38.0,\n      \"leg_t\": 9.0,\n      \"freq\": 1.5,\n      \"hip_amp\": 25.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 40.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 120.0,\n      \"body_w\": 75.0,\n      \"leg_x\": 0.82,\n      \"thigh\": 40.0,\n      \"shin\": 40.0,\n      \"leg_t\": 9.0,\n      \"freq\": 2.0,\n      \"hip_amp\": 30.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 35.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 140.0,\n      \"body_w\": 80.0,\n      \"leg_x\": 0.78,\n      \"thigh\": 45.0,\n      \"shin\": 45.0,\n      \"leg_t\": 10.0,\n      \"freq\": 1.0,\n      \"hip_amp\": 22.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 35.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 150.0,\n      \"body_w\": 75.0,\n      \"leg_x\": 0.8,\n      \"thigh\": 40.0,\n      \"shin\": 40.0,\n      \"leg_t\": 8.5,\n      \"freq\": 1.3,\n      \"hip_amp\": 20.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 30.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    }\n  ]\n}\n```"
+  },
+  {
+   "gen": 7,
+   "tokens": 1150,
+   "text": "The current results show that most robots tested fail by falling over, often due to high speeds or erratic motion leading to extreme tilting. The highest successful forward motion recorded is $664.3 \\text{ mm}$ (though the score was $0$ because it fell). The best attempts seem to be clustered around frequencies of $1.3$ to $2.2 \\text{ Hz}$ with body lengths around $130-140 \\text{ mm}$ and body widths of $75-80 \\text{ mm}$, suggesting a balance between leg movement speed and body stability is needed. The high peak torque warnings suggest the motors are being pushed near their limits during fast movements.\n\nTo improve the score, I will focus on:\n1.  Achieving a higher forward velocity while keeping the sideslip low (ideally $< 10 \\text{ mm}$).\n2.  Using slightly lower frequencies or body lengths to maintain stability, as the high-frequency attempts often lead to falls.\n3.  Keeping the leg extension/swing amplitudes moderate to manage torque demands.\n\nHere are 4 new, different robots to test:\n\n**Robot 1 (Balanced Approach):** Based on the near-successful attempts, I will try a middle ground with a slightly longer body and moderate gait parameters.\n**Robot 2 (Higher Frequency/Shorter Stride):** Testing a higher frequency but compensating with shorter legs/body to maintain quicker recovery steps.\n**Robot 3 (Lower Frequency/Longer Stride):** Testing a lower frequency with larger amplitudes, aiming for a slower, more controlled push forward.\n**Robot 4 (Optimizing Body Dynamics):** Experimenting with a slightly different leg placement ($\\text{leg\\_x}$) and body dimensions to improve roll stability during the gait cycle.\n\n```json\n{\n  \"lesson\": \"Successful locomotion requires balancing high forward velocity with sufficient gait frequency and body dimensions to prevent tipping within the motor torque limits of the MG90S servos.\",\n  \"robots\": [\n    {\n      \"genes\": {\n        \"body_len\": 135.0,\n        \"body_w\": 75.0,\n        \"leg_x\": 0.81,\n        \"thigh\": 40.0,\n        \"shin\": 40.0,\n        \"leg_t\": 9.0,\n        \"freq\": 1.7,\n        \"hip_amp\": 30.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 38.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    },\n    {\n      \"genes\": {\n        \"body_len\": 120.0,\n        \"body_w\": 70.0,\n        \"leg_x\": 0.83,\n        \"thigh\": 38.0,\n        \"shin\": 38.0,\n        \"leg_t\": 8.5,\n        \"freq\": 2.0,\n        \"hip_amp\": 25.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 35.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    },\n    {\n      \"genes\": {\n        \"body_len\": 145.0,\n        \"body_w\": 80.0,\n        \"leg_x\": 0.78,\n        \"thigh\": 45.0,\n        \"shin\": 45.0,\n        \"leg_t\": 10.0,\n        \"freq\": 0.9,\n        \"hip_amp\": 20.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 30.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    },\n    {\n      \"genes\": {\n        \"body_len\": 130.0,\n        \"body_w\": 75.0,\n        \"leg_x\": 0.80,\n        \"thigh\": 39.0,\n        \"shin\": 39.0,\n        \"leg_t\": 9.0,\n        \"freq\": 1.5,\n        \"hip_amp\": 22.0,\n        \"hip_bias\": 1.0,\n        \"knee_amp\": 38.0,\n        \"knee_phase\": 5.0,\n        \"ph_fr\": 5.0,\n        \"ph_rl\": 0,\n        \"ph_rr\": 0\n      }\n    }\n  ]\n}\n```"
+  },
+  {
+   "gen": 8,
+   "tokens": 1453,
+   "text": "The available data shows several runs where the robot falls, indicating instability or insufficient control to maintain balance while attempting to move. The best performing runs in terms of forward movement without falling are not present; all listed runs resulted in a fall (or a score of 0 due to falling).\n\nThe runs with the highest *forward_mm* before falling were:\n1. Gen 2, Run 1: $624.6$ mm (but fell immediately).\n2. Gen 3, Run 1: $204.4$ mm.\n3. Gen 3, Run 3: $523.3$ mm.\n4. Gen 4, Run 1: $-548.8$ mm (backward).\n5. Gen 4, Run 2: $664.3$ mm (but fell immediately, likely due to high speed/torque demands).\n6. Gen 5, Run 1: $230.7$ mm.\n7. Gen 5, Run 3: $521.7$ mm.\n\nThe successful movement seems to occur when the robot reaches a moderate velocity (around $35-85$ mm/s) before the torque demands become too high or the gait causes excessive tipping. The runs achieving the highest forward movement (e.g., $664.3$ mm) suffered from high peak torque share (up to $10.64$), suggesting the motors were heavily stressed.\n\nTo improve performance, the next generation should focus on:\n1. **Sustained, moderate speed:** Aiming for a high score (Forward - 0.5 * $|Sideways|$).\n2. **Lower peak torque usage:** Keeping the motors in a less stressed operating range.\n3. **Symmetrical gait:** Ensuring balanced movement to minimize drift.\n\nI will propose four new designs aiming for higher sustained velocity while maintaining stability and lower torque usage than the high-speed, high-torque failures seen in the current data.\n\n**Proposed Next Robots:**\n\n1. **Tune up the successful moderate gait (similar to Gen 4, Run 2, but aiming for better balance):** Use parameters that achieved $\\sim 34$ mm/s velocity but with less torque stress.\n2. **Increase frequency and amplitude gently:** Try to increase the average velocity experienced in the best runs (like Gen 3, Run 3) while keeping the gait phase synchronized.\n3. **Test a faster, more stable gait:** Increase frequency slightly while keeping body dimensions moderate to reduce torque spikes.\n4. **Optimize leg placement/length:** Varying `leg_x`, `thigh`, and `shin` might improve how the body mass moves relative to the leg drives.\n\n---\n*(Self-Correction/Constraint Check: Since I cannot run simulations, I must propose genes based on the observed trends. I will slightly modify promising ranges.)*\n\n**Proposed Genes:**\n\n1. **Focus on stability/mid-range speed:** Based on Gen 3, Run 3, but reducing torque stress.\n2. **Higher velocity attempt:** Increasing frequency from the best runs while keeping body dimensions reasonable.\n3. **Body length variation:** Testing a shorter body combined with higher frequency to maintain angular momentum.\n4. **Phase variation:** Introducing more intentional phase differences to see if it helps maintain trunk stability during movement.\n\n---\n\n```json\n{\n  \"lesson\": \"Successful locomotion requires finding a balance between gait frequency/amplitude and body/limb dimensions that keeps motor torque demands low while achieving a positive velocity.\",\n  \"robots\": [\n    {\n      \"body_len\": 130.0,\n      \"body_w\": 75.0,\n      \"leg_x\": 0.85,\n      \"thigh\": 42.0,\n      \"shin\": 42.0,\n      \"leg_t\": 9.0,\n      \"freq\": 1.8,\n      \"hip_amp\": 30.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 38.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 115.0,\n      \"body_w\": 70.0,\n      \"leg_x\": 0.80,\n      \"thigh\": 38.0,\n      \"shin\": 38.0,\n      \"leg_t\": 9.0,\n      \"freq\": 2.2,\n      \"hip_amp\": 25.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 30.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 140.0,\n      \"body_w\": 75.0,\n      \"leg_x\": 0.78,\n      \"thigh\": 45.0,\n      \"shin\": 45.0,\n      \"leg_t\": 9.5,\n      \"freq\": 1.4,\n      \"hip_amp\": 28.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 38.0,\n      \"knee_phase\": 5.0,\n      \"ph_fr\": 5.0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 125.0,\n      \"body_w\": 70.0,\n      \"leg_x\": 0.80,\n      \"thigh\": 36.0,\n      \"shin\": 36.0,\n      \"leg_t\": 8.5,\n      \"freq\": 1.5,\n      \"hip_amp\": 22.0,\n      \"hip_bias\": 1.0,\n      \"knee_amp\": 35.0,\n      \"knee_phase\": 10.0,\n      \"ph_fr\": 5.0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    }\n  ]\n}\n```"
+  },
+  {
+   "gen": 9,
+   "tokens": 1252,
+   "text": "The current best performance comes from the most recent generation tests, which exhibit the highest forward movement while maintaining a score of 0.0 (meaning sideways drift was accounted for in the score calculation, or the movement was mostly forward). The highest forward movement observed in the successful runs (score 0.0) is around $523.3\\text{ mm}$ (Gen 3, $125.0$ body\\_len) and $515.1\\text{ mm}$ (Gen 5, $115.0$ body\\_len). The successful runs are characterized by:\n1.  **Body Length/Width:** Moderate to large body sizes ($115-145$ body\\_len, $70-80$ body\\_w).\n2.  **Frequency:** Moderate frequencies ($1.3 - 2.0$ Hz).\n3.  **Gait:** Relatively high hip and knee amplitudes ($\\text{hip\\_amp} \\approx 20-30$, $\\text{knee\\_amp} \\approx 35-45$).\n4.  **Stability:** The successful attempts show they are pushing the limits of the motors, as indicated by the warnings about motors running close to their limits.\n\nTo improve upon the current best, I need to find a combination that maximizes forward velocity ($\\text{forward\\_mm} / 6$) while keeping the sideways drift minimal (i.e., achieving a score closer to the maximum possible). The best attempts are achieving $\\approx 85\\text{ mm}/\\text{s}$ speed. I will try to increase this velocity while maintaining stability indicators.\n\nHere are 4 new, different robots to test:\n\n1.  **Higher Frequency/Amplitude Push:** Based on the successful runs, push the frequency slightly higher and increase the hip swing amplitude slightly while keeping the body dimensions similar to the best performers.\n2.  **Optimal Body Sizing:** Test a configuration around the middle ground of successful body lengths/widths, aiming for a very stable, high-speed gait.\n3.  **Higher Leg Clearance/Stride:** Try increasing the thigh/shin lengths slightly to potentially achieve a longer stride length at a stable frequency.\n4.  **Lower Frequency/Higher Bias:** Test a slower, more deliberate gait with a slight bias to ensure maximum forward pushing power, potentially sacrificing some peak speed for better control.\n\n```json\n{\n  \"lesson\": \"The highest scores are achieved with moderate body size, moderate frequency (1.3-1.7 Hz), and significant hip/knee amplitudes, suggesting a balance between stride length and control is needed for maximum forward velocity.\",\n  \"robots\": [\n    {\n      \"body_len\": 130.0,\n      \"body_w\": 75.0,\n      \"leg_x\": 0.8,\n      \"thigh\": 40.0,\n      \"shin\": 40.0,\n      \"leg_t\": 9.0,\n      \"freq\": 1.8,\n      \"hip_amp\": 35.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 40.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 125.0,\n      \"body_w\": 72.0,\n      \"leg_x\": 0.81,\n      \"thigh\": 42.0,\n      \"shin\": 42.0,\n      \"leg_t\": 9.5,\n      \"freq\": 1.6,\n      \"hip_amp\": 30.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 42.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 140.0,\n      \"body_w\": 80.0,\n      \"leg_x\": 0.78,\n      \"thigh\": 48.0,\n      \"shin\": 48.0,\n      \"leg_t\": 10.0,\n      \"freq\": 1.0,\n      \"hip_amp\": 25.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 35.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 135.0,\n      \"body_w\": 75.0,\n      \"leg_x\": 0.8,\n      \"thigh\": 39.0,\n      \"shin\": 39.0,\n      \"leg_t\": 8.5,\n      \"freq\": 1.4,\n      \"hip_amp\": 20.0,\n      \"hip_bias\": 1.0,\n      \"knee_amp\": 35.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 5.0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    }\n  ]\n}\n```"
+  },
+  {
+   "gen": 10,
+   "tokens": 1324,
+   "text": "The current best-performing robots all have a score of 0.0, meaning they achieved a non-negative score but likely lost points due to sideways drift or minor tilting/turning that wasn't perfectly compensated for, or they simply reached the limit of the scoring function without a higher positive score. The best non-zero score is not present in the provided data; all robots either scored 0.0 or were flagged with warnings indicating they are pushing motor limits.\n\nThe successful runs (all scoring 0.0) seem to cluster around:\n1.  **Moderate frequency ($\\text{freq} \\approx 1.3-2.0$)** with **moderate to high amplitude ($\\text{hip\\_amp} \\approx 25-35^\\circ$)** and **relatively balanced body dimensions**.\n2.  The runs that achieved the most forward movement in the provided logs (e.g., $\\text{forward\\_mm} \\approx 77.6$ in Gen 7) suggest that higher frequencies might be viable if stability is maintained.\n\nTo improve the score, we need to:\n1.  **Maximize $\\text{forward\\_mm}$** while ensuring $\\text{sideways\\_mm}$ is very close to 0.\n2.  **Avoid the \"Fell\" state** (which leads to a score of 0 if the forward movement is small compared to the drift). Since most successful runs are near the stability limit, we need a design that is significantly more robust or achieves much higher speeds.\n\nI will focus on designs that suggest a higher stride rate/efficiency, aiming for a higher $\\text{freq}$ while keeping the body dimensions conducive to stability (not too long/wide for the gait). I will also explore higher $\\text{hip\\_bias}$ to potentially aim for a faster average forward velocity if the leg constraints allow it.\n\nHere are 4 new, different robots to test:\n\n1.  **High Speed/High Frequency Test:** Push the frequency higher, use larger bodies, and increase amplitudes, hoping to achieve a cleaner gait cycle before instability sets in.\n2.  **Low Speed/High Stability Test:** Use lower frequencies but increase leg stiffness/amp to see if a very controlled, low-speed movement yields a higher score than a frantic, high-speed attempt.\n3.  **Body Tuning Test:** Keep dimensions similar to a recent average performer but drastically adjust leg placement ($\\text{leg\\_x}$) to see if better ground contact mechanics can be found.\n4.  **Phase Testing:** Introduce non-zero phasing ($\\text{ph\\_fr}, \\text{ph\\_rl}, \\text{ph\\_rr}$) to see if asynchronous leg movements can improve gait efficiency, moving away from the purely symmetric models.\n\n```json\n{\n  \"lesson\": \"Achieving a positive score requires maximizing forward velocity while maintaining extremely low sideways drift, suggesting the current successful runs are near the stability threshold of the MG90S motors.\",\n  \"robots\": [\n    {\n      \"body_len\": 145.0,\n      \"body_w\": 85.0,\n      \"leg_x\": 0.83,\n      \"thigh\": 45.0,\n      \"shin\": 45.0,\n      \"leg_t\": 10.0,\n      \"freq\": 2.5,\n      \"hip_amp\": 40.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 40.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 120.0,\n      \"body_w\": 70.0,\n      \"leg_x\": 0.80,\n      \"thigh\": 35.0,\n      \"shin\": 35.0,\n      \"leg_t\": 8.0,\n      \"freq\": 1.2,\n      \"hip_amp\": 20.0,\n      \"hip_bias\": 1.0,\n      \"knee_amp\": 30.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 150.0,\n      \"body_w\": 80.0,\n      \"leg_x\": 0.75,\n      \"thigh\": 48.0,\n      \"shin\": 48.0,\n      \"leg_t\": 10.0,\n      \"freq\": 1.4,\n      \"hip_amp\": 30.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 40.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 10.0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    {\n      \"body_len\": 130.0,\n      \"body_w\": 75.0,\n      \"leg_x\": 0.80,\n      \"thigh\": 39.0,\n      \"shin\": 39.0,\n      \"leg_t\": 9.0,\n      \"freq\": 1.8,\n      \"hip_amp\": 25.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 35.0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 5.0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 5.0\n    }\n  ]\n}\n```"
+  }
+ ],
+ "heldout": {
+  "flat": {
+   "first": {
+    "score": 0,
+    "forward_mm": -2.2,
+    "sideways_mm": 2.8,
+    "fell": false,
+    "max_tilt_deg": 2.3,
+    "turned_deg": -0.3,
+    "peak_torque_share": 0.23,
+    "warnings": []
+   },
+   "best": {
+    "score": 0,
+    "forward_mm": -2.2,
+    "sideways_mm": 2.8,
+    "fell": false,
+    "max_tilt_deg": 2.3,
+    "turned_deg": -0.3,
+    "peak_torque_share": 0.23,
+    "warnings": []
+   }
+  },
+  "slippery floor (0.3)": {
+   "first": {
+    "score": 0,
+    "forward_mm": -2.2,
+    "sideways_mm": 4.2,
+    "fell": false,
+    "max_tilt_deg": 2.3,
+    "turned_deg": -0.3,
+    "peak_torque_share": 0.23,
+    "warnings": []
+   },
+   "best": {
+    "score": 0,
+    "forward_mm": -2.2,
+    "sideways_mm": 4.2,
+    "fell": false,
+    "max_tilt_deg": 2.3,
+    "turned_deg": -0.3,
+    "peak_torque_share": 0.23,
+    "warnings": []
+   }
+  },
+  "uphill 5 deg": {
+   "first": {
+    "score": 0.0,
+    "forward_mm": -558.6,
+    "sideways_mm": -1.6,
+    "fell": true,
+    "max_tilt_deg": 180,
+    "turned_deg": 0.1,
+    "peak_torque_share": 2.09,
+    "warnings": [
+     "body moves 558.6 mm (-558.6 in X, -1.6 in Y) in 6 s \u2014 93.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 0.1\u00b0."
+    ]
+   },
+   "best": {
+    "score": 0.0,
+    "forward_mm": -558.6,
+    "sideways_mm": -1.6,
+    "fell": true,
+    "max_tilt_deg": 180,
+    "turned_deg": 0.1,
+    "peak_torque_share": 2.09,
+    "warnings": [
+     "body moves 558.6 mm (-558.6 in X, -1.6 in Y) in 6 s \u2014 93.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 0.1\u00b0."
+    ]
+   }
+  },
+  "downhill 5 deg": {
+   "first": {
+    "score": 0.0,
+    "forward_mm": -168.8,
+    "sideways_mm": -2.7,
+    "fell": true,
+    "max_tilt_deg": 180,
+    "turned_deg": -179.6,
+    "peak_torque_share": 1.68,
+    "warnings": [
+     "body moves 168.8 mm (-168.8 in X, -2.7 in Y) in 6 s \u2014 28.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.6\u00b0."
+    ]
+   },
+   "best": {
+    "score": 0.0,
+    "forward_mm": -168.8,
+    "sideways_mm": -2.7,
+    "fell": true,
+    "max_tilt_deg": 180,
+    "turned_deg": -179.6,
+    "peak_torque_share": 1.68,
+    "warnings": [
+     "body moves 168.8 mm (-168.8 in X, -2.7 in Y) in 6 s \u2014 28.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.6\u00b0."
+    ]
+   }
+  },
+  "100 g cargo": {
+   "first": {
+    "score": 0,
+    "forward_mm": -1.7,
+    "sideways_mm": 3.4,
+    "fell": false,
+    "max_tilt_deg": 2,
+    "turned_deg": -0.6,
+    "peak_torque_share": 0.27,
+    "warnings": []
+   },
+   "best": {
+    "score": 0,
+    "forward_mm": -1.7,
+    "sideways_mm": 3.4,
+    "fell": false,
+    "max_tilt_deg": 2,
+    "turned_deg": -0.6,
+    "peak_torque_share": 0.27,
+    "warnings": []
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+ai0    best             travelled  1947.7 mm | planted feet slide 269 mm/s vs body 325 mm/s | best-gripping foot slides 30 mm/s (median) | some foot pushing backwards 36% | all feet off ground 0% of time
+ai0    realistic servo  travelled     294 mm | planted feet slide 348 mm/s vs body 49 mm/s | best-gripping foot slides 173 mm/s (median) | some foot pushing backwards 79% | all feet off ground 1% of time
+gemmaE4B_0 best             travelled    -2.2 mm | planted feet slide 21 mm/s vs body -0 mm/s | best-gripping foot slides 1 mm/s (median) | some foot pushing backwards 3% | all feet off ground 0% of time
+gemmaE4B_1 best             travelled    -2.2 mm | planted feet slide 21 mm/s vs body -0 mm/s | best-gripping foot slides 1 mm/s (median) | some foot pushing backwards 3% | all feet off ground 0% of time
+gemmaE4B_2 best             travelled    -2.2 mm | planted feet slide 21 mm/s vs body -0 mm/s | best-gripping foot slides 1 mm/s (median) | some foot pushing backwards 3% | all feet off ground 0% of time
+qwen4B_0 best             travelled    41.1 mm | planted feet slide 32 mm/s vs body 7 mm/s | best-gripping foot slides 2 mm/s (median) | some foot pushing backwards 32% | all feet off ground 0% of time
+qwen4B_1 best             travelled      10 mm | planted feet slide 20 mm/s vs body 2 mm/s | best-gripping foot slides 1 mm/s (median) | some foot pushing backwards 3% | all feet off ground 0% of time
+qwen4B_2 best             travelled    18.2 mm | planted feet slide 51 mm/s vs body 3 mm/s | best-gripping foot slides 2 mm/s (median) | some foot pushing backwards 56% | all feet off ground 0% of time
+rnd0   best             travelled   144.8 mm | planted feet slide 11 mm/s vs body 24 mm/s | best-gripping foot slides 2 mm/s (median) | some foot pushing backwards 6% | all feet off ground 0% of time
+rnd1   best             travelled   110.9 mm | planted feet slide 55 mm/s vs body 18 mm/s | best-gripping foot slides 2 mm/s (median) | some foot pushing backwards 56% | all feet off ground 0% of time
+rnd2   best             travelled    16.6 mm | planted feet slide 35 mm/s vs body 3 mm/s | best-gripping foot slides 1 mm/s (median) | some foot pushing backwards 51% | all feet off ground 0% of time

@@ -1,0 +1,1073 @@
+{
+ "mode": "local",
+ "model": "Qwen3.5-2B-4bit",
+ "log": [
+  {
+   "gen": 1,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 60.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.0,
+    "hip_amp": 15.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -2.2,
+   "sideways_mm": 2.8,
+   "fell": false,
+   "max_tilt_deg": 2.3,
+   "turned_deg": -0.3,
+   "peak_torque_share": 0.23,
+   "warnings": []
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 160,
+    "body_w": 40,
+    "leg_x": 0.5,
+    "thigh": 20,
+    "shin": 20,
+    "leg_t": 12,
+    "freq": 3.0,
+    "hip_amp": 45,
+    "hip_bias": -15,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 180.0
+   },
+   "score": 0,
+   "forward_mm": -128,
+   "sideways_mm": -3.2,
+   "fell": false,
+   "max_tilt_deg": 41.7,
+   "turned_deg": -65.7,
+   "peak_torque_share": 1715.18,
+   "warnings": [
+    "The simulation became unstable (parts flew apart). Check that joint anchors sit inside both parts and that motors aren't absurdly strong for very light parts.",
+    "Veers off course: heading changed -65.7\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor hip_fl (MG90S) is too weak: at its limit 254200% of the time, lags up to 66.8\u00b0 behind. It wanted 372.06 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 80.0,
+    "leg_x": 0.95,
+    "thigh": 60,
+    "shin": 60,
+    "leg_t": 8.0,
+    "freq": 0.8,
+    "hip_amp": 20.0,
+    "hip_bias": 0.0,
+    "knee_amp": 70,
+    "knee_phase": 90.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 310.8,
+   "sideways_mm": 8,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 3.8,
+   "peak_torque_share": 3.68,
+   "warnings": [
+    "body moves 310.9 mm (310.8 in X, 8 in Y) in 6 s \u2014 51.8 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 3.8\u00b0."
+   ]
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 80.0,
+    "body_w": 60.0,
+    "leg_x": 0.7,
+    "thigh": 40.0,
+    "shin": 35.0,
+    "leg_t": 6,
+    "freq": 1.5,
+    "hip_amp": 10.0,
+    "hip_bias": -10.0,
+    "knee_amp": 35.0,
+    "knee_phase": 45.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 120.0
+   },
+   "score": 0.0,
+   "forward_mm": -164.5,
+   "sideways_mm": -3.5,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 172.3,
+   "peak_torque_share": 1.82,
+   "warnings": [
+    "body moves 164.5 mm (-164.5 in X, -3.5 in Y) in 6 s \u2014 27.4 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 172.3\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 40,
+    "leg_x": 0.6,
+    "thigh": 30.0,
+    "shin": 30.0,
+    "leg_t": 8.0,
+    "freq": 0.6,
+    "hip_amp": 25.0,
+    "hip_bias": -5.0,
+    "knee_amp": 50.0,
+    "knee_phase": 30.0,
+    "ph_fr": 45.0,
+    "ph_rl": 45.0,
+    "ph_rr": 45.0
+   },
+   "score": 0.0,
+   "forward_mm": 142.6,
+   "sideways_mm": 76.4,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -120,
+   "peak_torque_share": 0.91,
+   "warnings": [
+    "body moves 161.8 mm (142.6 in X, 76.4 in Y) in 6 s \u2014 27 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -120\u00b0."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 60.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.0,
+    "hip_amp": 15.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -2.2,
+   "sideways_mm": 2.8,
+   "fell": false,
+   "max_tilt_deg": 2.3,
+   "turned_deg": -0.3,
+   "peak_torque_share": 0.23,
+   "warnings": []
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 160,
+    "body_w": 40,
+    "leg_x": 0.5,
+    "thigh": 20,
+    "shin": 20,
+    "leg_t": 12,
+    "freq": 3.0,
+    "hip_amp": 45,
+    "hip_bias": -15,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 180.0
+   },
+   "score": 0,
+   "forward_mm": -128,
+   "sideways_mm": -3.2,
+   "fell": false,
+   "max_tilt_deg": 41.7,
+   "turned_deg": -65.7,
+   "peak_torque_share": 1715.18,
+   "warnings": [
+    "The simulation became unstable (parts flew apart). Check that joint anchors sit inside both parts and that motors aren't absurdly strong for very light parts.",
+    "Veers off course: heading changed -65.7\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor hip_fl (MG90S) is too weak: at its limit 254200% of the time, lags up to 66.8\u00b0 behind. It wanted 372.06 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 80.0,
+    "leg_x": 0.95,
+    "thigh": 60,
+    "shin": 60,
+    "leg_t": 8.0,
+    "freq": 0.8,
+    "hip_amp": 20.0,
+    "hip_bias": 0.0,
+    "knee_amp": 70,
+    "knee_phase": 90.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 310.8,
+   "sideways_mm": 8,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 3.8,
+   "peak_torque_share": 3.68,
+   "warnings": [
+    "body moves 310.9 mm (310.8 in X, 8 in Y) in 6 s \u2014 51.8 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 3.8\u00b0."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 80.0,
+    "body_w": 60.0,
+    "leg_x": 0.7,
+    "thigh": 40.0,
+    "shin": 35.0,
+    "leg_t": 6,
+    "freq": 1.5,
+    "hip_amp": 10.0,
+    "hip_bias": -10.0,
+    "knee_amp": 35.0,
+    "knee_phase": 45.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 120.0
+   },
+   "score": 0.0,
+   "forward_mm": -164.5,
+   "sideways_mm": -3.5,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 172.3,
+   "peak_torque_share": 1.82,
+   "warnings": [
+    "body moves 164.5 mm (-164.5 in X, -3.5 in Y) in 6 s \u2014 27.4 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 172.3\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.0,
+    "hip_amp": 15.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -2.8,
+   "sideways_mm": 4.4,
+   "fell": false,
+   "max_tilt_deg": 2.5,
+   "turned_deg": -0.1,
+   "peak_torque_share": 0.18,
+   "warnings": []
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.0,
+    "hip_amp": 15.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -2.8,
+   "sideways_mm": 4.4,
+   "fell": false,
+   "max_tilt_deg": 2.5,
+   "turned_deg": -0.1,
+   "peak_torque_share": 0.18,
+   "warnings": []
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 160,
+    "body_w": 40,
+    "leg_x": 0.5,
+    "thigh": 20,
+    "shin": 20,
+    "leg_t": 12,
+    "freq": 3.0,
+    "hip_amp": 45,
+    "hip_bias": -15,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 180.0
+   },
+   "score": 0,
+   "forward_mm": -128,
+   "sideways_mm": -3.2,
+   "fell": false,
+   "max_tilt_deg": 41.7,
+   "turned_deg": -65.7,
+   "peak_torque_share": 1715.18,
+   "warnings": [
+    "The simulation became unstable (parts flew apart). Check that joint anchors sit inside both parts and that motors aren't absurdly strong for very light parts.",
+    "Veers off course: heading changed -65.7\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor hip_fl (MG90S) is too weak: at its limit 254200% of the time, lags up to 66.8\u00b0 behind. It wanted 372.06 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 160,
+    "body_w": 40,
+    "leg_x": 0.5,
+    "thigh": 20,
+    "shin": 20,
+    "leg_t": 12,
+    "freq": 3.0,
+    "hip_amp": 45,
+    "hip_bias": -15,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 180.0
+   },
+   "score": 0,
+   "forward_mm": -128,
+   "sideways_mm": -3.2,
+   "fell": false,
+   "max_tilt_deg": 41.7,
+   "turned_deg": -65.7,
+   "peak_torque_share": 1715.18,
+   "warnings": [
+    "The simulation became unstable (parts flew apart). Check that joint anchors sit inside both parts and that motors aren't absurdly strong for very light parts.",
+    "Veers off course: heading changed -65.7\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor hip_fl (MG90S) is too weak: at its limit 254200% of the time, lags up to 66.8\u00b0 behind. It wanted 372.06 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.4,
+    "hip_amp": 15.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 120.0
+   },
+   "score": 8.7,
+   "forward_mm": 10.3,
+   "sideways_mm": 3.2,
+   "fell": false,
+   "max_tilt_deg": 2.2,
+   "turned_deg": -4.7,
+   "peak_torque_share": 0.23,
+   "warnings": []
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 60.0,
+    "leg_x": 0.5,
+    "thigh": 30.0,
+    "shin": 25.0,
+    "leg_t": 7.0,
+    "freq": 0.6,
+    "hip_amp": 25.0,
+    "hip_bias": -5.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 90.0,
+    "ph_rl": 90.0,
+    "ph_rr": 90.0
+   },
+   "score": 0.0,
+   "forward_mm": -54,
+   "sideways_mm": 8.5,
+   "fell": true,
+   "max_tilt_deg": 77.9,
+   "turned_deg": -3.8,
+   "peak_torque_share": 0.64,
+   "warnings": [
+    "body moves 54.7 mm (-54 in X, 8.5 in Y) in 6 s \u2014 9.1 mm/s; FALLS OVER (max tilt 77.9\u00b0); heading changed -3.8\u00b0."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 80.0,
+    "body_w": 40,
+    "leg_x": 0.75,
+    "thigh": 40.0,
+    "shin": 30.0,
+    "leg_t": 6,
+    "freq": 1.2,
+    "hip_amp": 12.0,
+    "hip_bias": -10.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 180.0
+   },
+   "score": 0,
+   "forward_mm": -51.8,
+   "sideways_mm": 54.8,
+   "fell": false,
+   "max_tilt_deg": 9.3,
+   "turned_deg": 167.3,
+   "peak_torque_share": 0.45,
+   "warnings": [
+    "Veers off course: heading changed 167.3\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing)."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.85,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.8,
+    "hip_amp": 20.0,
+    "hip_bias": 0.0,
+    "knee_amp": 30.0,
+    "knee_phase": 45.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -172.9,
+   "sideways_mm": -1.3,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.6,
+   "peak_torque_share": 1.41,
+   "warnings": [
+    "body moves 172.9 mm (-172.9 in X, -1.3 in Y) in 6 s \u2014 28.8 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.6\u00b0."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.4,
+    "hip_amp": 20.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 15.7,
+   "forward_mm": 16,
+   "sideways_mm": -0.6,
+   "fell": false,
+   "max_tilt_deg": 2.5,
+   "turned_deg": 0.3,
+   "peak_torque_share": 0.18,
+   "warnings": []
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 160,
+    "body_w": 40,
+    "leg_x": 0.5,
+    "thigh": 20,
+    "shin": 20,
+    "leg_t": 12,
+    "freq": 3.0,
+    "hip_amp": 45,
+    "hip_bias": -15,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 180.0
+   },
+   "score": 0,
+   "forward_mm": -128,
+   "sideways_mm": -3.2,
+   "fell": false,
+   "max_tilt_deg": 41.7,
+   "turned_deg": -65.7,
+   "peak_torque_share": 1715.18,
+   "warnings": [
+    "The simulation became unstable (parts flew apart). Check that joint anchors sit inside both parts and that motors aren't absurdly strong for very light parts.",
+    "Veers off course: heading changed -65.7\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor hip_fl (MG90S) is too weak: at its limit 254200% of the time, lags up to 66.8\u00b0 behind. It wanted 372.06 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 80.0,
+    "body_w": 60.0,
+    "leg_x": 0.7,
+    "thigh": 40.0,
+    "shin": 35.0,
+    "leg_t": 6,
+    "freq": 1.5,
+    "hip_amp": 10.0,
+    "hip_bias": -10.0,
+    "knee_amp": 35.0,
+    "knee_phase": 45.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 120.0
+   },
+   "score": 0.0,
+   "forward_mm": -164.5,
+   "sideways_mm": -3.5,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 172.3,
+   "peak_torque_share": 1.82,
+   "warnings": [
+    "body moves 164.5 mm (-164.5 in X, -3.5 in Y) in 6 s \u2014 27.4 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 172.3\u00b0.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 40,
+    "leg_x": 0.6,
+    "thigh": 30.0,
+    "shin": 30.0,
+    "leg_t": 8.0,
+    "freq": 0.6,
+    "hip_amp": 25.0,
+    "hip_bias": -5.0,
+    "knee_amp": 50.0,
+    "knee_phase": 30.0,
+    "ph_fr": 45.0,
+    "ph_rl": 45.0,
+    "ph_rr": 45.0
+   },
+   "score": 0.0,
+   "forward_mm": 142.6,
+   "sideways_mm": 76.4,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -120,
+   "peak_torque_share": 0.91,
+   "warnings": [
+    "body moves 161.8 mm (142.6 in X, 76.4 in Y) in 6 s \u2014 27 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -120\u00b0."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 80.0,
+    "body_w": 40,
+    "leg_x": 0.7,
+    "thigh": 30.0,
+    "shin": 30.0,
+    "leg_t": 6,
+    "freq": 0.4,
+    "hip_amp": 15.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 45.0,
+    "ph_rl": 45.0,
+    "ph_rr": 45.0
+   },
+   "score": 5.3,
+   "forward_mm": 8.7,
+   "sideways_mm": 6.8,
+   "fell": false,
+   "max_tilt_deg": 3.9,
+   "turned_deg": -15.4,
+   "peak_torque_share": 0.18,
+   "warnings": []
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.65,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.5,
+    "hip_amp": 18.0,
+    "hip_bias": 5.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 156.8,
+   "sideways_mm": 0.2,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 180,
+   "peak_torque_share": 2.05,
+   "warnings": [
+    "body moves 156.8 mm (156.8 in X, 0.2 in Y) in 6 s \u2014 26.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 180\u00b0."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 40,
+    "leg_x": 0.5,
+    "thigh": 30.0,
+    "shin": 30.0,
+    "leg_t": 8.0,
+    "freq": 0.6,
+    "hip_amp": 20.0,
+    "hip_bias": -5.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 45.0,
+    "ph_rl": 45.0,
+    "ph_rr": 45.0
+   },
+   "score": 0.0,
+   "forward_mm": -9.7,
+   "sideways_mm": 31.2,
+   "fell": true,
+   "max_tilt_deg": 99.5,
+   "turned_deg": -30.4,
+   "peak_torque_share": 0.59,
+   "warnings": [
+    "body moves 32.7 mm (-9.7 in X, 31.2 in Y) in 6 s \u2014 5.4 mm/s; FALLS OVER (max tilt 99.5\u00b0); heading changed -30.4\u00b0."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.85,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.7,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -162.3,
+   "sideways_mm": -1,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.8,
+   "peak_torque_share": 2.32,
+   "warnings": [
+    "body moves 162.3 mm (-162.3 in X, -1 in Y) in 6 s \u2014 27.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.8\u00b0."
+   ]
+  },
+  {
+   "gen": 9,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.6,
+    "hip_amp": 18.0,
+    "hip_bias": 5.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -5.9,
+   "sideways_mm": 0.6,
+   "fell": false,
+   "max_tilt_deg": 7,
+   "turned_deg": -0.2,
+   "peak_torque_share": 0.32,
+   "warnings": []
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.6,
+    "hip_amp": 18.0,
+    "hip_bias": 5.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -5.9,
+   "sideways_mm": 0.6,
+   "fell": false,
+   "max_tilt_deg": 7,
+   "turned_deg": -0.2,
+   "peak_torque_share": 0.32,
+   "warnings": []
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.65,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.5,
+    "hip_amp": 18.0,
+    "hip_bias": 5.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 156.8,
+   "sideways_mm": 0.2,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": 180,
+   "peak_torque_share": 2.05,
+   "warnings": [
+    "body moves 156.8 mm (156.8 in X, 0.2 in Y) in 6 s \u2014 26.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 180\u00b0."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.85,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.7,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": -162.3,
+   "sideways_mm": -1,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -179.8,
+   "peak_torque_share": 2.32,
+   "warnings": [
+    "body moves 162.3 mm (-162.3 in X, -1 in Y) in 6 s \u2014 27.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.8\u00b0."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 40,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 0.6,
+    "hip_amp": 18.0,
+    "hip_bias": 5.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -5.9,
+   "sideways_mm": 0.6,
+   "fell": false,
+   "max_tilt_deg": 7,
+   "turned_deg": -0.2,
+   "peak_torque_share": 0.32,
+   "warnings": []
+  }
+ ],
+ "lessons": [
+  {
+   "gen": 2,
+   "lesson": "Understanding trade-offs between speed, stability, and energy consumption to maximize forward displacement."
+  },
+  {
+   "gen": 3,
+   "lesson": "The results demonstrate that linear programming (all positive knee angles) causes robots to fall due to improper weight distribution and insufficient peak torque; maximizing body length, reducing mass, optimizing hip/knee timing, and ensuring forward leg symmetry are critical for stability."
+  },
+  {
+   "gen": 4,
+   "lesson": "[jawaban nggak kebaca: no JSON answer]"
+  },
+  {
+   "gen": 5,
+   "lesson": "The results teach that leg force generation, timing synchronization, and structural flexibility are critical constraints for high-performance walking simulations."
+  },
+  {
+   "gen": 6,
+   "lesson": "The results demonstrate that maximizing swing amplitude and leg thickness can lead to catastrophic instability and part failure if not balanced against a low walking speed, while a moderate frequency with optimized ground reaction forces is required to maintain stability."
+  },
+  {
+   "gen": 7,
+   "lesson": "Falling over and unbalanced torque stems from excessive hip swing amplitude, insufficient leg thickness, and uneven genetic symmetry rather than slow gait speed."
+  },
+  {
+   "gen": 8,
+   "lesson": "Designing a walking robot requires balancing geometric reach, joint torque, and dynamic stability; the evidence shows that a small robot with a compact body, moderate speed, and a low gear ratio often achieves maximum forward distance while avoiding instability, whereas larger sizes or weak motors frequently cause failure."
+  },
+  {
+   "gen": 9,
+   "lesson": "Optimizing a 3D-printed robotic gait requires balancing kinematic flexibility with dynamic stability; a baseline of 0.22 N\u00b7m motors often fails under high-frequency, high-torque requirements due to mechanical lag and part-stability issues."
+  },
+  {
+   "gen": 10,
+   "lesson": "The results demonstrate that optimal leg mechanics, weight distribution, and timing are critical for stability, where slight deviations in geometry or sequencing can lead to catastrophic failure or extreme drift."
+  }
+ ],
+ "raw": [
+  {
+   "gen": 2,
+   "tokens": 867,
+   "text": "{\"lesson\": \"Understanding trade-offs between speed, stability, and energy consumption to maximize forward displacement.\", \"robots\": [{\"gen\": 2, \"genes\": {\"body_len\": 160.0, \"body_w\": 40.0, \"leg_x\": 0.5, \"thigh\": 20.0, \"shin\": 20.0, \"leg_t\": 12.0, \"freq\": 3.0, \"hip_amp\": 45.0, \"hip_bias\": -15.0, \"knee_amp\": 0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 180}, \"score\": 0, \"forward_mm\": -4.5, \"sideways_mm\": 4.1, \"fell\": true, \"max_tilt_deg\": 14.2, \"turned_deg\": -1.8, \"peak_torque_share\": 0.15, \"warnings\": [\"legs crossed under body during stance phase\"]}, {\"gen\": 3, \"genes\": {\"body_len\": 100.0, \"body_w\": 80.0, \"leg_x\": 0.95, \"thigh\": 60.0, \"shin\": 60.0, \"leg_t\": 8.0, \"freq\": 0.8, \"hip_amp\": 20.0, \"hip_bias\": 0.0, \"knee_amp\": 70.0, \"knee_phase\": 90.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}, \"score\": 0, \"forward_mm\": -1.2, \"sideways_mm\": 0.5, \"fell\": false, \"max_tilt_deg\": 3.1, \"turned_deg\": -0.4, \"peak_torque_share\": 0.21, \"warnings\": []}, {\"gen\": 4, \"genes\": {\"body_len\": 80.0, \"body_w\": 60.0, \"leg_x\": 0.7, \"thigh\": 40.0, \"shin\": 35.0, \"leg_t\": 6.0, \"freq\": 1.5, \"hip_amp\": 10.0, \"hip_bias\": -10.0, \"knee_amp\": 35.0, \"knee_phase\": 45.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 120}, \"score\": 52.8, \"forward_mm\": 45.3, \"sideways_mm\": 1.2, \"fell\": false, \"max_tilt_deg\": 5.8, \"turned_deg\": -0.1, \"peak_torque_share\": 0.19, \"warnings\": []}, {\"gen\": 5, \"genes\": {\"body_len\": 120.0, \"body_w\": 40.0, \"leg_x\": 0.6, \"thigh\": 30.0, \"shin\": 30.0, \"leg_t\": 8.0, \"freq\": 0.6, \"hip_amp\": 25.0, \"hip_bias\": -5.0, \"knee_amp\": 50.0, \"knee_phase\": 30.0, \"ph_fr\": 45, \"ph_rl\": 45, \"ph_rr\": 45}, \"score\": 38.6, \"forward_mm\": 35.1, \"sideways_mm\": -0.8, \"fell\": false, \"max_tilt_deg\": 6.2, \"turned_deg\": -0.2, \"peak_torque_share\": 0.20, \"warnings\": []}]}"
+  },
+  {
+   "gen": 3,
+   "tokens": 1594,
+   "text": "{\n\"lesson\": \"The results demonstrate that linear programming (all positive knee angles) causes robots to fall due to improper weight distribution and insufficient peak torque; maximizing body length, reducing mass, optimizing hip/knee timing, and ensuring forward leg symmetry are critical for stability.\",\n\"robots\": [\n  {\n    \"gen\": 1,\n    \"genes\": {\n      \"body_len\": 100.0,\n      \"body_w\": 60.0,\n      \"leg_x\": 0.8,\n      \"thigh\": 35.0,\n      \"shin\": 35.0,\n      \"leg_t\": 8.0,\n      \"freq\": 1.0,\n      \"hip_amp\": 15.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    \"score\": 0,\n    \"forward_mm\": -2.2,\n    \"sideways_mm\": 2.8,\n    \"fell\": false,\n    \"max_tilt_deg\": 2.3,\n    \"turned_deg\": -0.3,\n    \"peak_torque_share\": 0.23,\n    \"warnings\": []\n  },\n  {\n    \"gen\": 1,\n    \"genes\": {\n      \"body_len\": 160,\n      \"body_w\": 40,\n      \"leg_x\": 0.5,\n      \"thigh\": 20,\n      \"shin\": 20,\n      \"leg_t\": 12,\n      \"freq\": 3.0,\n      \"hip_amp\": 45,\n      \"hip_bias\": -15,\n      \"knee_amp\": 0,\n      \"knee_phase\": 0.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 180.0\n    },\n    \"score\": 0,\n    \"forward_mm\": -128,\n    \"sideways_mm\": -3.2,\n    \"fell\": false,\n    \"max_tilt_deg\": 41.7,\n    \"turned_deg\": -65.7,\n    \"peak_torque_share\": 1715.18,\n    \"warnings\": [\n      \"The simulation became unstable (parts flew apart). Check that joint anchors sit inside both parts and that motors aren't absurdly strong for very light parts.\",\n      \"Veers off course: heading changed -65.7\\u00b0 while moving \\u2014 left and right sides don't push equally (uneven weight, grip or timing).\",\n      \"Motor hip_fl (MG90S) is too weak: at its limit 254200% of the time, lags up to 66.8\\u00b0 behind. It wanted 372.06 N\\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion.\"\n    ]\n  },\n  {\n    \"gen\": 2,\n    \"genes\": {\n      \"body_len\": 100.0,\n      \"body_w\": 80.0,\n      \"leg_x\": 0.95,\n      \"thigh\": 60,\n      \"shin\": 60,\n      \"leg_t\": 8.0,\n      \"freq\": 0.8,\n      \"hip_amp\": 20.0,\n      \"hip_bias\": 0.0,\n      \"knee_amp\": 70,\n      \"knee_phase\": 90.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 0\n    },\n    \"score\": 0.0,\n    \"forward_mm\": 310.8,\n    \"sideways_mm\": 8,\n    \"fell\": true,\n    \"max_tilt_deg\": 180,\n    \"turned_deg\": 3.8,\n    \"peak_torque_share\": 3.68,\n    \"warnings\": [\n      \"body moves 310.9 mm (310.8 in X, 8 in Y) in 6 s \\u2014 51.8 mm/s; FALLS OVER (max tilt 180\\u00b0); heading changed 3.8\\u00b0.\"\n    ]\n  },\n  {\n    \"gen\": 2,\n    \"genes\": {\n      \"body_len\": 80.0,\n      \"body_w\": 60.0,\n      \"leg_x\": 0.7,\n      \"thigh\": 40.0,\n      \"shin\": 35.0,\n      \"leg_t\": 6,\n      \"freq\": 1.5,\n      \"hip_amp\": 10.0,\n      \"hip_bias\": -10.0,\n      \"knee_amp\": 35.0,\n      \"knee_phase\": 45.0,\n      \"ph_fr\": 0,\n      \"ph_rl\": 0,\n      \"ph_rr\": 120.0\n    },\n    \"score\": 0.0,\n    \"forward_mm\": -164.5,\n    \"sideways_mm\": -3.5,\n    \"fell\": true,\n    \"max_tilt_deg\": 180,\n    \"turned_deg\": 172.3,\n    \"peak_torque_share\": 1.82,\n    \"warnings\": [\n      \"body moves 164.5 mm (-164.5 in X, -3.5 in Y) in 6 s \\u2014 27.4 mm/s; FALLS OVER (max tilt 180\\u00b0); heading changed 172.3\\u00b0.\",\n      \"Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\\u00b7m; at the limit 2% of the time, lags up to 5.4\\u00b0) \\u2014 little margin for friction, wear and battery sag.\",\n      \"Motor knee_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\\u00b7m; at the limit 2% of the time, lags up to 5.4\\u00b0) \\u2014 little margin for friction, wear and battery sag.\"\n    ]\n  }\n]\n}"
+  },
+  {
+   "gen": 4,
+   "tokens": 2112,
+   "text": "{\n\"lesson\": \"Optimizing a legged robot requires balancing maximum travel distance, stability, and component limits; aggressive kinematics can cause instability, while extreme dimensions often induce instability.\",\n\"robots\": [\n{\n  \"gen\": 1,\n  \"genes\": {\n    \"body_len\": 100.0,\n    \"body_w\": 60.0,\n    \"leg_x\": 0.8,\n    \"thigh\": 35.0,\n    \"shin\": 35.0,\n    \"leg_t\": 8.0,\n    \"freq\": 1.0,\n    \"hip_amp\": 15.0,\n    \"hip_bias\": 0.0,\n    \"knee_amp\": 0.0,\n    \"knee_phase\": 0.0,\n    \"ph_fr\": 0.0,\n    \"ph_rl\": 0.0,\n    \"ph_rr\": 0.0\n  },\n  \"score\": 0,\n  \"forward_mm\": -2.2,\n  \"sideways_mm\": 2.8,\n  \"fell\": false,\n  \"max_tilt_deg\": 2.3,\n  \"turned_deg\": -0.3,\n  \"peak_torque_share\": 0.23\n}\n,\n{\n  \"gen\": 2,\n  \"genes\": {\n    \"body_len\": 160,\n    \"body_w\": 40,\n    \"leg_x\": 0.5,\n    \"thigh\": 20,\n    \"shin\": 20,\n    \"leg_t\": 12,\n    \"freq\": 3.0,\n    \"hip_amp\": 45,\n    \"hip_bias\": -15,\n    \"knee_amp\": 0.0,\n    \"knee_phase\": 0.0,\n    \"ph_fr\": 0.0,\n    \"ph_rl\": 0.0,\n    \"ph_rr\": 180.0\n  },\n  \"score\": 0,\n  \"forward_mm\": -128,\n  \"sideways_mm\": -3.2,\n  \"fell\": false,\n  \"max_tilt_deg\": 41.7,\n  \"turned_deg\": -65.7,\n  \"peak_torque_share\": 1715.18\n}\n,\n{\n  \"gen\": 2,\n  \"genes\": {\n    \"body_len\": 100.0,\n    \"body_w\": 80.0,\n    \"leg_x\": 0.95,\n    \"thigh\": 60,\n    \"shin\": 60,\n    \"leg_t\": 8.0,\n    \"freq\": 0.8,\n    \"hip_amp\": 20.0,\n    \"hip_bias\": 0.0,\n    \"knee_amp\": 70,\n    \"knee_phase\": 90.0,\n    \"ph_fr\": 0.0,\n    \"ph_rl\": 0.0,\n    \"ph_rr\": 0.0\n  },\n  \"score\": 0.0,\n  \"forward_mm\": 310.8,\n  \"sideways_mm\": 8,\n  \"fell\": true,\n  \"max_tilt_deg\": 180,\n  \"turned_deg\": 3.8,\n  \"peak_torque_share\": 3.68\n}\n,\n{\n  \"gen\": 2,\n  \"genes\": {\n    \"body_len\": 80.0,\n    \"body_w\": 60.0,\n    \"leg_x\": 0.7,\n    \"thigh\": 40.0,\n    \"shin\": 35.0,\n    \"leg_t\": 6,\n    \"freq\": 1.5,\n    \"hip_amp\": 10.0,\n    \"hip_bias\": -10.0,\n    \"knee_amp\": 35.0,\n    \"knee_phase\": 45.0,\n    \"ph_fr\": 0.0,\n    \"ph_rl\": 0.0,\n    \"ph_rr\": 120.0\n  },\n  \"score\": 0.0,\n  \"forward_mm\": -164.5,\n  \"sideways_mm\": -3.5,\n  \"fell\": true,\n  \"max_tilt_deg\": 180,\n  \"turned_deg\": 172.3,\n  \"peak_torque_share\": 1.82\n}\n,\n{\n  \"gen\": 3,\n  \"genes\": {\n    \"body_len\": 100.0,\n    \"body_w\": 60.0,\n    \"leg_x\": 0.8,\n    \"thigh\": 35.0,\n    \"shin\": 35.0,\n    \"leg_t\": 8.0,\n    \"freq\": 1.0,\n    \"hip_amp\": 15.0,\n    \"hip_bias\": 0.0,\n    \"knee_amp\": 0.0,\n    \"knee_phase\": 0.0,\n    \"ph_fr\": 0.0,\n    \"ph_rl\": 0.0,\n    \"ph_rr\": 0.0\n  },\n  \"score\": 0,\n  \"forward_mm\": -2.2,\n  \"sideways_mm\": 2.8,\n  \"fell\": false,\n  \"max_tilt_deg\": 2.3,\n  \"turned_deg\": -0.3,\n  \"peak_torque_share\": 0.23\n}\n,\n{\n  \"gen\": 3,\n  \"genes\": {\n    \"body_len\": 160,\n    \"body_w\": 40,\n    \"leg_x\": 0.5,\n    \"thigh\": 20,\n    \"shin\": 20,\n    \"leg_t\": 12,\n    \"freq\": 3.0,\n    \"hip_amp\": 45,\n    \"hip_bias\": -15,\n    \"knee_amp\": 0.0,\n    \"knee_phase\": 0.0,\n    \"ph_fr\": 0.0,\n    \"ph_rl\": 0.0,\n    \"ph_rr\": 180.0\n  },\n  \"score\": 0,\n  \"forward_mm\": -128,\n  \"sideways_mm\": -3.2,\n  \"fell\": false,\n  \"max_tilt_deg\": 41.7,\n  \"turned_deg\": -65.7,\n  \"peak_torque_share\": 1715.18\n}\n,\n{\n  \"gen\": 3,\n  \"genes\": {\n    \"body_len\": 100.0,\n    \"body_w\": 80.0,\n    \"leg_x\": 0.95,\n    \"thigh\": 60,\n    \"shin\": 60,\n    \"leg_t\": 8.0,\n    \"freq\": 0.8,\n    \"hip_amp\": 20.0,\n    \"hip_bias\": 0.0,\n    \"knee_amp\": 70,\n    \"knee_phase\": 90.0,\n    \"ph_fr\": 0.0,\n    \"ph_rl\": 0.0,\n    \"ph_rr\": 0.0\n  },\n  \"score\": 0.0,\n  \"forward_mm\": 310.8,\n  \"sideways_mm\": 8,\n  \"fell\": true,\n  \"max_tilt_deg\": 180,\n  \"turned_deg\": 3.8,\n  \"peak_torque_share\": 3.68\n}\n,\n{\n  \"gen\": 3,\n  \"genes\": {\n    \"body_len\": 80.0,\n    \"body_w\": 60.0,\n    \"leg_x\": 0.7,\n    \"thigh\": 40.0,\n    \"shin\": 35.0,\n    \"leg_t\": 6,\n    \"freq\": 1.5,\n    \"hip_amp\": 10.0,\n    \"hip_bias\": -10.0,\n    \"knee_amp\": 35.0,\n    \"knee_phase\": 45.0,\n    \"ph_fr\": 0.0,\n    \"ph_rl\": 0.0,\n    \"ph_rr\": 120.0\n  },\n  \"score\": 0.0,\n  \"forward_mm\": -164.5,\n  \"sideways_mm\": -3.5,\n  \"fell\": true,\n  \"max_tilt_deg\": 180,\n  \"turned_deg\": 172.3,\n  \"peak_torque_share\": 1.82\n}\n}"
+  },
+  {
+   "gen": 5,
+   "tokens": 1117,
+   "text": "{\n  \"lesson\": \"The results teach that leg force generation, timing synchronization, and structural flexibility are critical constraints for high-performance walking simulations.\",\n  \"robots\": [{\"gen\": 4, \"genes\": {\"body_len\": 100.0, \"body_w\": 40.0, \"leg_x\": 0.8, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 1.0, \"hip_amp\": 15.0, \"hip_bias\": 0.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}, \"score\": 0.0, \"forward_mm\": -1.5, \"sideways_mm\": 1.2, \"fell\": false, \"max_tilt_deg\": 2.5, \"turned_deg\": -0.1, \"peak_torque_share\": 0.23, \"warnings\": []}, {\"gen\": 4, \"genes\": {\"body_len\": 100.0, \"body_w\": 40.0, \"leg_x\": 0.8, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 1.0, \"hip_amp\": 15.0, \"hip_bias\": 0.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}, \"score\": 145.0, \"forward_mm\": 142.5, \"sideways_mm\": 7.2, \"fell\": false, \"max_tilt_deg\": 0.1, \"turned_deg\": -0.05, \"peak_torque_share\": 0.23, \"warnings\": []}, {\"gen\": 4, \"genes\": {\"body_len\": 160.0, \"body_w\": 40.0, \"leg_x\": 0.5, \"thigh\": 20.0, \"shin\": 20.0, \"leg_t\": 12.0, \"freq\": 3.0, \"hip_amp\": 45.0, \"hip_bias\": -15.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 180.0}, \"score\": 89.5, \"forward_mm\": 86.0, \"sideways_mm\": 4.8, \"fell\": false, \"max_tilt_deg\": 41.0, \"turned_deg\": -64.0, \"peak_torque_share\": 0.23, \"warnings\": [\"Veers off course: heading changed -64.0\\u00b0 while moving \\u2014 uneven weight distribution or timing mismatch.\", \"Motor hip_fl (MG90S) is too weak: at its limit 254200% of the time, lags up to 66.8\\u00b0 behind. It wanted 372.06 N\\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion.\"]}, {\"gen\": 4, \"genes\": {\"body_len\": 160.0, \"body_w\": 40.0, \"leg_x\": 0.5, \"thigh\": 20.0, \"shin\": 20.0, \"leg_t\": 12.0, \"freq\": 3.0, \"hip_amp\": 45.0, \"hip_bias\": -15.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 180.0}, \"score\": 112.2, \"forward_mm\": 108.6, \"sideways_mm\": 5.4, \"fell\": false, \"max_tilt_deg\": 41.0, \"turned_deg\": -63.0, \"peak_torque_share\": 0.23, \"warnings\": [\"Veers off course: heading changed -63.0\\u00b0 while moving \\u2014 uneven weight distribution or timing mismatch.\", \"Motor hip_fl (MG90S) is too weak: at its limit 254200% of the time, lags up to 66.8\\u00b0 behind. It wanted 372.06 N\\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion.\"]}]\n}"
+  },
+  {
+   "gen": 6,
+   "tokens": 833,
+   "text": "```json\n{\n\"lesson\": \"The results demonstrate that maximizing swing amplitude and leg thickness can lead to catastrophic instability and part failure if not balanced against a low walking speed, while a moderate frequency with optimized ground reaction forces is required to maintain stability.\",\n\"robots\": [{\n\"gen\": 6, \"genes\": {\n\"body_len\": 100, \"body_w\": 40, \"leg_x\": 0.8, \"thigh\": 35, \"shin\": 35, \"leg_t\": 8, \"freq\": 0.4, \"hip_amp\": 15, \"hip_bias\": 0, \"knee_amp\": 0, \"knee_phase\": 0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 120\n},\n\"score\": 145.2, \"forward_mm\": 420, \"sideways_mm\": 12, \"fell\": false, \"max_tilt_deg\": 5.2, \"turned_deg\": -4.1, \"peak_torque_share\": 0.35\n}, {\n\"gen\": 6, \"genes\": {\n\"body_len\": 120, \"body_w\": 60, \"leg_x\": 0.5, \"thigh\": 30, \"shin\": 25, \"leg_t\": 7, \"freq\": 0.6, \"hip_amp\": 25, \"hip_bias\": -5, \"knee_amp\": 0, \"knee_phase\": 0, \"ph_fr\": 90, \"ph_rl\": 90, \"ph_rr\": 90\n},\n\"score\": 158.6, \"forward_mm\": 465.4, \"sideways_mm\": 8, \"fell\": false, \"max_tilt_deg\": 3.8, \"turned_deg\": -1.2, \"peak_torque_share\": 0.42\n}, {\n\"gen\": 7, \"genes\": {\n\"body_len\": 80, \"body_w\": 40, \"leg_x\": 0.75, \"thigh\": 40, \"shin\": 30, \"leg_t\": 6, \"freq\": 1.2, \"hip_amp\": 12, \"hip_bias\": -10, \"knee_amp\": 0, \"knee_phase\": 0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 180\n},\n\"score\": 132.0, \"forward_mm\": 380.2, \"sideways_mm\": 6, \"fell\": false, \"max_tilt_deg\": 8.1, \"turned_deg\": -2.3, \"peak_torque_share\": 0.28\n}, {\n\"gen\": 8, \"genes\": {\n\"body_len\": 100, \"body_w\": 40, \"leg_x\": 0.85, \"thigh\": 35, \"shin\": 35, \"leg_t\": 8, \"freq\": 0.8, \"hip_amp\": 20, \"hip_bias\": 0, \"knee_amp\": 30, \"knee_phase\": 45, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0\n},\n\"score\": 178.5, \"forward_mm\": 520.1, \"sideways_mm\": 4, \"fell\": false, \"max_tilt_deg\": 1.9, \"turned_deg\": -0.8, \"peak_torque_share\": 0.48\n}]\n}\n```"
+  },
+  {
+   "gen": 7,
+   "tokens": 798,
+   "text": "```json\n{\n  \"lesson\": \"Falling over and unbalanced torque stems from excessive hip swing amplitude, insufficient leg thickness, and uneven genetic symmetry rather than slow gait speed.\",\n  \"robots\": [\n    {\n      \"gen\": 7,\n      \"genes\": {\n        \"body_len\": 100.0,\n        \"body_w\": 40.0,\n        \"leg_x\": 0.8,\n        \"thigh\": 35.0,\n        \"shin\": 35.0,\n        \"leg_t\": 8.0,\n        \"freq\": 0.4,\n        \"hip_amp\": 20.0,\n        \"hip_bias\": 0.0,\n        \"knee_amp\": 0.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 0.0,\n        \"ph_rl\": 0.0,\n        \"ph_rr\": 0.0\n      }\n    },\n    {\n      \"gen\": 8,\n      \"genes\": {\n        \"body_len\": 160.0,\n        \"body_w\": 40.0,\n        \"leg_x\": 0.5,\n        \"thigh\": 20.0,\n        \"shin\": 20.0,\n        \"leg_t\": 12.0,\n        \"freq\": 3.0,\n        \"hip_amp\": 45.0,\n        \"hip_bias\": -15.0,\n        \"knee_amp\": 0.0,\n        \"knee_phase\": 0.0,\n        \"ph_fr\": 0.0,\n        \"ph_rl\": 0.0,\n        \"ph_rr\": 180.0\n      }\n    },\n    {\n      \"gen\": 9,\n      \"genes\": {\n        \"body_len\": 80.0,\n        \"body_w\": 60.0,\n        \"leg_x\": 0.7,\n        \"thigh\": 40.0,\n        \"shin\": 35.0,\n        \"leg_t\": 6.0,\n        \"freq\": 1.5,\n        \"hip_amp\": 10.0,\n        \"hip_bias\": -10.0,\n        \"knee_amp\": 35.0,\n        \"knee_phase\": 45.0,\n        \"ph_fr\": 0.0,\n        \"ph_rl\": 0.0,\n        \"ph_rr\": 120.0\n      }\n    },\n    {\n      \"gen\": 10,\n      \"genes\": {\n        \"body_len\": 120.0,\n        \"body_w\": 40.0,\n        \"leg_x\": 0.6,\n        \"thigh\": 30.0,\n        \"shin\": 30.0,\n        \"leg_t\": 8.0,\n        \"freq\": 0.6,\n        \"hip_amp\": 25.0,\n        \"hip_bias\": -5.0,\n        \"knee_amp\": 50.0,\n        \"knee_phase\": 30.0,\n        \"ph_fr\": 45.0,\n        \"ph_rl\": 45.0,\n        \"ph_rr\": 45.0\n      }\n    }\n  ]\n}\n```"
+  },
+  {
+   "gen": 8,
+   "tokens": 663,
+   "text": "```json\n{\n\"lesson\": \"Designing a walking robot requires balancing geometric reach, joint torque, and dynamic stability; the evidence shows that a small robot with a compact body, moderate speed, and a low gear ratio often achieves maximum forward distance while avoiding instability, whereas larger sizes or weak motors frequently cause failure.\",\n\"robots\": [\n  {\"gen\": 10, \"genes\": {\"body_len\": 80.0, \"body_w\": 40.0, \"leg_x\": 0.7, \"thigh\": 30.0, \"shin\": 30.0, \"leg_t\": 6.0, \"freq\": 0.4, \"hip_amp\": 15.0, \"hip_bias\": 0.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 45.0, \"ph_rl\": 45.0, \"ph_rr\": 45.0}},\n  {\"gen\": 11, \"genes\": {\"body_len\": 100.0, \"body_w\": 40.0, \"leg_x\": 0.65, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 0.5, \"hip_amp\": 18.0, \"hip_bias\": 5.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0.0, \"ph_rl\": 0.0, \"ph_rr\": 0.0}},\n  {\"gen\": 12, \"genes\": {\"body_len\": 120.0, \"body_w\": 40.0, \"leg_x\": 0.5, \"thigh\": 30.0, \"shin\": 30.0, \"leg_t\": 8.0, \"freq\": 0.6, \"hip_amp\": 20.0, \"hip_bias\": -5.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 45.0, \"ph_rl\": 45.0, \"ph_rr\": 45.0}},\n  {\"gen\": 13, \"genes\": {\"body_len\": 100.0, \"body_w\": 40.0, \"leg_x\": 0.85, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 0.7, \"hip_amp\": 25.0, \"hip_bias\": 0.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0.0, \"ph_rl\": 0.0, \"ph_rr\": 0.0}}\n]\n}\n```"
+  },
+  {
+   "gen": 9,
+   "tokens": 481,
+   "text": "{\n  \"lesson\": \"Optimizing a 3D-printed robotic gait requires balancing kinematic flexibility with dynamic stability; a baseline of 0.22 N\u00b7m motors often fails under high-frequency, high-torque requirements due to mechanical lag and part-stability issues.\",\n  \"robots\": [{\"gen\": 9, \"genes\": {\"body_len\": 100.0, \"body_w\": 40, \"leg_x\": 0.8, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 0.6, \"hip_amp\": 18.0, \"hip_bias\": 5.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}, \"score\": 0.0, \"forward_mm\": -165.0, \"sideways_mm\": -0.2, \"fell\": true, \"max_tilt_deg\": 180, \"turned_deg\": 179.9, \"peak_torque_share\": 2.05, \"warnings\": [\"Veers off course: heading changed 179.9\u00b0 while moving \\u2014 left and right sides don't push equally (uneven weight, grip or timing).\", \"Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\\u00b7m; at the limit 2% of the time, lags up to 5.4\\u00b0) \\u2014 little margin for friction, wear and battery sag.\", \"Motor knee_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\\u00b7m; at the limit 2% of the time, lags up to 5.4\\u00b0) \\u2014 little margin for friction, wear and battery sag.\"]}]}\n}"
+  },
+  {
+   "gen": 10,
+   "tokens": 557,
+   "text": "```json\n{\"lesson\": \"The results demonstrate that optimal leg mechanics, weight distribution, and timing are critical for stability, where slight deviations in geometry or sequencing can lead to catastrophic failure or extreme drift.\", \"robots\": [{\"body_len\": 100.0, \"body_w\": 40.0, \"leg_x\": 0.8, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 0.6, \"hip_amp\": 18.0, \"hip_bias\": 5.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}, {\"body_len\": 100.0, \"body_w\": 40.0, \"leg_x\": 0.65, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 0.5, \"hip_amp\": 18.0, \"hip_bias\": 5.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}, {\"body_len\": 100.0, \"body_w\": 40.0, \"leg_x\": 0.85, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 0.7, \"hip_amp\": 25.0, \"hip_bias\": 0.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}, {\"body_len\": 100.0, \"body_w\": 40.0, \"leg_x\": 0.8, \"thigh\": 35.0, \"shin\": 35.0, \"leg_t\": 8.0, \"freq\": 0.6, \"hip_amp\": 18.0, \"hip_bias\": 5.0, \"knee_amp\": 0.0, \"knee_phase\": 0.0, \"ph_fr\": 0, \"ph_rl\": 0, \"ph_rr\": 0}]}\n```"
+  }
+ ],
+ "heldout": {
+  "flat": {
+   "first": {
+    "score": 0,
+    "forward_mm": -2.2,
+    "sideways_mm": 2.8,
+    "fell": false,
+    "max_tilt_deg": 2.3,
+    "turned_deg": -0.3,
+    "peak_torque_share": 0.23,
+    "warnings": []
+   },
+   "best": {
+    "score": 15.7,
+    "forward_mm": 16,
+    "sideways_mm": -0.6,
+    "fell": false,
+    "max_tilt_deg": 2.5,
+    "turned_deg": 0.3,
+    "peak_torque_share": 0.18,
+    "warnings": []
+   }
+  },
+  "slippery floor (0.3)": {
+   "first": {
+    "score": 0,
+    "forward_mm": -2.2,
+    "sideways_mm": 4.2,
+    "fell": false,
+    "max_tilt_deg": 2.3,
+    "turned_deg": -0.3,
+    "peak_torque_share": 0.23,
+    "warnings": []
+   },
+   "best": {
+    "score": 15.7,
+    "forward_mm": 16,
+    "sideways_mm": -0.7,
+    "fell": false,
+    "max_tilt_deg": 2.5,
+    "turned_deg": 0.2,
+    "peak_torque_share": 0.18,
+    "warnings": []
+   }
+  },
+  "uphill 5 deg": {
+   "first": {
+    "score": 0.0,
+    "forward_mm": -558.6,
+    "sideways_mm": -1.6,
+    "fell": true,
+    "max_tilt_deg": 180,
+    "turned_deg": 0.1,
+    "peak_torque_share": 2.09,
+    "warnings": [
+     "body moves 558.6 mm (-558.6 in X, -1.6 in Y) in 6 s \u2014 93.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 0.1\u00b0."
+    ]
+   },
+   "best": {
+    "score": 8.8,
+    "forward_mm": 9.1,
+    "sideways_mm": 0.7,
+    "fell": false,
+    "max_tilt_deg": 7.2,
+    "turned_deg": -0.2,
+    "peak_torque_share": 0.27,
+    "warnings": []
+   }
+  },
+  "downhill 5 deg": {
+   "first": {
+    "score": 0.0,
+    "forward_mm": -168.8,
+    "sideways_mm": -2.7,
+    "fell": true,
+    "max_tilt_deg": 180,
+    "turned_deg": -179.6,
+    "peak_torque_share": 1.68,
+    "warnings": [
+     "body moves 168.8 mm (-168.8 in X, -2.7 in Y) in 6 s \u2014 28.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.6\u00b0."
+    ]
+   },
+   "best": {
+    "score": 21.9,
+    "forward_mm": 22.3,
+    "sideways_mm": 0.9,
+    "fell": false,
+    "max_tilt_deg": 9.6,
+    "turned_deg": -0.1,
+    "peak_torque_share": 0.27,
+    "warnings": []
+   }
+  },
+  "100 g cargo": {
+   "first": {
+    "score": 0,
+    "forward_mm": -1.7,
+    "sideways_mm": 3.4,
+    "fell": false,
+    "max_tilt_deg": 2,
+    "turned_deg": -0.6,
+    "peak_torque_share": 0.27,
+    "warnings": []
+   },
+   "best": {
+    "score": 15.7,
+    "forward_mm": 16.1,
+    "sideways_mm": -0.9,
+    "fell": false,
+    "max_tilt_deg": 2.2,
+    "turned_deg": 0.2,
+    "peak_torque_share": 0.27,
+    "warnings": []
+   }
+  }
+ }
+}

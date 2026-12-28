@@ -1,0 +1,9 @@
+node_modules/
+runs/
+.venv/
+__pycache__/
+viewer/cache/
+viewer/public/
+viewer/dashboard.html
+viewer/data.json
+.DS_Store

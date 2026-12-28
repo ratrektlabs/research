@@ -1,0 +1,115 @@
+{
+ "edit_lib minus edit": {
+  "mean": 0.59,
+  "t_interval_90": [
+   0.07,
+   1.1
+  ],
+  "sign_flip_p_two_sided": 0.074,
+  "median_seed": 0.81,
+  "without_one_task": {
+   "w1_heavy_flat": 0.68,
+   "w2_uphill": 0.32,
+   "w3_weak_downhill": 0.66,
+   "w4_slick_load": 0.69
+  },
+  "offset_1": 0.69,
+  "offset_50": 0.39
+ },
+ "edit_lib minus random_lib": {
+  "mean": -0.22,
+  "t_interval_90": [
+   -0.96,
+   0.53
+  ],
+  "sign_flip_p_two_sided": 0.588,
+  "median_seed": 0.23,
+  "without_one_task": {
+   "w1_heavy_flat": -0.25,
+   "w2_uphill": -0.21,
+   "w3_weak_downhill": -0.16,
+   "w4_slick_load": -0.25
+  },
+  "offset_1": -0.25,
+  "offset_50": -0.13
+ },
+ "edit minus random": {
+  "mean": 0.74,
+  "t_interval_90": [
+   0.32,
+   1.17
+  ],
+  "sign_flip_p_two_sided": 0.018,
+  "median_seed": 0.79,
+  "without_one_task": {
+   "w1_heavy_flat": 0.48,
+   "w2_uphill": 0.81,
+   "w3_weak_downhill": 1.02,
+   "w4_slick_load": 0.67
+  },
+  "offset_1": 0.82,
+  "offset_50": 0.55
+ },
+ "typical score after each generation, 1 = mean of random at the end": {
+  "random": [
+   0.16,
+   0.24,
+   0.32,
+   0.41,
+   0.46,
+   0.55,
+   0.62,
+   0.68,
+   0.8,
+   0.86
+  ],
+  "edit": [
+   0.16,
+   0.33,
+   0.53,
+   0.65,
+   0.89,
+   0.99,
+   1.18,
+   1.3,
+   1.36,
+   1.44
+  ],
+  "random_lib": [
+   0.16,
+   1.99,
+   2.08,
+   2.16,
+   2.23,
+   2.28,
+   2.32,
+   2.43,
+   2.47,
+   2.5
+  ],
+  "random_ailib": [
+   0.16,
+   1.74,
+   1.88,
+   1.91,
+   2.06,
+   2.13,
+   2.17,
+   2.21,
+   2.24,
+   2.28
+  ],
+  "edit_lib": [
+   0.16,
+   1.74,
+   1.84,
+   1.88,
+   1.93,
+   1.99,
+   2.02,
+   2.06,
+   2.09,
+   2.15
+  ]
+ }
+}

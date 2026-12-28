@@ -1,0 +1,50 @@
+random_practice gen 2 runs 10 no robots 0 mean best 5.8 03:14
+random_practice gen 3 runs 10 no robots 0 mean best 31.1 03:16
+random_practice gen 4 runs 10 no robots 0 mean best 37.3 03:18
+random_practice gen 5 runs 10 no robots 0 mean best 48.6 03:19
+random_practice gen 6 runs 10 no robots 0 mean best 49.2 03:21
+random_practice gen 7 runs 10 no robots 0 mean best 51.1 03:23
+random_practice gen 8 runs 10 no robots 0 mean best 51.7 03:24
+random_practice gen 9 runs 10 no robots 0 mean best 60.2 03:26
+random_practice gen 10 runs 10 no robots 0 mean best 62.3 03:27
+PRACTISED random_practice t1_flat
+random_practice gen 2 runs 10 no robots 0 mean best 61.8 03:28
+random_practice gen 3 runs 10 no robots 0 mean best 65.1 03:30
+random_practice gen 4 runs 10 no robots 0 mean best 72.5 03:32
+random_practice gen 5 runs 10 no robots 0 mean best 90.2 03:33
+random_practice gen 6 runs 10 no robots 0 mean best 101.6 03:35
+random_practice gen 7 runs 10 no robots 0 mean best 119.9 03:37
+random_practice gen 8 runs 10 no robots 0 mean best 128.9 03:38
+random_practice gen 9 runs 10 no robots 0 mean best 131.0 03:40
+random_practice gen 10 runs 10 no robots 0 mean best 138.3 03:41
+PRACTISED random_practice t2_smooth
+random_practice gen 2 runs 10 no robots 0 mean best 114.7 03:43
+random_practice gen 3 runs 10 no robots 0 mean best 128.3 03:44
+random_practice gen 4 runs 10 no robots 0 mean best 132.6 03:46
+random_practice gen 5 runs 10 no robots 0 mean best 156.6 03:47
+random_practice gen 6 runs 10 no robots 0 mean best 164.8 03:49
+random_practice gen 7 runs 10 no robots 0 mean best 168.2 03:50
+random_practice gen 8 runs 10 no robots 0 mean best 172.4 03:52
+random_practice gen 9 runs 10 no robots 0 mean best 176.2 03:54
+random_practice gen 10 runs 10 no robots 0 mean best 182.2 03:55
+PRACTISED random_practice t3_load
+random_practice gen 2 runs 10 no robots 0 mean best 126.9 03:57
+random_practice gen 3 runs 10 no robots 0 mean best 135.3 03:58
+random_practice gen 4 runs 10 no robots 0 mean best 138.7 04:00
+random_practice gen 5 runs 10 no robots 0 mean best 140.5 04:01
+random_practice gen 6 runs 10 no robots 0 mean best 146.9 04:03
+random_practice gen 7 runs 10 no robots 0 mean best 147.8 04:04
+random_practice gen 8 runs 10 no robots 0 mean best 151.1 04:06
+random_practice gen 9 runs 10 no robots 0 mean best 152.0 04:07
+random_practice gen 10 runs 10 no robots 0 mean best 155.8 04:09
+PRACTISED random_practice t4_uphill
+random+random_lib gen 2 runs 80 no robots 0 mean best 90.6 04:26
+random+random_lib gen 3 runs 80 no robots 0 mean best 100.9 04:39
+random+random_lib gen 4 runs 80 no robots 0 mean best 109.4 04:53
+random+random_lib gen 5 runs 80 no robots 0 mean best 115.0 05:07
+random+random_lib gen 6 runs 80 no robots 0 mean best 121.2 05:21
+random+random_lib gen 7 runs 80 no robots 0 mean best 127.0 05:34
+random+random_lib gen 8 runs 80 no robots 0 mean best 133.4 05:48
+random+random_lib gen 9 runs 80 no robots 0 mean best 141.6 06:01
+random+random_lib gen 10 runs 80 no robots 0 mean best 146.5 06:15
+RANDOM_DONE

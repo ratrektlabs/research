@@ -1,0 +1,15 @@
+best score, median [min-max] of 10 seeds
+arm                      w1_heavy_flat               w2_uphill        w3_weak_downhill           w4_slick_load   primary  robots  fell in all 5  no robots  continued
+random                    38.9 [21-98]             19.6 [9-87]          150.9 [38-255]           79.1 [10-194]     -0.22    1440            27%          0          0
+edit                    181.6 [13-420]           37.0 [11-270]          156.5 [33-357]           193.4 [5-792]      0.52    1423            27%          2         35
+random_lib              231.7 [81-352]          181.8 [28-321]         280.6 [111-394]          182.1 [74-348]      1.32    1440            30%          0          0
+random_ailib            220.6 [40-512]          141.8 [35-427]          282.1 [47-502]          206.8 [39-416]      1.19    1440            30%          0          0
+edit_lib                238.5 [51-524]          155.2 [15-428]          239.2 [38-486]          221.2 [39-434]      1.11    1393            26%          6         70
+A. PRIMARY self-improvement: edit_lib minus edit: +0.59, 90% interval +0.12 to +0.99, per seed [-1.46, 1.1, 1.42, 0.29, 1.61, -0.15, 0.8, 0.43, 1.01, 0.83], wins 27 ties 0 losses 13
+B. PRIMARY beats luck: edit_lib minus random_lib: -0.22, 90% interval -0.89 to +0.38, per seed [-2.65, -0.51, 0.67, 0.5, 0.49, -2.3, -0.06, 0.55, 1.18, -0.04], wins 23 ties 0 losses 17
+whose robots are better: random_ailib minus random_lib: -0.14, 90% interval -0.73 to +0.40, per seed [-2.27, -0.05, 0.49, 0.65, 0.41, -2.15, 0.02, 0.43, 1.17, -0.05], wins 22 ties 0 losses 18
+who builds on them better: edit_lib minus random_ailib: -0.08, 90% interval -0.19 to +0.02, per seed [-0.38, -0.46, 0.18, -0.14, 0.09, -0.14, -0.08, 0.12, 0.01, 0.01], wins 21 ties 1 losses 18
+library for dice: random_lib minus random: +1.55, 90% interval +1.20 to +1.88, per seed [2.04, 2.29, 1.14, 0.98, 0.6, 1.77, 2.28, 0.61, 1.38, 2.38], wins 34 ties 0 losses 6
+no library: edit minus random: +0.74, 90% interval +0.36 to +1.10, per seed [0.86, 0.69, 0.39, 1.19, -0.51, -0.37, 1.42, 0.72, 1.55, 1.51], wins 27 ties 0 losses 13
+practice, median best per task: {'random_practice': {'t1_flat': 24.4, 't2_smooth': 143.6, 't3_load': 173.4, 't4_uphill': 152.1}, 'edit_practice': {'t1_flat': 48.0, 't2_smooth': 173.4, 't3_load': 205.8, 't4_uphill': 144.9}}
+score right after testing the library, before any change (median over runs): {'random_lib': 168.1, 'edit_lib': 171.3}

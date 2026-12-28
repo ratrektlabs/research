@@ -1,0 +1,74 @@
+[
+ {
+  "task": "u2_downhill",
+  "arm": "random_warm",
+  "seed": 0,
+  "score": 1663.2,
+  "scored_mm": 1822.9,
+  "recorded_mm": 1822.9,
+  "body_mm_s": 304,
+  "best_grip_slide_mm_s": 17,
+  "airborne": 0.02,
+  "mm_per_cycle": 151,
+  "foot_sweep_mm": 69,
+  "limp_mm": -1.2,
+  "lowest_foot_z": [
+   -0.7,
+   -1.1
+  ]
+ },
+ {
+  "task": "u2_downhill",
+  "arm": "random",
+  "seed": 1,
+  "score": 555.5,
+  "scored_mm": 554.8,
+  "recorded_mm": 554.8,
+  "body_mm_s": 92,
+  "best_grip_slide_mm_s": 4,
+  "airborne": 0.02,
+  "mm_per_cycle": 41,
+  "foot_sweep_mm": 34,
+  "limp_mm": 5.7,
+  "lowest_foot_z": [
+   -1.8,
+   -1.8
+  ]
+ },
+ {
+  "task": "u2_downhill",
+  "arm": "notes",
+  "seed": 0,
+  "score": 44.7,
+  "scored_mm": 107.6,
+  "recorded_mm": 107.6,
+  "body_mm_s": 18,
+  "best_grip_slide_mm_s": 12,
+  "airborne": 0.0,
+  "mm_per_cycle": 13,
+  "foot_sweep_mm": 50,
+  "limp_mm": 6.5,
+  "lowest_foot_z": [
+   -0.6,
+   -1.2
+  ]
+ },
+ {
+  "task": "u2_downhill",
+  "arm": "none",
+  "seed": 3,
+  "score": 330.3,
+  "scored_mm": 568.7,
+  "recorded_mm": 568.7,
+  "body_mm_s": 95,
+  "best_grip_slide_mm_s": 69,
+  "airborne": 0.0,
+  "mm_per_cycle": 38,
+  "foot_sweep_mm": 53,
+  "limp_mm": 0,
+  "lowest_foot_z": [
+   -1.8,
+   -0.5
+  ]
+ }
+]

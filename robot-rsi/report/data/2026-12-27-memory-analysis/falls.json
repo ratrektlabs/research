@@ -1,0 +1,56 @@
+{
+ "learn": {
+  "robots": 704,
+  "fell_all5": 0.942,
+  "fell_none": 0.014,
+  "median_body_w": 58.5,
+  "median_freq": 1.5,
+  "runs_never_improved": 10,
+  "runs": 20
+ },
+ "none": {
+  "robots": 708,
+  "fell_all5": 0.86,
+  "fell_none": 0.099,
+  "median_body_w": 68.0,
+  "median_freq": 1.5,
+  "runs_never_improved": 9,
+  "runs": 20
+ },
+ "notes": {
+  "robots": 701,
+  "fell_all5": 0.943,
+  "fell_none": 0.02,
+  "median_body_w": 58.0,
+  "median_freq": 1.45,
+  "runs_never_improved": 11,
+  "runs": 20
+ },
+ "wrong_notes": {
+  "robots": 692,
+  "fell_all5": 0.815,
+  "fell_none": 0.143,
+  "median_body_w": 68.0,
+  "median_freq": 1.1,
+  "runs_never_improved": 10,
+  "runs": 20
+ },
+ "random": {
+  "robots": 1440,
+  "fell_all5": 0.339,
+  "fell_none": 0.594,
+  "median_body_w": 60.0,
+  "median_freq": 1.0,
+  "runs_never_improved": 3,
+  "runs": 40
+ },
+ "random_warm": {
+  "robots": 720,
+  "fell_all5": 0.158,
+  "fell_none": 0.732,
+  "median_body_w": 78.1,
+  "median_freq": 1.03,
+  "runs_never_improved": 0,
+  "runs": 20
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "random": {
+  "new_robots": 1440,
+  "fell_in_all_builds": 0.331,
+  "genes_changed_mean": 2.3,
+  "beat_the_best_so_far": 0.21,
+  "runs_that_never_improved": 1
+ },
+ "rewrite": {
+  "new_robots": 1412,
+  "fell_in_all_builds": 0.802,
+  "genes_changed_mean": 12.3,
+  "beat_the_best_so_far": 0.055,
+  "runs_that_never_improved": 8
+ },
+ "edit": {
+  "new_robots": 1326,
+  "fell_in_all_builds": 0.343,
+  "genes_changed_mean": 2.2,
+  "beat_the_best_so_far": 0.24,
+  "runs_that_never_improved": 0
+ }
+}

@@ -1,0 +1,80 @@
+
+LFM3-1.7B-OptiQ-4bit think=False: valid 8/8, all genes 32/32, tps 136.15, prompt tps 1726.9, gb 2.45, tokens [862, 1028, 913, 1181, 1413, 1337, 1157, 1904]
+   nested format 8/8, copied an old robot 6
+    cold mean 0.9 best 14.6 share>0 1/16 fell 10
+   cold [[0, 0.0, 0.0, 0.0], [0.0, 0, 14.6, 0], [0, 0.0, 0.0, 0.0], [0, 0.0, 0.0, 0.0]]
+    warm mean 4.8 best 47.7 share>0 6/16 fell 3
+   warm [[0, 6.8, 5.4, 0], [0, 47.7, 7.0, 0.0], [0, 8.3, 1.7, 0.0], [0, 0, 0, 0.0]]
+
+MiniCPM5-2B-chat-mlx-4bit think=False: valid 1/8, all genes 4/4, tps 117.9, prompt tps 1055.3, gb 2.51, tokens [128, 534, 88, 900, 102, 66, 129, 87]
+   nested format 0/8, copied an old robot 0
+    cold mean 0.0 best 0 share>0 0/4 fell 2
+   cold ['ValueError: empty robot list', [0, 0.0, 0.0, 0], 'ValueError: empty robot list', 'ValueError: no JSON answer']
+   warm ['ValueError: empty robot list', 'ValueError: empty robot list', 'ValueError: empty robot list', 'ValueError: empty robot list']
+
+Qwen3.5-2B-4bit think=False: valid 7/8, all genes 28/28, tps 171.7, prompt tps 1510.4, gb 2.72, tokens [1100, 917, 1077, 1094, 2500, 914, 592, 1152]
+   nested format 6/8, copied an old robot 12
+    cold mean 0.6 best 8.8 share>0 1/16 fell 10
+   cold [[0.0, 0.0, 0.0, 0.0], [0, 0.0, 0.0, 0.0], [0.0, 0, 0.0, 8.8], [0, 0, 0.0, 0]]
+    warm mean 10.9 best 33.8 share>0 9/12 fell 3
+   warm ['ValueError: no JSON answer', [33.8, 8.3, 8.1, 8.3], [29.9, 0.0, 0.0, 11.0], [8.3, 8.1, 14.8, 0.0]]
+
+Qwen3.5-4B-4bit think=False: valid 8/8, all genes 29/29, tps 82.1, prompt tps 688.2, gb 4.89, tokens [656, 692, 690, 633, 937, 798, 288, 907]
+   nested format 1/8, copied an old robot 0
+    cold mean 5.0 best 79.2 share>0 1/16 fell 15
+   cold [[0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 79.2, 0.0], [0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0]]
+    warm mean 3.0 best 14.9 share>0 4/13 fell 9
+   warm [[10.5, 11.4, 2.6, 14.9], [0.0, 0.0, 0.0, 0.0], [0.0], [0.0, 0.0, 0.0, 0.0]]
+
+gemma-4-e4b-it-4bit think=False: valid 8/8, all genes 32/32, tps 59.6, prompt tps 1048.9, gb 5.27, tokens [1091, 1108, 1066, 1115, 1368, 1236, 1222, 1229]
+   nested format 5/8, copied an old robot 0
+    cold mean 0.0 best 0.0 share>0 0/16 fell 14
+   cold [[0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0], [0.0, 0, 0.0, 0.0], [0.0, 0.0, 0, 0.0]]
+    warm mean 12.8 best 24.2 share>0 11/16 fell 4
+   warm [[20.9, 0.0, 18.6, 18.0], [24.2, 0, 24.1, 0.0], [17.8, 3.8, 0.0, 21.1], [19.5, 21.4, 0.0, 15.6]]
+
+LFM3-1.7B-OptiQ-4bit think=True: valid 7/8, all genes 28/28, tps 79.55, prompt tps 1124.5, gb 2.45, tokens [5961, 8000, 7182, 7040, 8000, 8000, 8000, 8000]
+   nested format 2/8, copied an old robot 0
+    cold mean 3.6 best 41.3 share>0 2/16 fell 10
+   cold [[0.0, 0.0, 0.0, 0.2], [0.0, 0, 0.0, 0.0], [0.0, 0.0, 0, 0.0], [16.4, 0, 41.3, 0.0]]
+    warm mean 1.3 best 8.1 share>0 2/12 fell 4
+   warm [[8.1, 0, 0, 0], [0.0, 0.0, 0.0, 8.1], 'ValueError: no JSON answer', [0, 0, 0, 0.0]]
+
+MiniCPM5-2B-chat-mlx-4bit think=True: valid 2/8, all genes 7/7, tps 48.6, prompt tps 314.2, gb 2.51, tokens [3012, 3845, 3553, 6910, 8000, 1906, 2829, 5407]
+   nested format 0/8, copied an old robot 0
+    cold mean 41.7 best 125.0 share>0 1/3 fell 2
+   cold [[125.0, 0.0, 0.0], 'ValueError: no JSON answer', 'ValueError: no JSON answer', 'ValueError: no JSON answer']
+    warm mean 0.0 best 0.0 share>0 0/4 fell 1
+   warm ['ValueError: no JSON answer', 'ValueError: no JSON answer', [0.0, 0, 0, 0], 'ValueError: no JSON answer']
+
+Qwen3.5-2B-4bit think=True: valid 0/8, all genes 0/0, tps 62.7, prompt tps 622.4, gb 2.71, tokens [8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000]
+   nested format 0/8, copied an old robot 0
+   cold ['ValueError: no JSON answer', 'ValueError: no JSON answer', 'ValueError: no JSON answer', 'ValueError: no JSON answer']
+   warm ['ValueError: no JSON answer', 'ValueError: no JSON answer', 'ValueError: no JSON answer', 'ValueError: no JSON answer']
+
+Qwen3.5-4B-4bit think=True: valid 2/8, all genes 8/8, tps 90.2, prompt tps 703.4, gb 4.88, tokens [8000, 8000, 8000, 8000, 6303, 8000, 8000, 7930]
+   nested format 0/8, copied an old robot 0
+   cold ['ValueError: no JSON answer', 'ValueError: no JSON answer', 'ValueError: no JSON answer', 'ValueError: no JSON answer']
+    warm mean 14.7 best 59.0 share>0 6/8 fell 2
+   warm [[11.1, 14.0, 0.0, 7.0], 'ValueError: no JSON answer', 'ValueError: no JSON answer', [12.9, 13.7, 0.0, 59.0]]
+
+gemma-4-e4b-it-4bit think=True: valid 8/8, all genes 32/32, tps 60.4, prompt tps 1081.8, gb 5.27, tokens [2342, 2299, 2161, 2332, 2446, 2371, 3209, 3894]
+   nested format 8/8, copied an old robot 0
+    cold mean 0.0 best 0.0 share>0 0/16 fell 16
+   cold [[0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0]]
+    warm mean 9.4 best 33.3 share>0 8/16 fell 5
+   warm [[27.0, 0.0, 24.4, 33.3], [26.2, 0.0, 0.0, 8.7], [18.6, 8.6, 0.0, 0.9], [0, 0, 0.0, 3.4]]
+
+acak total think=False: valid 8/8, all genes 32/32, tps 0.0, prompt tps 0.0, gb 0, tokens [0, 0, 0, 0, 0, 0, 0, 0]
+   nested format 0/8, copied an old robot 0
+    cold mean 2.7 best 43.9 share>0 1/16 fell 11
+   cold [[0, 0.0, 0, 0.0], [0.0, 0.0, 0.0, 43.9], [0.0, 0.0, 0.0, 0.0], [0.0, 0, 0, 0.0]]
+    warm mean 1.1 best 11.5 share>0 2/16 fell 14
+   warm [[0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 5.5, 0.0], [0.0, 11.5, 0.0, 0.0]]
+
+mutasi acak think=False: valid 8/8, all genes 32/32, tps 0.0, prompt tps 0.0, gb 0, tokens [0, 0, 0, 0, 0, 0, 0, 0]
+   nested format 0/8, copied an old robot 1
+    cold mean 1.2 best 19.7 share>0 1/16 fell 6
+   cold [[19.7, 0.0, 0, 0], [0.0, 0, 0, 0.0], [0, 0, 0.0, 0.0], [0.0, 0, 0, 0]]
+    warm mean 18.8 best 58.6 share>0 13/16 fell 3
+   warm [[32.3, 0.0, 35.6, 8.9], [27.0, 58.6, 11.9, 0.0], [23.8, 38.5, 16.6, 10.3], [13.2, 0.0, 17.7, 7.0]]

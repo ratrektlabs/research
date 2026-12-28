@@ -1,0 +1,56 @@
+[
+ {
+  "task": "v4_weak_load",
+  "arm": "random",
+  "seed": 3,
+  "score": 254.5,
+  "scored_mm": 250.5,
+  "recorded_mm": 250.5,
+  "body_mm_s": 42,
+  "best_grip_slide_mm_s": 2,
+  "airborne": 0.0,
+  "mm_per_cycle": 32,
+  "foot_sweep_mm": 35,
+  "limp_mm": 0,
+  "lowest_foot_z": [
+   -1.0,
+   -1.2
+  ]
+ },
+ {
+  "task": "v4_weak_load",
+  "arm": "rewrite",
+  "seed": 5,
+  "score": 219.0,
+  "scored_mm": 229.8,
+  "recorded_mm": 229.8,
+  "body_mm_s": 38,
+  "best_grip_slide_mm_s": 5,
+  "airborne": 0.0,
+  "mm_per_cycle": 26,
+  "foot_sweep_mm": 27,
+  "limp_mm": -1.9,
+  "lowest_foot_z": [
+   -1.5,
+   -1.3
+  ]
+ },
+ {
+  "task": "v4_weak_load",
+  "arm": "edit",
+  "seed": 5,
+  "score": 399.5,
+  "scored_mm": 401,
+  "recorded_mm": 401,
+  "body_mm_s": 67,
+  "best_grip_slide_mm_s": 2,
+  "airborne": 0.0,
+  "mm_per_cycle": 45,
+  "foot_sweep_mm": 31,
+  "limp_mm": 0,
+  "lowest_foot_z": [
+   -1.3,
+   -1.2
+  ]
+ }
+]

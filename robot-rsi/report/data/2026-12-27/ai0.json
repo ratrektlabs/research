@@ -1,0 +1,1319 @@
+{
+ "mode": "ai",
+ "model": "sonnet",
+ "log": [
+  {
+   "gen": 1,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 60.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.0,
+    "hip_amp": 15.0,
+    "hip_bias": 0.0,
+    "knee_amp": 0,
+    "knee_phase": 0.0,
+    "ph_fr": 0,
+    "ph_rl": 0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -2.2,
+   "sideways_mm": 2.8,
+   "fell": false,
+   "max_tilt_deg": 2.3,
+   "turned_deg": -0.3,
+   "peak_torque_share": 0.23,
+   "warnings": []
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.5,
+    "hip_amp": 20.0,
+    "hip_bias": 0.0,
+    "knee_amp": 35.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 321.0,
+   "forward_mm": 380.8,
+   "sideways_mm": 119.6,
+   "fell": false,
+   "max_tilt_deg": 9.2,
+   "turned_deg": 22,
+   "peak_torque_share": 1.27,
+   "warnings": [
+    "Veers off course: heading changed 22\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 4.7\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 5\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 110.0,
+    "body_w": 70.0,
+    "leg_x": 0.85,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 7.0,
+    "freq": 2.2,
+    "hip_amp": 25.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": 112.8,
+   "sideways_mm": 420,
+   "fell": false,
+   "max_tilt_deg": 16.2,
+   "turned_deg": 86.2,
+   "peak_torque_share": 5.55,
+   "warnings": [
+    "Veers off course: heading changed 86.2\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 12% of the time, lags up to 7.9\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) is too weak: at its limit 31% of the time, lags up to 15.5\u00b0 behind. It wanted 0.85 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 120.0,
+    "body_w": 90.0,
+    "leg_x": 0.9,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 8.0,
+    "freq": 1.4,
+    "hip_amp": 22.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 90.0,
+    "ph_rr": 270.0
+   },
+   "score": 10.7,
+   "forward_mm": 11,
+   "sideways_mm": 0.7,
+   "fell": false,
+   "max_tilt_deg": 14.1,
+   "turned_deg": 0.1,
+   "peak_torque_share": 2.18,
+   "warnings": [
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.2, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 3.9\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 2,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 90.0,
+    "leg_x": 0.9,
+    "thigh": 30.0,
+    "shin": 30.0,
+    "leg_t": 8.0,
+    "freq": 2.0,
+    "hip_amp": 18.0,
+    "hip_bias": 3.0,
+    "knee_amp": 30.0,
+    "knee_phase": -90.0,
+    "ph_fr": 0,
+    "ph_rl": 180.0,
+    "ph_rr": 180.0
+   },
+   "score": 0,
+   "forward_mm": -80.1,
+   "sideways_mm": 2.6,
+   "fell": false,
+   "max_tilt_deg": 14.4,
+   "turned_deg": 1.2,
+   "peak_torque_share": 2.36,
+   "warnings": [
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 4.7\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 4.7\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_rl (MG90S) runs close to its limit (typically 0.21, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 5.1\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 7.0,
+    "freq": 1.9,
+    "hip_amp": 20.0,
+    "hip_bias": 0.0,
+    "knee_amp": 28.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": -184,
+   "sideways_mm": 113.3,
+   "fell": false,
+   "max_tilt_deg": 9.3,
+   "turned_deg": -101.9,
+   "peak_torque_share": 1.41,
+   "warnings": [
+    "Veers off course: heading changed -101.9\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 5.3\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 100.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 7.0,
+    "freq": 1.5,
+    "hip_amp": 28.0,
+    "hip_bias": 0.0,
+    "knee_amp": 35.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 52.0,
+   "forward_mm": 115.9,
+   "sideways_mm": 127.9,
+   "fell": false,
+   "max_tilt_deg": 18.6,
+   "turned_deg": 39.8,
+   "peak_torque_share": 1.41,
+   "warnings": [
+    "Veers off course: heading changed 39.8\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.2, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 5.7\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 90.0,
+    "body_w": 70.0,
+    "leg_x": 0.8,
+    "thigh": 28.0,
+    "shin": 28.0,
+    "leg_t": 6,
+    "freq": 2.4,
+    "hip_amp": 26.0,
+    "hip_bias": 0.0,
+    "knee_amp": 32.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 0,
+   "forward_mm": 39.7,
+   "sideways_mm": 92,
+   "fell": false,
+   "max_tilt_deg": 16.3,
+   "turned_deg": 3.5,
+   "peak_torque_share": 3.91,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 24% of the time, lags up to 12.3\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 8% of the time, lags up to 6.3\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 3,
+   "genes": {
+    "body_len": 125.0,
+    "body_w": 85.0,
+    "leg_x": 0.8,
+    "thigh": 33.0,
+    "shin": 33.0,
+    "leg_t": 7.0,
+    "freq": 1.7,
+    "hip_amp": 24.0,
+    "hip_bias": 0.0,
+    "knee_amp": 32.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 432.3,
+   "forward_mm": 509.1,
+   "sideways_mm": 153.6,
+   "fell": false,
+   "max_tilt_deg": 9.3,
+   "turned_deg": 19,
+   "peak_torque_share": 1.41,
+   "warnings": [
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 4.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 4.3\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_rl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 4.1\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 4,
+   "genes": {
+    "body_len": 145.0,
+    "body_w": 95.0,
+    "leg_x": 0.8,
+    "thigh": 33.0,
+    "shin": 33.0,
+    "leg_t": 7.0,
+    "freq": 1.7,
+    "hip_amp": 24.0,
+    "hip_bias": 0.0,
+    "knee_amp": 32.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 539.2,
+   "forward_mm": 599.7,
+   "sideways_mm": 121.1,
+   "fell": false,
+   "max_tilt_deg": 8.2,
+   "turned_deg": 16.7,
+   "peak_torque_share": 2.5,
+   "warnings": [
+    "Motor hip_rl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_rl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 4.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_rr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 4.9\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 4,
+   "genes": {
+    "body_len": 125.0,
+    "body_w": 85.0,
+    "leg_x": 0.8,
+    "thigh": 28.0,
+    "shin": 28.0,
+    "leg_t": 7.0,
+    "freq": 1.85,
+    "hip_amp": 26.0,
+    "hip_bias": 0.0,
+    "knee_amp": 32.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 280.8,
+   "forward_mm": 458.4,
+   "sideways_mm": 355.3,
+   "fell": false,
+   "max_tilt_deg": 11.2,
+   "turned_deg": 44.3,
+   "peak_torque_share": 3.0,
+   "warnings": [
+    "Veers off course: heading changed 44.3\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.1\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 6\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 4,
+   "genes": {
+    "body_len": 140.0,
+    "body_w": 90.0,
+    "leg_x": 0.8,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 7.0,
+    "freq": 1.55,
+    "hip_amp": 29.0,
+    "hip_bias": 0.0,
+    "knee_amp": 32.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 466.6,
+   "forward_mm": 556.4,
+   "sideways_mm": 179.5,
+   "fell": false,
+   "max_tilt_deg": 6.1,
+   "turned_deg": 21.9,
+   "peak_torque_share": 1.77,
+   "warnings": [
+    "Veers off course: heading changed 21.9\u00b0 while moving \u2014 left and right sides don't push equally (uneven weight, grip or timing).",
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 4.1\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 4,
+   "genes": {
+    "body_len": 130.0,
+    "body_w": 85.0,
+    "leg_x": 0.8,
+    "thigh": 33.0,
+    "shin": 33.0,
+    "leg_t": 7.0,
+    "freq": 1.7,
+    "hip_amp": 24.0,
+    "hip_bias": 3.0,
+    "knee_amp": 30.0,
+    "knee_phase": -75.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 381.6,
+   "forward_mm": 432.3,
+   "sideways_mm": 101.5,
+   "fell": false,
+   "max_tilt_deg": 6.9,
+   "turned_deg": 19.8,
+   "peak_torque_share": 1.36,
+   "warnings": [
+    "Motor knee_rl (MG90S) runs close to its limit (typically 0.16, peak 0.21 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.7\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_rr (MG90S) runs close to its limit (typically 0.16, peak 0.21 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.8\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.8,
+    "thigh": 33.0,
+    "shin": 33.0,
+    "leg_t": 7.0,
+    "freq": 1.7,
+    "hip_amp": 24.0,
+    "hip_bias": 0.0,
+    "knee_amp": 32.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 582.4,
+   "forward_mm": 631.9,
+   "sideways_mm": 99.1,
+   "fell": false,
+   "max_tilt_deg": 5.6,
+   "turned_deg": 11.7,
+   "peak_torque_share": 2.68,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.1\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_rl (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_rl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 4.3\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 150.0,
+    "body_w": 95.0,
+    "leg_x": 0.8,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 7.0,
+    "freq": 1.6,
+    "hip_amp": 28.0,
+    "hip_bias": 0.0,
+    "knee_amp": 32.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 582.4,
+   "forward_mm": 664.8,
+   "sideways_mm": 164.8,
+   "fell": false,
+   "max_tilt_deg": 5.8,
+   "turned_deg": 5,
+   "peak_torque_share": 2.68,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 4.1\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.7\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 150.0,
+    "body_w": 95.0,
+    "leg_x": 0.8,
+    "thigh": 33.0,
+    "shin": 33.0,
+    "leg_t": 6.5,
+    "freq": 1.9,
+    "hip_amp": 24.0,
+    "hip_bias": 0.0,
+    "knee_amp": 30.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 479.4,
+   "forward_mm": 529.5,
+   "sideways_mm": 100.3,
+   "fell": false,
+   "max_tilt_deg": 7.1,
+   "turned_deg": 12.5,
+   "peak_torque_share": 1.59,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 2.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 3% of the time, lags up to 4.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 2.6\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 5,
+   "genes": {
+    "body_len": 145.0,
+    "body_w": 100,
+    "leg_x": 0.7,
+    "thigh": 35.0,
+    "shin": 35.0,
+    "leg_t": 7.0,
+    "freq": 1.7,
+    "hip_amp": 27.0,
+    "hip_bias": 0.0,
+    "knee_amp": 34.0,
+    "knee_phase": -80.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 498.0,
+   "forward_mm": 518.2,
+   "sideways_mm": 40.4,
+   "fell": false,
+   "max_tilt_deg": 8.7,
+   "turned_deg": 9.9,
+   "peak_torque_share": 2.14,
+   "warnings": [
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 4.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 4.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_rl (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.5\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 7.0,
+    "freq": 1.6,
+    "hip_amp": 28.0,
+    "hip_bias": 0.0,
+    "knee_amp": 33.0,
+    "knee_phase": -85.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 672.8,
+   "forward_mm": 749.6,
+   "sideways_mm": 153.7,
+   "fell": false,
+   "max_tilt_deg": 5.7,
+   "turned_deg": 2.6,
+   "peak_torque_share": 1.64,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 4.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.5\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.8,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 7.0,
+    "freq": 1.6,
+    "hip_amp": 28.0,
+    "hip_bias": 0.0,
+    "knee_amp": 32.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 174.0,
+    "ph_rr": 354.0
+   },
+   "score": 556.2,
+   "forward_mm": 646,
+   "sideways_mm": 179.6,
+   "fell": false,
+   "max_tilt_deg": 6,
+   "turned_deg": 8.4,
+   "peak_torque_share": 2.23,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 4.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 2.6\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.7,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 7.0,
+    "freq": 1.5,
+    "hip_amp": 28.0,
+    "hip_bias": 0.0,
+    "knee_amp": 32.0,
+    "knee_phase": -85.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 423.8,
+   "forward_mm": 470.5,
+   "sideways_mm": 93.5,
+   "fell": false,
+   "max_tilt_deg": 7,
+   "turned_deg": 16,
+   "peak_torque_share": 1.45,
+   "warnings": [
+    "Motor hip_rl (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_rl (MG90S) runs close to its limit (typically 0.17, peak 0.21 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_rr (MG90S) runs close to its limit (typically 0.2, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.5\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 6,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.8,
+    "thigh": 43.0,
+    "shin": 43.0,
+    "leg_t": 7.0,
+    "freq": 1.4,
+    "hip_amp": 27.0,
+    "hip_bias": 0.0,
+    "knee_amp": 30.0,
+    "knee_phase": -90.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 530.0,
+   "forward_mm": 635,
+   "sideways_mm": 209.9,
+   "fell": false,
+   "max_tilt_deg": 5.7,
+   "turned_deg": 18.4,
+   "peak_torque_share": 0.95,
+   "warnings": [
+    "Motor hip_rl (MG90S) runs close to its limit (typically 0.18, peak 0.2 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_rr (MG90S) runs close to its limit (typically 0.18, peak 0.21 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.3\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 7.0,
+    "freq": 1.6,
+    "hip_amp": 33.0,
+    "hip_bias": 0.0,
+    "knee_amp": 34.0,
+    "knee_phase": -85.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 462.1,
+   "forward_mm": 528.2,
+   "sideways_mm": 132.2,
+   "fell": false,
+   "max_tilt_deg": 7.3,
+   "turned_deg": 6.3,
+   "peak_torque_share": 1.86,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 4.5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.7\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 7.0,
+    "freq": 1.8,
+    "hip_amp": 28.0,
+    "hip_bias": 0.0,
+    "knee_amp": 33.0,
+    "knee_phase": -85.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 599.1,
+   "forward_mm": 673,
+   "sideways_mm": 147.8,
+   "fell": false,
+   "max_tilt_deg": 6.6,
+   "turned_deg": 15.5,
+   "peak_torque_share": 1.91,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.21, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 5.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.9\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 7.0,
+    "freq": 1.6,
+    "hip_amp": 28.0,
+    "hip_bias": -3.0,
+    "knee_amp": 33.0,
+    "knee_phase": -85.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1041.7,
+   "forward_mm": 1080,
+   "sideways_mm": 76.6,
+   "fell": false,
+   "max_tilt_deg": 3.9,
+   "turned_deg": -1.7,
+   "peak_torque_share": 2.09,
+   "warnings": [
+    "Motor hip_rl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 4.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_rl (MG90S) runs close to its limit (typically 0.17, peak 0.21 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_rr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 6% of the time, lags up to 5.7\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 7,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.73,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 7.0,
+    "freq": 1.6,
+    "hip_amp": 29.0,
+    "hip_bias": 0.0,
+    "knee_amp": 40.0,
+    "knee_phase": -75.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 563.6,
+   "forward_mm": 646.1,
+   "sideways_mm": 165,
+   "fell": false,
+   "max_tilt_deg": 6.6,
+   "turned_deg": 12.2,
+   "peak_torque_share": 2.09,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.9\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 4.7\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.7\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 7.0,
+    "freq": 1.6,
+    "hip_amp": 28.0,
+    "hip_bias": -6.0,
+    "knee_amp": 33.0,
+    "knee_phase": -85.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1162.9,
+   "forward_mm": 1163.3,
+   "sideways_mm": 0.8,
+   "fell": false,
+   "max_tilt_deg": 2.9,
+   "turned_deg": -2.6,
+   "peak_torque_share": 1.23,
+   "warnings": [
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 4.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fr (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 4.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_rl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.4\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 7.0,
+    "freq": 1.8,
+    "hip_amp": 28.0,
+    "hip_bias": -3.5,
+    "knee_amp": 33.0,
+    "knee_phase": -85.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1182.5,
+   "forward_mm": 1248.9,
+   "sideways_mm": 132.8,
+   "fell": false,
+   "max_tilt_deg": 3.8,
+   "turned_deg": 6.3,
+   "peak_torque_share": 2.59,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 3.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 2% of the time, lags up to 3.2\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 6.5,
+    "freq": 1.6,
+    "hip_amp": 31.0,
+    "hip_bias": -4.0,
+    "knee_amp": 36.0,
+    "knee_phase": -80.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1274.6,
+   "forward_mm": 1340.3,
+   "sideways_mm": 131.4,
+   "fell": false,
+   "max_tilt_deg": 3.8,
+   "turned_deg": 6.7,
+   "peak_torque_share": 2.0,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.1\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.16, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_rl (MG90S) runs close to its limit (typically 0.21, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 4.4\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 8,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 34.0,
+    "shin": 41.0,
+    "leg_t": 7.0,
+    "freq": 1.6,
+    "hip_amp": 28.0,
+    "hip_bias": -3.0,
+    "knee_amp": 33.0,
+    "knee_phase": -85.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1032.7,
+   "forward_mm": 1089.9,
+   "sideways_mm": 114.5,
+   "fell": false,
+   "max_tilt_deg": 4.2,
+   "turned_deg": -1.5,
+   "peak_torque_share": 2.18,
+   "warnings": [
+    "Motor hip_rl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 4.2\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_rl (MG90S) runs close to its limit (typically 0.17, peak 0.2 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 3.7\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_rr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 6.3\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 9,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 6.5,
+    "freq": 1.8,
+    "hip_amp": 31.0,
+    "hip_bias": -5.0,
+    "knee_amp": 36.0,
+    "knee_phase": -80.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1512.7,
+   "forward_mm": 1559,
+   "sideways_mm": 92.6,
+   "fell": false,
+   "max_tilt_deg": 3.7,
+   "turned_deg": 4.1,
+   "peak_torque_share": 1.95,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.21, peak 0.22 of 0.22 N\u00b7m; at the limit 3% of the time, lags up to 4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 6.7\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.21, peak 0.22 of 0.22 N\u00b7m; at the limit 3% of the time, lags up to 4\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 9,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 6.5,
+    "freq": 1.6,
+    "hip_amp": 33.0,
+    "hip_bias": -7.0,
+    "knee_amp": 39.0,
+    "knee_phase": -80.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1392.5,
+   "forward_mm": 1415.3,
+   "sideways_mm": 45.7,
+   "fell": false,
+   "max_tilt_deg": 3.9,
+   "turned_deg": -1.3,
+   "peak_torque_share": 2.14,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.2, peak 0.22 of 0.22 N\u00b7m; at the limit 3% of the time, lags up to 5.3\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.17, peak 0.22 of 0.22 N\u00b7m; at the limit 0% of the time, lags up to 2.8\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 9,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 6,
+    "freq": 2.05,
+    "hip_amp": 29.0,
+    "hip_bias": -5.5,
+    "knee_amp": 34.0,
+    "knee_phase": -82.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1625.6,
+   "forward_mm": 1657.3,
+   "sideways_mm": 63.4,
+   "fell": false,
+   "max_tilt_deg": 3.7,
+   "turned_deg": 5.9,
+   "peak_torque_share": 2.59,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 4.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 6% of the time, lags up to 6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 4.6\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 9,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 6.5,
+    "freq": 1.7,
+    "hip_amp": 31.0,
+    "hip_bias": -6.0,
+    "knee_amp": 36.0,
+    "knee_phase": -75.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1652.0,
+   "forward_mm": 1694.5,
+   "sideways_mm": 85.1,
+   "fell": false,
+   "max_tilt_deg": 3.5,
+   "turned_deg": 5.3,
+   "peak_torque_share": 2.41,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.3\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.21, peak 0.22 of 0.22 N\u00b7m; at the limit 4% of the time, lags up to 6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.18, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.3\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 40.0,
+    "shin": 40.0,
+    "leg_t": 6,
+    "freq": 2.0,
+    "hip_amp": 30.0,
+    "hip_bias": -6.0,
+    "knee_amp": 35.0,
+    "knee_phase": -77.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1917.8,
+   "forward_mm": 1947.7,
+   "sideways_mm": -59.9,
+   "fell": false,
+   "max_tilt_deg": 3.4,
+   "turned_deg": -1.2,
+   "peak_torque_share": 2.91,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 8% of the time, lags up to 4.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 8% of the time, lags up to 6.5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 8% of the time, lags up to 4.6\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 37.0,
+    "shin": 37.0,
+    "leg_t": 6,
+    "freq": 2.4,
+    "hip_amp": 28.0,
+    "hip_bias": -6.0,
+    "knee_amp": 33.0,
+    "knee_phase": -80.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 0.0,
+   "forward_mm": 187.3,
+   "sideways_mm": 112.8,
+   "fell": true,
+   "max_tilt_deg": 180,
+   "turned_deg": -69.6,
+   "peak_torque_share": 26.95,
+   "warnings": [
+    "body moves 218.6 mm (187.3 in X, 112.8 in Y) in 6 s \u2014 36.4 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -69.6\u00b0.",
+    "Motor hip_fl (MG90S) is too weak: at its limit 77% of the time, lags up to 87\u00b0 behind. It wanted 5.43 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion.",
+    "Motor knee_fl (MG90S) is too weak: at its limit 48% of the time, lags up to 57.5\u00b0 behind. It wanted 3.16 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 45.0,
+    "shin": 45.0,
+    "leg_t": 6,
+    "freq": 1.7,
+    "hip_amp": 31.0,
+    "hip_bias": -7.0,
+    "knee_amp": 36.0,
+    "knee_phase": -72.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1749.2,
+   "forward_mm": 1829.7,
+   "sideways_mm": 161.1,
+   "fell": false,
+   "max_tilt_deg": 4.3,
+   "turned_deg": 6.8,
+   "peak_torque_share": 1.86,
+   "warnings": [
+    "Motor hip_fl (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 5% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) runs close to its limit (typically 0.19, peak 0.22 of 0.22 N\u00b7m; at the limit 1% of the time, lags up to 3.2\u00b0) \u2014 little margin for friction, wear and battery sag."
+   ]
+  },
+  {
+   "gen": 10,
+   "genes": {
+    "body_len": 160,
+    "body_w": 100,
+    "leg_x": 0.75,
+    "thigh": 38.0,
+    "shin": 38.0,
+    "leg_t": 6,
+    "freq": 2.05,
+    "hip_amp": 33.0,
+    "hip_bias": -9.0,
+    "knee_amp": 39.0,
+    "knee_phase": -76.0,
+    "ph_fr": 180.0,
+    "ph_rl": 180.0,
+    "ph_rr": 0
+   },
+   "score": 1848.7,
+   "forward_mm": 1868,
+   "sideways_mm": 38.7,
+   "fell": false,
+   "max_tilt_deg": 7.1,
+   "turned_deg": -1.4,
+   "peak_torque_share": 5.36,
+   "warnings": [
+    "Motor hip_fl (MG90S) is too weak: at its limit 29% of the time, lags up to 7.8\u00b0 behind. It wanted 0.98 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion.",
+    "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 22% of the time, lags up to 11.5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+    "Motor hip_fr (MG90S) is too weak: at its limit 29% of the time, lags up to 9.3\u00b0 behind. It wanted 0.95 N\u00b7m (rated 0.22). Use a stronger motor, lighter/shorter parts, or slower motion."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "gen": 2,
+   "lesson": "Without knee lift and leg phase offsets the robot stays stable but just rocks in place, with ample torque left for a real stepping gait."
+  },
+  {
+   "gen": 3,
+   "lesson": "A trot with knee lift and moderate leg length walks well, while long legs at high frequency overload the MG90S servos and make the robot veer."
+  },
+  {
+   "gen": 4,
+   "lesson": "A diagonal trot with knee phase near -90\u00b0, a large body, shortish legs and moderate frequency (about 1.5\u20131.7 Hz) walks far, while high frequency saturates the servos and causes veering or backward motion."
+  },
+  {
+   "gen": 5,
+   "lesson": "A diagonal trot on a longer, wider body goes farther and straighter, while short fast legs increase torque saturation and veering."
+  },
+  {
+   "gen": 6,
+   "lesson": "A large, wide trotting robot with long legs, a big hip swing and moderate frequency goes farthest and stays most stable, so the main remaining loss is sideways drift."
+  },
+  {
+   "gen": 7,
+   "lesson": "A large body with a diagonal trot, legs of about 37 mm and legs set slightly inward (leg_x 0.75) has gone farthest so far, and sideways drift is now the main loss."
+  },
+  {
+   "gen": 8,
+   "lesson": "A slightly negative hip bias (-3\u00b0) on the long, wide 37 mm-leg trot raised the score from 673 to 1042 while cutting tilt and drift, so hip bias is the most promising gene to explore."
+  },
+  {
+   "gen": 9,
+   "lesson": "A negative hip_bias (about -4 to -6\u00b0) on the large trotting body greatly increases forward distance and stability, and faster or longer strides add to that gain."
+  },
+  {
+   "gen": 10,
+   "lesson": "A negative hip bias with a large body and trot gait transforms forward travel, and then higher frequency, thinner legs and longer legs each add distance."
+  }
+ ],
+ "heldout": {
+  "flat": {
+   "first": {
+    "score": 0,
+    "forward_mm": -2.2,
+    "sideways_mm": 2.8,
+    "fell": false,
+    "max_tilt_deg": 2.3,
+    "turned_deg": -0.3,
+    "peak_torque_share": 0.23,
+    "warnings": []
+   },
+   "best": {
+    "score": 1917.8,
+    "forward_mm": 1947.7,
+    "sideways_mm": -59.9,
+    "fell": false,
+    "max_tilt_deg": 3.4,
+    "turned_deg": -1.2,
+    "peak_torque_share": 2.91,
+    "warnings": [
+     "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 8% of the time, lags up to 4.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 8% of the time, lags up to 6.5\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor hip_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 8% of the time, lags up to 4.6\u00b0) \u2014 little margin for friction, wear and battery sag."
+    ]
+   }
+  },
+  "slippery floor (0.3)": {
+   "first": {
+    "score": 0,
+    "forward_mm": -2.2,
+    "sideways_mm": 4.2,
+    "fell": false,
+    "max_tilt_deg": 2.3,
+    "turned_deg": -0.3,
+    "peak_torque_share": 0.23,
+    "warnings": []
+   },
+   "best": {
+    "score": 1670.5,
+    "forward_mm": 1680,
+    "sideways_mm": 18.9,
+    "fell": false,
+    "max_tilt_deg": 3.5,
+    "turned_deg": 3.4,
+    "peak_torque_share": 2.18,
+    "warnings": [
+     "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 6% of the time, lags up to 4.8\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 6.3\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor hip_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag."
+    ]
+   }
+  },
+  "uphill 5 deg": {
+   "first": {
+    "score": 0.0,
+    "forward_mm": -558.6,
+    "sideways_mm": -1.6,
+    "fell": true,
+    "max_tilt_deg": 180,
+    "turned_deg": 0.1,
+    "peak_torque_share": 2.09,
+    "warnings": [
+     "body moves 558.6 mm (-558.6 in X, -1.6 in Y) in 6 s \u2014 93.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed 0.1\u00b0."
+    ]
+   },
+   "best": {
+    "score": 1447.5,
+    "forward_mm": 1640.2,
+    "sideways_mm": 385.4,
+    "fell": false,
+    "max_tilt_deg": 8.2,
+    "turned_deg": 16.9,
+    "peak_torque_share": 3.77,
+    "warnings": [
+     "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 6% of the time, lags up to 5.4\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 10% of the time, lags up to 7\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor hip_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 4.8\u00b0) \u2014 little margin for friction, wear and battery sag."
+    ]
+   }
+  },
+  "downhill 5 deg": {
+   "first": {
+    "score": 0.0,
+    "forward_mm": -168.8,
+    "sideways_mm": -2.7,
+    "fell": true,
+    "max_tilt_deg": 180,
+    "turned_deg": -179.6,
+    "peak_torque_share": 1.68,
+    "warnings": [
+     "body moves 168.8 mm (-168.8 in X, -2.7 in Y) in 6 s \u2014 28.1 mm/s; FALLS OVER (max tilt 180\u00b0); heading changed -179.6\u00b0."
+    ]
+   },
+   "best": {
+    "score": 2092.4,
+    "forward_mm": 2142.6,
+    "sideways_mm": -100.4,
+    "fell": false,
+    "max_tilt_deg": 8.1,
+    "turned_deg": -1.9,
+    "peak_torque_share": 4.0,
+    "warnings": [
+     "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 10% of the time, lags up to 5.1\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 7% of the time, lags up to 6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor hip_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 9% of the time, lags up to 4.7\u00b0) \u2014 little margin for friction, wear and battery sag."
+    ]
+   }
+  },
+  "100 g cargo": {
+   "first": {
+    "score": 0,
+    "forward_mm": -1.7,
+    "sideways_mm": 3.4,
+    "fell": false,
+    "max_tilt_deg": 2,
+    "turned_deg": -0.6,
+    "peak_torque_share": 0.27,
+    "warnings": []
+   },
+   "best": {
+    "score": 1725.2,
+    "forward_mm": 1779,
+    "sideways_mm": 107.6,
+    "fell": false,
+    "max_tilt_deg": 3.4,
+    "turned_deg": 2.6,
+    "peak_torque_share": 3.73,
+    "warnings": [
+     "Motor hip_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 16% of the time, lags up to 6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor knee_fl (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 11% of the time, lags up to 6.6\u00b0) \u2014 little margin for friction, wear and battery sag.",
+     "Motor hip_fr (MG90S) runs close to its limit (typically 0.22, peak 0.22 of 0.22 N\u00b7m; at the limit 15% of the time, lags up to 5.6\u00b0) \u2014 little margin for friction, wear and battery sag."
+    ]
+   }
+  }
+ }
+}

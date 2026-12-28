@@ -1,0 +1,76 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 3049.52it/s]
+   asked 20, prompt tokens max 850, answer tokens mean 634, 158s
+edit gen 2 runs 20 unreadable 0 mean best 15.4 23:57
+   asked 20, prompt tokens max 1154, answer tokens mean 547, 152s
+edit gen 3 runs 20 unreadable 0 mean best 22.9 00:03
+   asked 20, prompt tokens max 1370, answer tokens mean 579, 162s
+edit gen 4 runs 20 unreadable 0 mean best 30.8 00:09
+   asked 20, prompt tokens max 1605, answer tokens mean 993, 194s
+edit gen 5 runs 20 unreadable 3 mean best 37.3 00:16
+   asked 20, prompt tokens max 1885, answer tokens mean 842, 130s
+edit gen 6 runs 20 unreadable 0 mean best 48.2 00:21
+   asked 20, prompt tokens max 2126, answer tokens mean 942, 138s
+edit gen 7 runs 20 unreadable 2 mean best 51.5 00:26
+   asked 20, prompt tokens max 2380, answer tokens mean 891, 155s
+edit gen 8 runs 20 unreadable 2 mean best 71.2 00:31
+   asked 20, prompt tokens max 2606, answer tokens mean 1112, 160s
+edit gen 9 runs 20 unreadable 4 mean best 83.6 00:35
+   asked 20, prompt tokens max 2843, answer tokens mean 934, 161s
+edit gen 10 runs 20 unreadable 2 mean best 102.6 00:40
+   asked 20, prompt tokens max 702, answer tokens mean 778, 76s
+rewrite.. gen 2 runs 20 unreadable 0 mean best 13.4 00:44
+   asked 20, prompt tokens max 999, answer tokens mean 892, 92s
+rewrite.. gen 3 runs 20 unreadable 0 mean best 18.9 00:49
+   asked 20, prompt tokens max 1288, answer tokens mean 991, 112s
+rewrite.. gen 4 runs 20 unreadable 0 mean best 24.0 00:54
+   asked 20, prompt tokens max 1589, answer tokens mean 987, 118s
+rewrite.. gen 5 runs 20 unreadable 0 mean best 25.6 00:58
+   asked 20, prompt tokens max 1894, answer tokens mean 1054, 139s
+rewrite.. gen 6 runs 20 unreadable 0 mean best 28.9 01:03
+   asked 20, prompt tokens max 2201, answer tokens mean 999, 142s
+rewrite.. gen 7 runs 20 unreadable 0 mean best 33.6 01:08
+   asked 20, prompt tokens max 2491, answer tokens mean 1069, 156s
+rewrite.. gen 8 runs 20 unreadable 0 mean best 38.8 01:13
+   asked 20, prompt tokens max 2794, answer tokens mean 1079, 166s
+rewrite.. gen 9 runs 20 unreadable 2 mean best 40.9 01:17
+   asked 20, prompt tokens max 3100, answer tokens mean 1102, 178s
+rewrite.. gen 10 runs 20 unreadable 0 mean best 49.5 01:23
+BLOCK DONE 0
+   asked 20, prompt tokens max 850, answer tokens mean 693, 72s
+edit gen 2 runs 20 unreadable 0 mean best 15.4 01:27
+   asked 20, prompt tokens max 1143, answer tokens mean 806, 108s
+edit gen 3 runs 20 unreadable 3 mean best 41.1 01:31
+   asked 20, prompt tokens max 1340, answer tokens mean 863, 120s
+edit gen 4 runs 20 unreadable 2 mean best 45.0 01:35
+   asked 20, prompt tokens max 1627, answer tokens mean 763, 112s
+edit gen 5 runs 20 unreadable 1 mean best 65.1 01:39
+   asked 20, prompt tokens max 1915, answer tokens mean 862, 127s
+edit gen 6 runs 20 unreadable 0 mean best 70.7 01:44
+   asked 20, prompt tokens max 2188, answer tokens mean 1020, 144s
+edit gen 7 runs 20 unreadable 1 mean best 84.7 01:49
+   asked 20, prompt tokens max 2424, answer tokens mean 942, 151s
+edit gen 8 runs 20 unreadable 2 mean best 92.7 01:53
+   asked 20, prompt tokens max 2703, answer tokens mean 831, 146s
+edit gen 9 runs 20 unreadable 2 mean best 95.9 01:58
+   asked 20, prompt tokens max 2923, answer tokens mean 1015, 164s
+edit gen 10 runs 20 unreadable 2 mean best 103.5 02:03
+   asked 20, prompt tokens max 702, answer tokens mean 822, 82s
+rewrite.. gen 2 runs 20 unreadable 0 mean best 82.9 02:07
+   asked 20, prompt tokens max 1012, answer tokens mean 1001, 101s
+rewrite.. gen 3 runs 20 unreadable 0 mean best 88.5 02:11
+   asked 20, prompt tokens max 1311, answer tokens mean 1110, 120s
+rewrite.. gen 4 runs 20 unreadable 0 mean best 96.0 02:15
+   asked 20, prompt tokens max 1621, answer tokens mean 1068, 129s
+rewrite.. gen 5 runs 20 unreadable 1 mean best 106.9 02:20
+   asked 20, prompt tokens max 1922, answer tokens mean 1080, 136s
+rewrite.. gen 6 runs 20 unreadable 0 mean best 129.6 02:24
+   asked 20, prompt tokens max 2220, answer tokens mean 962, 144s
+rewrite.. gen 7 runs 20 unreadable 1 mean best 137.4 02:29
+   asked 20, prompt tokens max 2536, answer tokens mean 1092, 155s
+rewrite.. gen 8 runs 20 unreadable 0 mean best 140.0 02:33
+   asked 20, prompt tokens max 2846, answer tokens mean 1017, 164s
+rewrite.. gen 9 runs 20 unreadable 1 mean best 140.0 02:38
+   asked 20, prompt tokens max 3147, answer tokens mean 1121, 183s
+rewrite.. gen 10 runs 20 unreadable 2 mean best 140.7 02:43
+BLOCK DONE 5
+AGENT_DONE

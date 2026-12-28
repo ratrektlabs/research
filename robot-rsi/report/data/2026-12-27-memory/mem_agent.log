@@ -1,0 +1,177 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 4818.82it/s]
+   asked 5, prompt tokens max 687, answer tokens mean 827, 24s
+learn.. gen 2 runs 5 unreadable 0 mean best 2.3 20:30
+   asked 5, prompt tokens max 985, answer tokens mean 1091, 34s
+learn.. gen 3 runs 5 unreadable 0 mean best 2.3 20:31
+   asked 5, prompt tokens max 1262, answer tokens mean 1047, 36s
+learn.. gen 4 runs 5 unreadable 0 mean best 2.3 20:32
+   asked 5, prompt tokens max 1545, answer tokens mean 977, 35s
+learn.. gen 5 runs 5 unreadable 0 mean best 2.3 20:33
+   asked 5, prompt tokens max 1842, answer tokens mean 1201, 53s
+learn.. gen 6 runs 5 unreadable 0 mean best 2.3 20:35
+   asked 5, prompt tokens max 2129, answer tokens mean 918, 47s
+learn.. gen 7 runs 5 unreadable 0 mean best 5.0 20:36
+   asked 5, prompt tokens max 2433, answer tokens mean 1336, 61s
+learn.. gen 8 runs 5 unreadable 1 mean best 6.7 20:38
+   asked 5, prompt tokens max 2731, answer tokens mean 883, 47s
+learn.. gen 9 runs 5 unreadable 0 mean best 6.7 20:39
+   asked 5, prompt tokens max 3010, answer tokens mean 1005, 53s
+learn.. gen 10 runs 5 unreadable 0 mean best 10.3 20:40
+   asked 5, prompt tokens max 3340, answer tokens mean 310, 36s
+LEARNED t1_flat
+   asked 5, prompt tokens max 1046, answer tokens mean 995, 34s
+learn.. gen 2 runs 5 unreadable 0 mean best 0.9 20:42
+   asked 5, prompt tokens max 1336, answer tokens mean 1012, 40s
+learn.. gen 3 runs 5 unreadable 0 mean best 0.9 20:44
+   asked 5, prompt tokens max 1609, answer tokens mean 981, 37s
+learn.. gen 4 runs 5 unreadable 0 mean best 0.9 20:45
+   asked 5, prompt tokens max 1881, answer tokens mean 1092, 44s
+learn.. gen 5 runs 5 unreadable 0 mean best 0.9 20:47
+   asked 5, prompt tokens max 2167, answer tokens mean 1216, 48s
+learn.. gen 6 runs 5 unreadable 0 mean best 3.1 20:49
+   asked 5, prompt tokens max 2465, answer tokens mean 1193, 54s
+learn.. gen 7 runs 5 unreadable 0 mean best 3.1 20:50
+   asked 5, prompt tokens max 2755, answer tokens mean 1109, 48s
+learn.. gen 8 runs 5 unreadable 0 mean best 3.1 20:52
+   asked 5, prompt tokens max 3041, answer tokens mean 1101, 57s
+learn.. gen 9 runs 5 unreadable 1 mean best 3.1 20:53
+   asked 5, prompt tokens max 3326, answer tokens mean 1053, 52s
+learn.. gen 10 runs 5 unreadable 0 mean best 3.1 20:55
+   asked 5, prompt tokens max 3629, answer tokens mean 374, 38s
+LEARNED t2_smooth
+   asked 5, prompt tokens max 1143, answer tokens mean 930, 32s
+learn.. gen 2 runs 5 unreadable 0 mean best 0.6 20:57
+   asked 5, prompt tokens max 1409, answer tokens mean 866, 32s
+learn.. gen 3 runs 5 unreadable 0 mean best 17.2 20:59
+   asked 5, prompt tokens max 1673, answer tokens mean 919, 36s
+learn.. gen 4 runs 5 unreadable 0 mean best 17.2 21:00
+   asked 5, prompt tokens max 1947, answer tokens mean 1205, 45s
+learn.. gen 5 runs 5 unreadable 0 mean best 17.2 21:01
+   asked 5, prompt tokens max 2229, answer tokens mean 1044, 43s
+learn.. gen 6 runs 5 unreadable 0 mean best 18.1 21:03
+   asked 5, prompt tokens max 2509, answer tokens mean 1142, 50s
+learn.. gen 7 runs 5 unreadable 0 mean best 18.1 21:04
+   asked 5, prompt tokens max 2803, answer tokens mean 1064, 49s
+learn.. gen 8 runs 5 unreadable 0 mean best 18.1 21:05
+   asked 5, prompt tokens max 3101, answer tokens mean 1474, 66s
+learn.. gen 9 runs 5 unreadable 2 mean best 39.2 21:07
+   asked 5, prompt tokens max 3405, answer tokens mean 1201, 60s
+learn.. gen 10 runs 5 unreadable 0 mean best 39.2 21:09
+   asked 5, prompt tokens max 3710, answer tokens mean 378, 40s
+LEARNED t3_load
+   asked 5, prompt tokens max 1102, answer tokens mean 874, 31s
+learn.. gen 2 runs 5 unreadable 0 mean best 0.0 21:10
+   asked 5, prompt tokens max 1377, answer tokens mean 1059, 38s
+learn.. gen 3 runs 5 unreadable 0 mean best 0.0 21:11
+   asked 5, prompt tokens max 1670, answer tokens mean 953, 41s
+learn.. gen 4 runs 5 unreadable 0 mean best 1.5 21:12
+   asked 5, prompt tokens max 1974, answer tokens mean 1047, 46s
+learn.. gen 5 runs 5 unreadable 0 mean best 1.5 21:14
+   asked 5, prompt tokens max 2276, answer tokens mean 1016, 48s
+learn.. gen 6 runs 5 unreadable 0 mean best 1.5 21:15
+   asked 5, prompt tokens max 2574, answer tokens mean 949, 49s
+learn.. gen 7 runs 5 unreadable 0 mean best 1.5 21:16
+   asked 5, prompt tokens max 2868, answer tokens mean 893, 48s
+learn.. gen 8 runs 5 unreadable 0 mean best 1.5 21:18
+   asked 5, prompt tokens max 3167, answer tokens mean 988, 55s
+learn.. gen 9 runs 5 unreadable 0 mean best 1.5 21:19
+   asked 5, prompt tokens max 3467, answer tokens mean 1017, 59s
+learn.. gen 10 runs 5 unreadable 0 mean best 1.5 21:21
+   asked 5, prompt tokens max 3781, answer tokens mean 347, 43s
+LEARNED t4_uphill
+   asked 12, prompt tokens max 1040, answer tokens mean 840, 63s
+none.. gen 2 runs 12 unreadable 0 mean best 4.4 21:25
+   asked 12, prompt tokens max 1339, answer tokens mean 1079, 79s
+none.. gen 3 runs 12 unreadable 1 mean best 60.8 21:28
+   asked 12, prompt tokens max 1639, answer tokens mean 1122, 88s
+none.. gen 4 runs 12 unreadable 1 mean best 64.1 21:30
+   asked 12, prompt tokens max 1938, answer tokens mean 1024, 86s
+none.. gen 5 runs 12 unreadable 0 mean best 64.1 21:34
+   asked 12, prompt tokens max 2232, answer tokens mean 1025, 88s
+none.. gen 6 runs 12 unreadable 0 mean best 68.6 21:37
+   asked 12, prompt tokens max 2527, answer tokens mean 1132, 110s
+none.. gen 7 runs 12 unreadable 2 mean best 68.6 21:40
+   asked 12, prompt tokens max 2816, answer tokens mean 1304, 121s
+none.. gen 8 runs 12 unreadable 1 mean best 73.9 21:43
+   asked 12, prompt tokens max 3103, answer tokens mean 1061, 110s
+none.. gen 9 runs 12 unreadable 0 mean best 74.2 21:46
+   asked 12, prompt tokens max 3392, answer tokens mean 1090, 122s
+none.. gen 10 runs 12 unreadable 2 mean best 77.9 21:49
+TESTED seed 0
+   asked 12, prompt tokens max 1061, answer tokens mean 1054, 68s
+none.. gen 2 runs 12 unreadable 0 mean best 4.9 21:52
+   asked 12, prompt tokens max 1364, answer tokens mean 926, 66s
+none.. gen 3 runs 12 unreadable 0 mean best 11.6 21:54
+   asked 12, prompt tokens max 1677, answer tokens mean 958, 73s
+none.. gen 4 runs 12 unreadable 0 mean best 11.9 21:56
+   asked 12, prompt tokens max 1992, answer tokens mean 1086, 86s
+none.. gen 5 runs 12 unreadable 0 mean best 20.1 21:59
+   asked 12, prompt tokens max 2295, answer tokens mean 1039, 90s
+none.. gen 6 runs 12 unreadable 0 mean best 20.1 22:02
+   asked 12, prompt tokens max 2602, answer tokens mean 1025, 96s
+none.. gen 7 runs 12 unreadable 0 mean best 20.1 22:04
+   asked 12, prompt tokens max 2912, answer tokens mean 1099, 114s
+none.. gen 8 runs 12 unreadable 0 mean best 20.1 22:07
+   asked 12, prompt tokens max 3224, answer tokens mean 948, 111s
+none.. gen 9 runs 12 unreadable 0 mean best 20.1 22:10
+   asked 12, prompt tokens max 3532, answer tokens mean 1239, 133s
+none.. gen 10 runs 12 unreadable 2 mean best 20.1 22:13
+TESTED seed 1
+   asked 12, prompt tokens max 1047, answer tokens mean 920, 67s
+none.. gen 2 runs 12 unreadable 0 mean best 7.7 22:16
+   asked 12, prompt tokens max 1341, answer tokens mean 1082, 82s
+none.. gen 3 runs 12 unreadable 1 mean best 8.9 22:20
+   asked 12, prompt tokens max 1636, answer tokens mean 1076, 79s
+none.. gen 4 runs 12 unreadable 0 mean best 24.7 22:24
+   asked 12, prompt tokens max 1938, answer tokens mean 1118, 86s
+none.. gen 5 runs 12 unreadable 0 mean best 24.7 22:28
+   asked 12, prompt tokens max 2232, answer tokens mean 918, 99s
+none.. gen 6 runs 12 unreadable 0 mean best 24.7 22:33
+   asked 12, prompt tokens max 2538, answer tokens mean 1054, 91s
+none.. gen 7 runs 12 unreadable 0 mean best 29.4 22:36
+   asked 12, prompt tokens max 2826, answer tokens mean 1094, 101s
+none.. gen 8 runs 12 unreadable 0 mean best 29.4 22:40
+   asked 12, prompt tokens max 3125, answer tokens mean 971, 103s
+none.. gen 9 runs 12 unreadable 0 mean best 29.4 22:43
+   asked 12, prompt tokens max 3432, answer tokens mean 1243, 120s
+none.. gen 10 runs 12 unreadable 2 mean best 29.4 22:46
+TESTED seed 2
+   asked 12, prompt tokens max 1083, answer tokens mean 877, 56s
+none.. gen 2 runs 12 unreadable 0 mean best 40.3 22:48
+   asked 12, prompt tokens max 1367, answer tokens mean 985, 69s
+none.. gen 3 runs 12 unreadable 0 mean best 45.7 22:51
+   asked 12, prompt tokens max 1666, answer tokens mean 979, 70s
+none.. gen 4 runs 12 unreadable 0 mean best 51.7 22:53
+   asked 12, prompt tokens max 1971, answer tokens mean 928, 70s
+none.. gen 5 runs 12 unreadable 0 mean best 55.4 22:55
+   asked 12, prompt tokens max 2273, answer tokens mean 952, 80s
+none.. gen 6 runs 12 unreadable 0 mean best 58.5 22:58
+   asked 12, prompt tokens max 2573, answer tokens mean 1006, 88s
+none.. gen 7 runs 12 unreadable 0 mean best 60.5 23:00
+   asked 12, prompt tokens max 2868, answer tokens mean 957, 94s
+none.. gen 8 runs 12 unreadable 1 mean best 72.2 23:03
+   asked 12, prompt tokens max 3169, answer tokens mean 1005, 98s
+none.. gen 9 runs 12 unreadable 0 mean best 72.2 23:06
+   asked 12, prompt tokens max 3467, answer tokens mean 1070, 107s
+none.. gen 10 runs 12 unreadable 0 mean best 72.2 23:08
+TESTED seed 3
+   asked 12, prompt tokens max 1034, answer tokens mean 1058, 66s
+none.. gen 2 runs 12 unreadable 0 mean best 4.7 23:11
+   asked 12, prompt tokens max 1323, answer tokens mean 1046, 67s
+none.. gen 3 runs 12 unreadable 0 mean best 7.9 23:13
+   asked 12, prompt tokens max 1619, answer tokens mean 1120, 74s
+none.. gen 4 runs 12 unreadable 0 mean best 7.9 23:15
+   asked 12, prompt tokens max 1907, answer tokens mean 1096, 83s
+none.. gen 5 runs 12 unreadable 1 mean best 20.5 23:18
+   asked 12, prompt tokens max 2191, answer tokens mean 1054, 83s
+none.. gen 6 runs 12 unreadable 0 mean best 22.0 23:20
+   asked 12, prompt tokens max 2492, answer tokens mean 1157, 95s
+none.. gen 7 runs 12 unreadable 0 mean best 23.4 23:23
+   asked 12, prompt tokens max 2806, answer tokens mean 1091, 97s
+none.. gen 8 runs 12 unreadable 0 mean best 23.4 23:25
+   asked 12, prompt tokens max 3108, answer tokens mean 1088, 101s
+none.. gen 9 runs 12 unreadable 0 mean best 24.1 23:28
+   asked 12, prompt tokens max 3388, answer tokens mean 1134, 109s
+none.. gen 10 runs 12 unreadable 0 mean best 24.1 23:31
+TESTED seed 4
+AGENT_DONE
